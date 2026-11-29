@@ -1,0 +1,68 @@
+{
+  "url": "https://maths-scribe-rehearsal.hardyoak.chatgpt.site",
+  "anonymous": true,
+  "initial": {
+    "status": 200,
+    "url": "https://maths-scribe-rehearsal.hardyoak.chatgpt.site/",
+    "secureContext": true,
+    "microphonePolicy": true,
+    "microphonePermission": "prompt",
+    "headers": {
+      "content-type": "text/html",
+      "cache-control": "public, max-age=0, must-revalidate"
+    }
+  },
+  "refresh": {
+    "status": 200,
+    "url": "https://maths-scribe-rehearsal.hardyoak.chatgpt.site/",
+    "welcomeVisible": true
+  },
+  "assets": [
+    {
+      "path": "/assets/index-ASvFN9qh.js",
+      "status": 200,
+      "mime": "text/javascript",
+      "bytes": 574696,
+      "matchesBuild": true
+    },
+    {
+      "path": "/assets/index-DqEHV3E1.css",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 24681,
+      "matchesBuild": true
+    },
+    {
+      "path": "/images/student-speaking.svg",
+      "status": 200,
+      "mime": "image/svg+xml",
+      "bytes": 1305,
+      "matchesBuild": true
+    },
+    {
+      "path": "/images/scribe-writing.svg",
+      "status": 200,
+      "mime": "image/svg+xml",
+      "bytes": 1196,
+      "matchesBuild": true
+    }
+  ],
+  "help": {
+    "mode": "local",
+    "adapterConfigured": false
+  },
+  "denial": {
+    "permission": "denied",
+    "message": "Microphone access was blocked. Allow access in your browser, then try again.",
+    "focused": true,
+    "retryVisible": true,
+    "emptyHandoffCount": 0,
+    "controlledByCDP": true,
+    "physicalMicrophoneTested": false
+  },
+  "pageErrors": [],
+  "failedResponses": [],
+  "externalRequests": [],
+  "physicalMicrophoneTested": false,
+  "nativePermissionPromptVisuallyTested": false
+}

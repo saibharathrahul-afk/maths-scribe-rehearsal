@@ -2,6 +2,8 @@
 
 **Public URL:** https://maths-scribe-rehearsal.hardyoak.chatgpt.site/
 
+**Current version: 2 (Ask Saathi UX update).** App source `55e2a0f`; hosting source `6ef5e71cced39087399d956fe75769e3a0118175`. The existing public Site/audience were preserved. The clean build, 20 hosted browser checks, ten helper axe states and current asset/refresh/permission smoke checks passed. See [current evidence and limits](SAATHI_UX.md#verified-public-deployment). The version-1 deployment record below is retained as history, not a claim that the UI still shows its earlier helper.
+
 Published through the existing authenticated Sites account, version 1, public access. No purchase, paid generator, custom domain, plan upgrade or credentials upload was used. Site ID: `appgprj_6b0c226714f081918719da4ab51dab47`; saved source commit: `efa22e290ac9c759cfd6c99da559086be47e539c`. The deployment source was a separate clean export of public GitHub commit `6f8a04502eb2bdf8ffd38af882f5f80870f3fe1b`, plus `.openai/hosting.json` and a hosting-only script that emits local Saathi status JSON. Frontend code and styling are unchanged.
 
 The isolated checkout is `release-local/https-deploy`; its tracked `.openai/hosting.json` retains the Site identity. Reuse that ID for future Sites updates. Do not create a second Site or rebuild the owner's audio-bearing working checkout for public hosting. The hosting source repository contains only the public source export; its credential was passed through hidden stdin, never a file or command argument. All 258 held recordings remain on the owner's machine. The final deployment archive contains no WAV/MP3/video or `.env` files.

@@ -1,0 +1,118 @@
+[
+  {
+    "width": 1440,
+    "height": 1000,
+    "textSize": 100,
+    "state": "opening",
+    "overflow": false,
+    "violations": [],
+    "incomplete": [
+      "aria-prohibited-attr"
+    ]
+  },
+  {
+    "width": 1440,
+    "height": 1000,
+    "textSize": 100,
+    "state": "reply",
+    "overflow": false,
+    "violations": [],
+    "incomplete": [
+      "aria-prohibited-attr"
+    ]
+  },
+  {
+    "width": 1366,
+    "height": 768,
+    "textSize": 100,
+    "state": "opening",
+    "overflow": false,
+    "violations": [],
+    "incomplete": [
+      "aria-prohibited-attr"
+    ]
+  },
+  {
+    "width": 1366,
+    "height": 768,
+    "textSize": 100,
+    "state": "reply",
+    "overflow": false,
+    "violations": [],
+    "incomplete": [
+      "aria-prohibited-attr"
+    ]
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "textSize": 100,
+    "state": "opening",
+    "overflow": false,
+    "violations": [],
+    "incomplete": [
+      "aria-prohibited-attr",
+      "color-contrast"
+    ]
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "textSize": 100,
+    "state": "reply",
+    "overflow": false,
+    "violations": [],
+    "incomplete": [
+      "aria-prohibited-attr",
+      "color-contrast"
+    ]
+  },
+  {
+    "width": 320,
+    "height": 420,
+    "textSize": 100,
+    "state": "opening",
+    "overflow": false,
+    "violations": [],
+    "incomplete": [
+      "aria-prohibited-attr",
+      "color-contrast"
+    ]
+  },
+  {
+    "width": 320,
+    "height": 420,
+    "textSize": 100,
+    "state": "reply",
+    "overflow": false,
+    "violations": [],
+    "incomplete": [
+      "aria-prohibited-attr",
+      "color-contrast"
+    ]
+  },
+  {
+    "width": 320,
+    "height": 844,
+    "textSize": 200,
+    "state": "opening",
+    "overflow": false,
+    "violations": [],
+    "incomplete": [
+      "aria-prohibited-attr",
+      "color-contrast"
+    ]
+  },
+  {
+    "width": 320,
+    "height": 844,
+    "textSize": 200,
+    "state": "reply",
+    "overflow": false,
+    "violations": [],
+    "incomplete": [
+      "aria-prohibited-attr",
+      "color-contrast"
+    ]
+  }
+]
