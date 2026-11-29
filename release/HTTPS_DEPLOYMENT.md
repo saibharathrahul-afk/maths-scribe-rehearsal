@@ -1,5 +1,9 @@
 # HTTPS deployment preparation
 
+## Current source-only update
+
+Public code publication is now authorised independently of held audio. A **new package built from clean Git source with zero audio binaries** can be deployed with truthful local-voice/text limitations. Never deploy `release-local/site/dist`, the earlier package with privately retained provider files. Build the source-only checkout; its Vite inventory must be empty, and verify `/audio` contains only JSON provenance. Use a new package destination such as `release-local/source-site/dist`. The held asset gate applies to provider recordings, not to this source-only package. Real public playback and microphone prompts remain separate checks. Earlier blocking/package statements below are historical.
+
 Prepared for a **static deployment at the origin root**; app code/design unchanged. Do not host under a GitHub Pages repository subpath without separately checking asset paths. The current build uses root-relative paths for help discovery and manifests.
 
 ## Available authenticated account

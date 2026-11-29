@@ -8,6 +8,7 @@ import telugu from "../../public/audio/te-IN/manifest.json";
 import malayalam from "../../public/audio/ml-IN/manifest.json";
 import { getPack, type Locale } from "../content/locales";
 import { approvedVoiceRecording, type VoiceChoice } from './voice';
+import { audioAssetPresent } from './audio-assets';
 
 export type Clip = { url: string; seconds: number; interrupted: boolean };
 export type CaptureStatus =
@@ -233,7 +234,8 @@ export function speak(
   };
   const currentBundled = manifests[locale].find(
     (item) =>
-      item.text === text && item.audioAvailability === "bundled-synthesized",
+      item.text === text && item.audioAvailability === "bundled-synthesized" &&
+      audioAssetPresent(locale, 'file' in item && typeof item.file === 'string' ? item.file : `${item.id}.wav`),
   );
   const alternate = approvedVoiceRecording(text, locale, voice);
   const bundled = voice === 'current' ? currentBundled : alternate ?? (voice === 'male' && locale === 'kn-IN' ? currentBundled : undefined);

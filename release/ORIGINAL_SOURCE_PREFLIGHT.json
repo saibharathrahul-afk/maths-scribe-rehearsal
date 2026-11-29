@@ -1,0 +1,15 @@
+{
+  "commit": "80932a5",
+  "audioBinaries": 0,
+  "startsWithoutSecrets": true,
+  "pageErrors": [],
+  "misleadingWelcomeStatus": [
+    "",
+    "Practice clips are available. Other readbacks need a local voice for this language."
+  ],
+  "missingSampleStatus": [
+    "Audio could not play. Read the text or try Listen again.",
+    "Practice clips are available. Other readbacks need a local voice for this language."
+  ],
+  "result": "Build/start succeeded but release-only availability claims and playback fallback require correction"
+}

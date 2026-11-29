@@ -1,5 +1,7 @@
 # Final demo script - 2 minutes 55 seconds
 
+**Source-only publication note:** public GitHub includes no prerecorded provider audio. Use a verified local English voice or prepare the [five core permitted team recordings](release/ENGLISH_DEMO_RECORDINGS.json) before an audible public video. Four suffice if the human reads clarification aloud. Preview/numerator/denominator are optional extra recordings; omit the Kannada preview in an English-only release demo. The actions/timing below were planned for the private local asset-backed app; do not imply those held files ship publicly.
+
 **175-second plan with five seconds below the three-minute limit; not a measured live rehearsal or a recorded video.** Use two people where possible: presenter/student and human scribe. A solo presenter must explicitly announce the role changes. The first mismatch is deliberately entered for demonstration; do not pretend it was an observed participant error. Rehearse with the actual bundled audio and hardware before recording; shorten presenter narration if playback overruns. Do not accelerate mathematical audio or omit confirmation to meet timing.
 
 ## Preflight (outside the three minutes)

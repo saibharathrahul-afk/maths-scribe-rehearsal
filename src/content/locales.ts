@@ -4,6 +4,7 @@ import { expressionCopy } from "./expression.en";
 import { regionalUi } from "./regional-ui";
 import { mainText, mathText, microphoneText, errorText } from "./regional-main";
 import type { Locale } from "./locale-types";
+import { hasBundledPractice } from '../services/audio-assets';
 export type { Locale } from "./locale-types";
 export const localeOrder: Locale[] = [
   "en-IN",
@@ -111,7 +112,7 @@ export const reviewStatus = Object.fromEntries(
     {
       text: "draft-complete",
       textReview: "pending",
-      audio: "bundled-synthetic-core; local-voice-for-other-text",
+      audio: hasBundledPractice(locale) ? "bundled-synthetic-core; local-voice-for-other-text" : "partial-or-omitted-bundled-audio; device-voice-or-text",
       audioReview: "pending",
       pronunciationReview: "pending",
       reviewer: null,

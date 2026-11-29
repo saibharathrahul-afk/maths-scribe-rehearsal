@@ -1,0 +1,127 @@
+{
+  "locale": "en-IN",
+  "exercise": "(x + 1) / 2",
+  "coreUtterances": 5,
+  "absoluteMinimumWithHumanReadingClarification": 4,
+  "optionalUtterances": 3,
+  "format": "Complete utterances; mono PCM WAV, 22050 or 44100 Hz, 16-bit; no music; retain original unprocessed capture locally.",
+  "overwriteExistingRecordings": false,
+  "rows": [
+    {
+      "id": "whole",
+      "purpose": "Target and correct-entry readback",
+      "required": true,
+      "exactText": "fraction: numerator sum: x; plus one; end sum; denominator two; end fraction",
+      "filename": "whole.wav",
+      "collectionDestination": "release-local/team-recordings/en-IN/whole.wav",
+      "runtimeDestination": "public/audio/en-IN/team-demo/whole.wav",
+      "runtimeManifest": "public/audio/en-IN/manifest.json",
+      "runtimeFileField": "team-demo/whole.wav",
+      "status": "not-recorded; not-integrated",
+      "speakerPermission": "pending - public playback, raw-file redistribution and encoding/editing; separate audio licence required"
+    },
+    {
+      "id": "mismatch-entry",
+      "purpose": "Scribe mismatch readback",
+      "required": true,
+      "exactText": "sum: x; plus fraction: numerator one; denominator two; end fraction; end sum",
+      "filename": "mismatch-entry.wav",
+      "collectionDestination": "release-local/team-recordings/en-IN/mismatch-entry.wav",
+      "runtimeDestination": "public/audio/en-IN/team-demo/mismatch-entry.wav",
+      "runtimeManifest": "public/audio/en-IN/manifest.json",
+      "runtimeFileField": "team-demo/mismatch-entry.wav",
+      "status": "not-recorded; not-integrated",
+      "speakerPermission": "pending - public playback, raw-file redistribution and encoding/editing; separate audio licence required"
+    },
+    {
+      "id": "grouping",
+      "purpose": "Mismatch feedback",
+      "required": true,
+      "exactText": "The target divides the whole sum by two. Your entry divides only the one by two. The expressions have different values or different domains for some x.",
+      "filename": "grouping.wav",
+      "collectionDestination": "release-local/team-recordings/en-IN/grouping.wav",
+      "runtimeDestination": "public/audio/en-IN/team-demo/grouping.wav",
+      "runtimeManifest": "public/audio/en-IN/manifest.json",
+      "runtimeFileField": "team-demo/grouping.wav",
+      "status": "not-recorded; not-integrated",
+      "speakerPermission": "pending - public playback, raw-file redistribution and encoding/editing; separate audio licence required"
+    },
+    {
+      "id": "match",
+      "purpose": "Success feedback",
+      "required": true,
+      "exactText": "Your entry matches the target. The expressions have the same mathematical value on the same domain.",
+      "filename": "match.wav",
+      "collectionDestination": "release-local/team-recordings/en-IN/match.wav",
+      "runtimeDestination": "public/audio/en-IN/team-demo/match.wav",
+      "runtimeManifest": "public/audio/en-IN/manifest.json",
+      "runtimeFileField": "team-demo/match.wav",
+      "status": "not-recorded; not-integrated",
+      "speakerPermission": "pending - public playback, raw-file redistribution and encoding/editing; separate audio licence required"
+    },
+    {
+      "id": "demo-clarification-question",
+      "purpose": "Fixed question during clarification",
+      "required": true,
+      "exactText": "Does two divide the whole sum?",
+      "filename": "demo-clarification-question.wav",
+      "collectionDestination": "release-local/team-recordings/en-IN/demo-clarification-question.wav",
+      "runtimeDestination": "public/audio/en-IN/team-demo/demo-clarification-question.wav",
+      "runtimeManifest": "public/audio/en-IN/manifest.json",
+      "runtimeFileField": "team-demo/demo-clarification-question.wav",
+      "status": "not-recorded; not-integrated",
+      "speakerPermission": "pending - public playback, raw-file redistribution and encoding/editing; separate audio licence required"
+    },
+    {
+      "id": "preview",
+      "purpose": "Optional public instruction preview",
+      "required": false,
+      "exactText": "Explore privately, describe your expression, then pass the device to your human scribe.",
+      "filename": "preview.wav",
+      "collectionDestination": "release-local/team-recordings/en-IN/preview.wav",
+      "runtimeDestination": "public/audio/en-IN/team-demo/preview.wav",
+      "runtimeManifest": "public/audio/en-IN/manifest.json",
+      "runtimeFileField": "team-demo/preview.wav",
+      "status": "not-recorded; not-integrated",
+      "speakerPermission": "pending - public playback, raw-file redistribution and encoding/editing; separate audio licence required"
+    },
+    {
+      "id": "numerator",
+      "purpose": "Optional part exploration",
+      "required": false,
+      "exactText": "sum: x; plus one; end sum",
+      "filename": "numerator.wav",
+      "collectionDestination": "release-local/team-recordings/en-IN/numerator.wav",
+      "runtimeDestination": "public/audio/en-IN/team-demo/numerator.wav",
+      "runtimeManifest": "public/audio/en-IN/manifest.json",
+      "runtimeFileField": "team-demo/numerator.wav",
+      "status": "not-recorded; not-integrated",
+      "speakerPermission": "pending - public playback, raw-file redistribution and encoding/editing; separate audio licence required"
+    },
+    {
+      "id": "denominator",
+      "purpose": "Optional part exploration",
+      "required": false,
+      "exactText": "two",
+      "filename": "denominator.wav",
+      "collectionDestination": "release-local/team-recordings/en-IN/denominator.wav",
+      "runtimeDestination": "public/audio/en-IN/team-demo/denominator.wav",
+      "runtimeManifest": "public/audio/en-IN/manifest.json",
+      "runtimeFileField": "team-demo/denominator.wav",
+      "status": "not-recorded; not-integrated",
+      "speakerPermission": "pending - public playback, raw-file redistribution and encoding/editing; separate audio licence required"
+    }
+  ],
+  "liveSessionRecordings": [
+    {
+      "purpose": "Student original description",
+      "suggestedText": "x plus one, all divided by two.",
+      "destination": "Browser memory only; do not commit or auto-upload."
+    },
+    {
+      "purpose": "Student clarification reply",
+      "suggestedText": "Yes, the whole sum.",
+      "destination": "Browser memory only; do not commit or auto-upload."
+    }
+  ]
+}

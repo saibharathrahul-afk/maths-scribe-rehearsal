@@ -22,6 +22,7 @@ import { localVoiceAvailable } from "../services/audio";
 import { practiceGuide } from '../content/practice-guide';
 import { loadAudioPreferences, saveAudioPreferences } from '../services/voice';
 import { SaathiPanel } from '../components/SaathiPanel';
+import { hasBundledPractice, practiceAudioNotice } from '../services/audio-assets';
 
 export default function App() {
   const [session, dispatch] = useReducer(reducer, initial, state => ({ ...state, ...loadAudioPreferences(), voice: 'current' as const }));
@@ -298,7 +299,7 @@ export default function App() {
               <ol>
                 {practiceGuide[locale].map((step, index) => <li key={index}><p>{step}</p><Listen text={step}>{copy.play} {index + 1}</Listen></li>)}
               </ol>
-              <p className="small">{hasVoice ? copy.voiceAvailable : copy.voiceUnavailable}</p>
+              <p className="small" lang={hasBundledPractice(locale) ? locale : 'en'}>{hasBundledPractice(locale) ? (hasVoice ? copy.voiceAvailable : copy.voiceUnavailable) : practiceAudioNotice(locale)}</p>
             </details>
 </section>}
             {session.stage !== 'language' && <>
@@ -307,7 +308,7 @@ export default function App() {
               <ol>
                 {practiceGuide[locale].map((step, index) => <li key={index}><p>{step}</p><Listen text={step}>{copy.play} {index + 1}</Listen></li>)}
               </ol>
-              <p className="small">{hasVoice ? copy.voiceAvailable : copy.voiceUnavailable}</p>
+              <p className="small" lang={hasBundledPractice(locale) ? locale : 'en'}>{hasBundledPractice(locale) ? (hasVoice ? copy.voiceAvailable : copy.voiceUnavailable) : practiceAudioNotice(locale)}</p>
             </details>
             <p className="step-guidance">{session.stage === 'student' || session.stage === 'retry' ? en.studentBody : session.stage === 'scribe' ? en.scribeBody : session.stage === 'confirmation' ? copy.confirmingWillRevealTheTargetAndFeedbackToBoth : session.stage === 'feedback' ? copy.listenToTheExplanationThenTryAgainTogether : ''}</p>
             </>}
@@ -325,12 +326,12 @@ export default function App() {
                       </label><button type="button" className="sample-button secondary" disabled={recording || audioMode === 'reader'} aria-label={language.locale === locale ? 'Hear sample' : `Hear ${language.name} sample`} aria-describedby={`name-${language.locale}`} onClick={()=>speak(getPack(language.locale).copy.explorePrivatelyDescribeYourExpressionThenPassTheDevice,setAudioMessage,language.locale)}><span aria-hidden="true">◖))</span><span lang="en">Sample</span></button></div>)}
                     </div>
                   </fieldset>
-                  {!hasVoice && <p className="small" role="status" lang="en">Practice clips are available. Other readbacks need a local voice for this language.</p>}
+                  {(!hasBundledPractice(locale) || !hasVoice) && <p className="small" role="status" lang="en">{hasBundledPractice(locale) ? 'Practice clips are available. Other readbacks need a local voice for this language.' : practiceAudioNotice(locale)}</p>}
                   <details className="language-details">
                     <summary lang="en">Language details</summary>
                     <section className="language-status" aria-label={copy.practiceLanguage}>
-                      <p>{copy.textStatus}</p><p>{locale === 'en-IN' ? copy.audioStatus : copy.regionalAudioStatus}</p>
-                      <p>{hasVoice ? copy.voiceAvailable : copy.voiceUnavailable}</p><p>{copy.pronunciationStatus}</p><p>{copy.draftWarning}</p>
+                      <p>{copy.textStatus}</p><p lang={hasBundledPractice(locale) ? locale : 'en'}>{hasBundledPractice(locale) ? (locale === 'en-IN' ? copy.audioStatus : copy.regionalAudioStatus) : practiceAudioNotice(locale)}</p>
+                      <p>{hasVoice ? copy.voiceAvailable : hasBundledPractice(locale) ? copy.voiceUnavailable : ''}</p><p>{copy.pronunciationStatus}</p><p>{copy.draftWarning}</p>
                     </section>
                   </details>
                   {locale !== 'en-IN' && <div className="language-acknowledgement"><label><input type="checkbox" checked={draftAccepted} onChange={event => setDraftAccepted(event.target.checked)} /> {copy.reviewAcknowledgement}</label>

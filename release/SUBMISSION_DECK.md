@@ -1,6 +1,6 @@
 # Maths Scribe Rehearsal - submission slide manuscript
 
-Prepared 29 November 2026. PDF-ready content; no claim of a live demo, user study, accessibility certification or public release. Team/contact and repository/video/deployment URLs are intentionally not invented. Working code and visual design are frozen.
+Prepared 29 November 2026 for the public source-only build. No provider audio binaries are distributed. No claim of a recorded demo, user study, accessibility certification or live AI. Team/contact and video/deployment URLs are not invented. Runtime changes are limited to truthful missing-asset detection/fallback; visual design is frozen.
 
 ## 1. Practise communicating the structure of maths
 
@@ -10,7 +10,7 @@ Current prototype: browser-local React/TypeScript app, ten exercises, five draft
 
 ## 2. A complete student-to-scribe practice loop
 
-The student privately hears the question, explores its parts and records a description. The scribe replays that original recording, enters what they understood and can request a separate clarification reply without losing the draft. Handoff removes the private target from the scribe screen.
+The student privately explores structural text, using an installed local voice or screen reader where available, and records a description. The scribe replays that original recording, enters what they understood and can request a separate clarification reply without losing the draft. Handoff removes the private target from the scribe screen. The public source build contains no prerecorded question/feedback audio; without a matching local voice, app narration reports unavailable and text remains readable.
 
 Review and confirm the entry, then compare. For `(x + 1) / 2` versus `x + (1 / 2)`: “The target divides the whole sum by two. Your entry divides only the one by two.” Retry keeps the exercise and clears the round; the correct structure succeeds. Structural fidelity and mathematical equivalence are reported separately.
 
@@ -26,7 +26,7 @@ Bottom-up planning range: **10-20 prospective partner organisations x 10-20 elig
 
 Implemented: private exploration, recording/replay, preserved clarification drafts/replies, parser/structural comparison, mismatch/retry/success, exercise progress, keyboard/focus handling and responsive reflow. Saathi provides local English help from a fixed catalog; optional adapter code is present but no live AI is configured. No Wispr Flow SDK integration exists.
 
-English uses bundled Zira audio; Kannada prefers 43 ElevenLabs MP3s with original WAV fallback; Tamil/Telugu/Malayalam use eSpeak WAVs. Regional audio quality varies. Dynamic readbacks need a matching local browser voice. Five text packs are drafts; language and pronunciation review are pending. Recordings stay in tab memory and are lost on refresh. Privacy on a shared device is cooperative because targets are bundled client-side.
+The public source build omits all 258 held audio files and reports their absence. App narration needs a matching installed local voice; otherwise use structural text or a screen reader. Live user recording/replay still works. Historical local assets used Zira, ElevenLabs and eSpeak; those files remain private on the owner's machine. Regional voice quality varies. All five text packs remain drafts; no reviewed language or pronunciation is claimed. Recordings stay in tab memory and are lost on refresh. Shared-device privacy is cooperative because targets are bundled client-side.
 
 ## 5. Dependencies, costs and fallbacks
 
@@ -34,17 +34,17 @@ React/React DOM, TypeScript and Vite; browser MediaRecorder/getUserMedia, HTML a
 
 Marginal cloud synthesis cost per practice session: **zero** in the current architecture. A free HTTPS static tier is the deployment target; no hosting purchase, custom domain or paid API request is authorised or made. Free-tier limits and account eligibility still apply [2]. Content review, participant time, support and connectivity are real costs, not budgeted here.
 
-Fallbacks: bundled audio for exact transcripts; readable structural text plus screen-reader mode; explicit unavailable-voice message for unmatched text; recoverable microphone errors; local Saathi when adapter is absent. Silence is not detected automatically: replay is essential. Existing audio permissions remain unresolved; do not publicly distribute those files.
+Public-build fallbacks: installed matching local speech, structural text and screen-reader mode; explicit unavailable-voice status; recoverable microphone errors; local Saathi. There is no guaranteed prerecorded narration in this release. Silence is not detected automatically: replay is essential. A five-utterance team-recording manifest prepares one English demo without replacing every language; recordings, speaker permission and integration remain pending.
 
 ## 6. Evidence supports engineering, not user validation
 
-Reuse the 29 November audit: 81 app tests, 3 server tests, production build and clean secret-free Compose passed. Broad browser run: 68 passed, 2 optional development checks skipped. Axe found no detected violations across 33 settled screen states at 1440/390/320px. Keyboard/focus, clarification draft retention, playback cancellation and failure recovery were exercised.
+Historical local build with held audio: 81 app tests, 3 server tests, production build and clean Compose passed; 68 browser checks passed and 2 optional checks were skipped. Axe found no detected violations in 33 screen states. These results do not establish public bundled-audio availability. The source-only release is separately built and checked without secrets/audio for honest availability, local-voice/text fallback, recording/replay and the complete rehearsal. Exact release results are recorded in the repository's source-publication evidence.
 
 Automated recording uses synthetic input. Physical microphone/speaker/headphone tests, NVDA/VoiceOver walkthroughs, participant usability and native-speaker approval remain unverified. Automated checks are not accessibility certification. Exact visual-reference matching is unverified; the written-reference redesign is implemented.
 
 ## 7. Launch plan - future work, not completed adoption
 
-Release gate: confirm or replace audio distribution rights; finish a real-device recording/replay and screen-reader walkthrough; verify public HTTPS playback and the real permission prompt. Original code is MIT; third-party/audio material is outside that licence. Prepare GitHub, demo video and final PDF/portal fields only with truthful status.
+Publish source with audio excluded. For an independently audible English video, record the minimum five team utterances with permission, integrate their exact manifest mappings, and check real recording/output. Verify public HTTPS playback and the actual microphone prompt before claiming deployment readiness. Original code is MIT; dependencies/audio remain outside that licence. Hardware, language and participant review remain launch gates, not completed work.
 
 Proposed pilot: recruit 3 consenting partner organisations and up to 30 learner-scribe pairs; start with a reviewed language and a small exercise set. Observe setup success, unaided journey completion, clarification usage and misunderstanding reports. Collect only consented aggregate/manual notes; no analytics/upload feature is currently implemented.
 
@@ -52,7 +52,7 @@ After the pilot: prioritise human-reviewed language/audio corrections and only t
 
 ## 8. Submission and sources
 
-Local manual-testing URL: `http://127.0.0.1:5173/` (this machine only). Final demo plan: 2:55, with complete recording/replay, hidden-target handoff, clarification, mismatch and successful retry. It is not yet a timed human rehearsal or uploaded video. Team/contact and public URLs remain to be supplied; public audio release is held.
+Local manual-testing URL: `http://127.0.0.1:5173/` (this machine only; includes privately retained assets). The GitHub source build omits those assets. Repository publication status and URL are recorded in release/PUBLICATION.md. The 2:55 demo plan covers recording/replay, hidden-target handoff, clarification, mismatch and retry; it needs a verified local voice or the minimum permitted English recordings. No timed human rehearsal, video, public microphone check or approved audio release is claimed. Team/contact and portal finalisation remain pending.
 
 [1] Ministry of Statistics and Programme Implementation / PIB, NSS 76th round, survey July-December 2018, published 23 November 2019. https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1593253&lang=2&reg=48
 
