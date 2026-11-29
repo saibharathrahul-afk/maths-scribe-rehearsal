@@ -1,0 +1,14 @@
+{
+  "url": "https://maths-scribe-rehearsal.hardyoak.chatgpt.site",
+  "status": "succeeded",
+  "access": "public",
+  "project_id": "appgprj_6b0c226714f081918719da4ab51dab47",
+  "deployment_id": "appgdep_6b0c2327ae448191be4be9607b04db27",
+  "version_id": "appgprj_6b0c226714f081918719da4ab51dab47~appgver_ca3031de89a4819199e041f2ed6911fd",
+  "version_number": 1,
+  "site_source_commit": "efa22e290ac9c759cfd6c99da559086be47e539c",
+  "public_app_source_commit": "6f8a04502eb2bdf8ffd38af882f5f80870f3fe1b",
+  "heldMediaIncluded": false,
+  "physicalMicrophoneTested": false,
+  "nativePermissionPromptVisuallyTested": false
+}

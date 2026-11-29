@@ -2,6 +2,8 @@
 
 Public source repository: https://github.com/saibharathrahul-afk/maths-scribe-rehearsal
 
+Live source-only HTTPS app: https://maths-scribe-rehearsal.hardyoak.chatgpt.site/ ([verified checks and remaining manual limits](LIVE_DEPLOYMENT.md)).
+
 Public publication of code, tests, manifests, documentation and reviewed evidence is authorised. All held audio binaries and secrets remain excluded, including from Git history. Existing WAV/MP3 recordings remain on the owner's machine. No raw user recording is supplied.
 
 The original commit `80932a5` built/started with no secrets or audio, but incorrectly claimed practice recordings were available and attempted missing files. [Reproduction](ORIGINAL_SOURCE_PREFLIGHT.json). Release-only fixes now generate an included-file inventory during Vite build, select only actually present media (including Kannada's WAV fallback), show zero/partial availability honestly and use existing matching local speech or text/unavailable behaviour. No maths, recording lifecycle, draft, privacy or layout rewrite was made.

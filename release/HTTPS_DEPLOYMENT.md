@@ -1,5 +1,7 @@
 # HTTPS deployment preparation
 
+**Now deployed:** https://maths-scribe-rehearsal.hardyoak.chatgpt.site/ — see [actual checks](LIVE_DEPLOYMENT.md). The preparation-only and no-public-URL statements below are historical. The deployed package excludes all held audio and retains local-voice/text fallbacks.
+
 ## Current source-only update
 
 Public code publication is now authorised independently of held audio. A **new package built from clean Git source with zero audio binaries** can be deployed with truthful local-voice/text limitations. Never deploy `release-local/site/dist`, the earlier package with privately retained provider files. Build the source-only checkout; its Vite inventory must be empty, and verify `/audio` contains only JSON provenance. Use a new package destination such as `release-local/source-site/dist`. The held asset gate applies to provider recordings, not to this source-only package. Real public playback and microphone prompts remain separate checks. Earlier blocking/package statements below are historical.

@@ -13,6 +13,7 @@ const docs = [
   "release/HTTPS_DEPLOYMENT.md",
   "release/RELEASE_PREPARATION.md",
   "release/PUBLICATION.md",
+  "release/LIVE_DEPLOYMENT.md",
 ];
 for (const file of docs) {
   const text = fs.readFileSync(file, "utf8");

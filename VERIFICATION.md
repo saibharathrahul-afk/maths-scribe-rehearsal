@@ -1,5 +1,9 @@
 # Verification for the 30 November submission
 
+## Public HTTPS deployment - 29 November 2026
+
+Published https://maths-scribe-rehearsal.hardyoak.chatgpt.site/ with public anonymous access through Sites. The frontend matches source-only GitHub commit `6f8a045`; no held media or credentials were uploaded. Anonymous load/refresh, built JS/CSS/SVG matches, local Saathi, secure context/self microphone policy and browser-enforced denied-permission recovery passed. **14 hosted desktop/narrow browser tests passed**, using synthetic capture and explicitly simulated failure/speech cases. Physical microphone/speaker output, native prompt UI, screen readers and native-language approval remain unverified. Details and current evidence: [live deployment](release/LIVE_DEPLOYMENT.md). No purchase/paid generation was used; no application or styling change was required.
+
 ## Source-only publication follow-up - 29 November 2026
 
 Public GitHub publication is authorised with all held audio excluded. The exact initial commit `80932a5` was exported without `.env`/WAV/MP3 files and built successfully. Browser reproduction found no crash but a misleading "Practice clips are available" message and failed missing-file playback; [original preflight](release/ORIGINAL_SOURCE_PREFLIGHT.json). These release-only defects are corrected with build-time file detection and the existing device-voice/text fallback. The local asset-backed build still passes 81 unit tests. A separate clean source build and dedicated desktop/narrow tests are required before the final push; results are recorded with [publication status](release/PUBLICATION.md). Old local/full-audio readiness claims do not apply to public bundled audio. All 258 held files are preserved locally; none are authorised for this upload.
