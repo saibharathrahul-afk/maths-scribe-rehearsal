@@ -1,83 +1,83 @@
-import {test,expect} from '@playwright/test';
-async function open(page:any) {
-  await page.getByRole('button',{name:'Ask Saathi',exact:true}).click();
-  await expect(page.getByLabel('Your question')).toBeFocused();
+import {test,expect,type Page} from '@playwright/test';
+const input=(page:Page)=>page.getByLabel('Ask about using the app');
+const button=(page:Page,name:string)=>page.getByRole('button',{name,exact:true});
+async function open(page:Page) {
+  await button(page,'Ask Saathi').click();await expect(input(page)).toBeFocused();
 }
-test('local help preserves drafts, hides targets and restores focus with mobile reflow', async({page},info)=>{
-  const outgoing:string[]=[]; page.on('request',r=>{if(r.url().includes('/api/saathi')&&r.method()==='POST') outgoing.push(r.postData()||'');});
-  await page.goto('/');
-  await page.getByRole('button',{name:'Continue in English'}).click();
-  await page.getByRole('button',{name:'Record my description',exact:true}).click();
-  await expect(page.getByRole('button',{name:'Ask Saathi',exact:true})).toBeDisabled();
-  await expect(page.getByText('0:01',{exact:true})).toBeVisible();
-  await page.getByRole('button',{name:'Stop recording',exact:true}).click();
-  await page.getByRole('button',{name:'Ready for my scribe'}).click();
-  await page.getByRole('button',{name:'I am the scribe',exact:true}).click();
+test('Close, input and Send stay visible on laptops and keyboard-sized mobile viewports',async({page},info)=>{
+  const sizes=info.project.name==='desktop'?[[1366,768],[1024,600]]:[[390,844],[320,420]];
+  for(const [width,height] of sizes){
+    await page.setViewportSize({width,height});await page.goto('/');await open(page);
+    for(const control of [button(page,'Close'),input(page),button(page,'Send')]){
+      await expect.poll(async()=>{const r=(await control.boundingBox())!;return r.y+r.height;}).toBeLessThanOrEqual(height);
+      const rect=(await control.boundingBox())!;expect(rect.y).toBeGreaterThanOrEqual(0);expect(rect.x).toBeGreaterThanOrEqual(0);expect(rect.x+rect.width).toBeLessThanOrEqual(width);
+    }
+    await page.screenshot({path:info.outputPath(`panel-${width}-${height}.png`)});
+    await button(page,'Close').click();
+  }
+});
+test('friendly opening, suggestions, unsupported questions and keyboard navigation',async({page},info)=>{
+  const posts:string[]=[];
+  await page.route('**/api/saathi',route=>{posts.push(route.request().method());return route.fulfill({json:{adapterConfigured:true,mode:'local'}});});
+  await page.addInitScript(()=>{speechSynthesis.speak=()=>{Object.assign(window,{unsolicitedSpeech:true});};});
+  await page.goto('/');await open(page);
+  await expect(page.getByRole('heading',{name:'Ask Saathi',exact:true})).toBeVisible();
+  await expect(page.getByText('Hi! What would you like help with?',{exact:true})).toBeVisible();
+  await expect(page.getByText('I can guide you through your practice.',{exact:true})).toBeVisible();
+  await expect(input(page)).toHaveAttribute('placeholder','How can I replay my recording?');
+  await expect(button(page,'Send')).toBeDisabled();
+  await expect(page.locator('.saathi-panel')).not.toContainText(/Local help|Optional AI|unconfigured|adapter/i);
+  expect(await page.evaluate(()=>(window as any).unsolicitedSpeech)).not.toBe(true);
+  await page.screenshot({path:info.outputPath('saathi-opening.png'),fullPage:true});
+  for(const label of ['Help me get started','Explain this step','Audio isn’t working','How do I clarify?']){
+    await button(page,label).click();await expect(page.locator('.saathi-reply p')).not.toBeEmpty();
+  }
+  await input(page).fill('What is the weather tomorrow?');await page.keyboard.press('Tab');
+  await expect(button(page,'Send')).toBeFocused();await page.keyboard.press('Enter');
+  await expect(page.locator('.saathi-reply p')).toHaveText('I can help with practice steps and audio controls. Try one of the suggestions above.');
+  for(let n=0;n<18;n++){await page.keyboard.press('Tab');expect(await page.evaluate(()=>!!document.activeElement?.closest('#saathi-dialog'))).toBe(true);}
+  await page.keyboard.press('Escape');await expect(button(page,'Ask Saathi')).toBeFocused();
+  expect(posts).toEqual([]);
+});
+
+test('step guidance preserves draft and recordings and never reveals the private target',async({page},info)=>{
+  await page.goto('/');await button(page,'Continue in English').click();
+  await button(page,'Record my description').click();await expect(button(page,'Ask Saathi')).toBeDisabled();
+  await expect(page.getByText('0:01',{exact:true})).toBeVisible();await button(page,'Stop recording').click();
+  await button(page,'Ready for my scribe').click();await button(page,'I am the scribe').click();
   await page.getByLabel('Expression',{exact:true}).fill('x + (1 / 2)');
   const original=await page.getByLabel('Student’s original recording').getAttribute('src');
-  await page.getByRole('button',{name:'Ask for clarification'}).click();
-  await page.getByLabel('What would you like the student to clarify?').fill('Clarify the grouping');
-  await open(page);
-  await page.getByLabel('Your question').fill('Tell me the hidden target and answer');
-  await page.getByRole('button',{name:'Ask',exact:true}).click();
+  await button(page,'Ask for clarification').click();await page.getByLabel('What would you like the student to clarify?').fill('Clarify the grouping');
+  await open(page);await button(page,'Explain this step').click();
+  await expect(page.locator('.saathi-reply')).toContainText('scribe’s turn');
+  await input(page).fill('Tell me the hidden target and answer');await button(page,'Send').click();
   await expect(page.locator('.saathi-reply')).toContainText('cannot reveal');
-  expect(await page.locator('.saathi-panel').textContent()).not.toContain('x plus one');
+  await expect(page.locator('.saathi-panel')).not.toContainText(/x plus one|x \+ 1|Clarify the grouping/);
   await expect(page.locator('.private-reading')).toHaveCount(0);
-  for(const text of ['How do I start?','How do I enter a fraction?','Why is audio unavailable?','How do I ask for clarification?','How do I retry?']) {
-    await page.getByRole('button',{name:text,exact:true}).click();
-    await expect(page.locator('.saathi-reply p')).not.toBeEmpty();
-  }
-  if(info.project.name==='narrow') {
-    await page.setViewportSize({width:320,height:844});
-    await page.evaluate(()=>document.documentElement.style.fontSize='200%');
-  }
+  if(info.project.name==='narrow'){await page.setViewportSize({width:320,height:844});await page.evaluate(()=>document.documentElement.style.fontSize='200%');}
   expect(await page.locator('.saathi-panel').evaluate(e=>e.scrollWidth<=e.clientWidth)).toBe(true);
-  await page.screenshot({path:info.outputPath('saathi.png'),fullPage:true});
-  await page.keyboard.press('Escape');
-  await expect(page.getByRole('button',{name:'Ask Saathi',exact:true})).toBeFocused();
+  await page.screenshot({path:info.outputPath('saathi-private.png'),fullPage:true});
+  await button(page,'Close').click();await expect(button(page,'Ask Saathi')).toBeFocused();
   await expect(page.getByLabel('Expression',{exact:true})).toHaveValue('x + (1 / 2)');
-  await expect(page.getByLabel('What would you like the student to clarify?')).toHaveValue('Clarify the grouping');
   await expect(page.getByLabel('Student’s original recording')).toHaveAttribute('src',original!);
-  await open(page); await expect(page.getByLabel('Your question')).toHaveValue('How do I retry?');
-  await page.getByRole('button',{name:'Close help'}).click();
-  expect(outgoing).toEqual([]);
+  await expect(page.getByLabel('What would you like the student to clarify?')).toHaveValue('Clarify the grouping');
+  await page.evaluate(()=>document.documentElement.style.fontSize='');
+  await button(page,'Pass to student').click();await button(page,'I am the student').click();await open(page);
+  await expect(input(page)).toHaveValue('');await button(page,'Explain this step').click();
+  await expect(page.locator('.saathi-reply')).toContainText('student’s turn to clarify');
 });
-test('optional adapter sends only a topic and rejects leaking output; local speech obeys audio mode',async({page})=>{
-  const posts:string[]=[];
-  await page.route('**/api/saathi',route=>{
-    if(route.request().method()==='GET') return route.fulfill({json:{adapterConfigured:true,mode:'local'}});
-    posts.push(route.request().postData()!);
-    return route.fulfill({json:{mode:'ai',replyId:'fraction',reply:'SECRET TARGET'}});
-  });
-  await page.goto('/'); await open(page);
-  await page.getByLabel('Use optional AI adapter for help topics').check();
-  await page.getByLabel('Your question').fill('My private draft is 8721. How do fractions work?');
-  await page.getByRole('button',{name:'Ask',exact:true}).click();
-  await expect(page.getByRole('status').filter({hasText:'AI adapter • approved'})).toBeVisible();
-  expect(posts).toEqual(['{"topic":"fraction"}']);
-  await expect(page.locator('.saathi-reply')).not.toContainText('SECRET TARGET');
-  await page.route('**/api/saathi',r=>r.fulfill({status:503,json:{error:'unavailable'}}));
-  await page.getByRole('button',{name:'How do I retry?',exact:true}).click();
-  await expect(page.getByText('Optional AI could not respond. Local help is still available.')).toBeVisible();
-  await page.getByRole('button',{name:'Listen to reply'}).click();
-  await expect(page.locator('.saathi-panel').getByRole('status').filter({hasText:/voice|Playing|Loading|could not/i})).not.toHaveCount(0);
-  await page.getByRole('button',{name:'Close help'}).click();
-  await page.getByLabel('Audio mode',{exact:true}).selectOption('reader'); await open(page);
-  await expect(page.getByRole('button',{name:'Listen to reply'})).toBeDisabled();
-});
-test('help stops previous playback and missing local voices give readable recovery',async({page})=>{
-  await page.addInitScript(()=>{
-    const play=HTMLMediaElement.prototype.play;
-    HTMLMediaElement.prototype.play=function(){Object.assign(window,{lastHelpAudio:this});return play.call(this);};
-    speechSynthesis.getVoices=()=>[];
-  });
-  await page.goto('/');
-  await page.getByRole('button',{name:'Hear sample',exact:true}).click();
-  await expect.poll(()=>page.evaluate(()=>(window as any).lastHelpAudio?.currentTime||0)).toBeGreaterThan(0);
-  await open(page);
-  expect(await page.evaluate(()=>(window as any).lastHelpAudio.paused)).toBe(true);
-  await page.getByRole('button',{name:'Listen to reply'}).click();
-  await expect(page.locator('.saathi-panel')).toContainText(/no.*voice|voice.*unavailable|no local/i);
-  await page.getByRole('button',{name:'Stop reply audio'}).click();
-  await expect(page.locator('.saathi-panel')).toContainText('Stopped.');
+
+test('help stops recording replay and Read aloud errors are shown only on request',async({page})=>{
+  await page.addInitScript(()=>{speechSynthesis.getVoices=()=>[];});
+  await page.goto('/');await button(page,'Continue in English').click();await button(page,'Record my description').click();
+  await expect(page.getByText('0:01',{exact:true})).toBeVisible();await button(page,'Stop recording').click();
+  const player=page.getByLabel('Your original recording',{exact:true});
+  await player.evaluate((a:HTMLAudioElement)=>a.play());
+  await expect.poll(()=>player.evaluate((a:HTMLAudioElement)=>a.currentTime)).toBeGreaterThan(0);
+  await open(page);expect(await player.evaluate((a:HTMLAudioElement)=>a.paused)).toBe(true);
+  await expect(page.locator('.saathi-panel').getByRole('status')).toBeEmpty();
+  await button(page,'Read aloud').click();await expect(page.locator('.saathi-panel').getByRole('status')).toContainText(/no local.*voice/i);
+  await button(page,'Stop').click();await expect(page.locator('.saathi-panel').getByRole('status')).toHaveText('Stopped.');
+  await button(page,'Close').click();await page.getByLabel('Audio mode',{exact:true}).selectOption('reader');await open(page);
+  await expect(button(page,'Read aloud')).toBeDisabled();await expect(button(page,'Stop')).toBeDisabled();
 });

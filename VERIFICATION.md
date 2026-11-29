@@ -1,5 +1,9 @@
 # Verification for the 30 November submission
 
+## Ask Saathi UX - 29 November 2026
+
+Reused local help with the requested friendly opening, suggestions, Send/Close and stage/role-specific guidance. Removed permanent local/adapter configuration notices from the user-facing panel; developer diagnostics remain documented. No new provider, dependency, paid call or automatic speech was added. A keyboard focus-wrap gap found during testing was fixed; the composer/header stay outside scrollable guidance. Target privacy, deterministic comparison, drafts, shared audio ownership and motion preferences are preserved. [Scope, actual affected checks and manual limits](release/SAATHI_UX.md).
+
 ## Submission team/contact update - 29 November 2026
 
 Owner-supplied team lead P Sai Bharath, members Sai Bharath S and Nitya Malkudkar, and public lead email saibharathrahul@gmail.com are recorded in the deck, public PDF and [current checklist](release/SUBMISSION_CHECKLIST.md). No team name or additional member roles were assigned. Phone/private contact values are excluded from repository material and PDF; any required private fields must be entered directly in the portal. PDF layout and public-contact exclusion were checked; existing deployment/test evidence is reused. Hosting reports version 1 active/public. No new physical microphone, screen-reader, language-review or video result is claimed.

@@ -12,10 +12,10 @@ test('mascot clears practice controls and sheet retains keyboard access',async({
     await clearOf(page,page.getByRole('button',{name:'Continue in English'}));
     await page.screenshot({path:info.outputPath(`launcher-${width}.png`),fullPage:true});
     await launcher.focus();await page.keyboard.press('Enter');
-    await expect(launcher).toBeHidden();await expect(page.getByLabel('Your question')).toBeFocused();
+    await expect(launcher).toBeHidden();await expect(page.getByLabel('Ask about using the app')).toBeFocused();
     expect(await page.evaluate(()=>(window as any).unsolicited)).not.toBe(true);
     if(width<=430) await page.setViewportSize({width,height:420});
-    const close=page.getByRole('button',{name:'Close help'}), input=page.getByLabel('Your question');
+    const close=page.getByRole('button',{name:'Close'}), input=page.getByLabel('Ask about using the app');
     await input.fill('How do I start?');
     for(const control of [close,input]){
       await expect.poll(async()=>{const r=(await control.boundingBox())!;return r.y+r.height;}).toBeLessThanOrEqual(width<=430?421:845);

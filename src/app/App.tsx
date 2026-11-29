@@ -201,7 +201,7 @@ export default function App() {
             </div>
           </div>
           <div className="header-tools">
-            <SaathiPanel scope={`${session.stage}:${session.attempt}:${locale}`} recording={recording} />
+            <SaathiPanel scope={`${session.stage}:${session.attempt}:${locale}`} stage={session.stage} recording={recording} />
             <span className="language-label">
               {copy.english}
               <span className="small">{copy.available}</span>

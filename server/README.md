@@ -1,8 +1,10 @@
 # Optional Saathi adapter
 
+The current user-facing Ask Saathi panel always uses local guidance and does not discover/call this adapter. Configuration/status remain developer diagnostics at `/api/saathi`; no Local help heading, adapter availability message or opt-in switch is shown in the panel. The API contract/tests below remain available for development, but configuring it does not turn the current panel into live AI. Local guidance receives only the workflow stage; targets, exercise IDs, drafts and recordings are not passed to it. The panel displays Read aloud/Stop status only when requested or blocked by recording/audio mode.
+
 Core local help works without this service, credentials or a network connection. Compose runs this service internally and proxies `/api/saathi` through the same localhost origin. It has no published port and no access to targets, drafts or recordings. Help is English only.
 
-Default: `GET /api/saathi` reports `mode: local`, `adapterConfigured: false`. No provider call occurs. The panel displays the active mode and requires opt-in before trying the optional adapter.
+Default: `GET /api/saathi` reports `mode: local`, `adapterConfigured: false`. No provider call occurs. This response is for developer diagnostics; the current panel remains local.
 
 To configure an existing **server-side adapter**, supply `SAATHI_ADAPTER_URL` (HTTPS) and `SAATHI_ADAPTER_KEY` as server environment variables, then recreate the help service. Never use `VITE_` variables or put credentials in source/build arguments. Keep any local environment files ignored. These values are runtime-only; Compose's help container environment is visible to local Docker administrators.
 

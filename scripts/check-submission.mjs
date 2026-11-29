@@ -15,6 +15,7 @@ const docs = [
   "release/PUBLICATION.md",
   "release/LIVE_DEPLOYMENT.md",
   "release/SUBMISSION_CHECKLIST.md",
+  "release/SAATHI_UX.md",
 ];
 for (const file of docs) {
   const text = fs.readFileSync(file, "utf8");

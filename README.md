@@ -4,6 +4,8 @@ A browser-local rehearsal for a student and a human scribe. Privately explore a 
 
 **Live HTTPS app:** https://maths-scribe-rehearsal.hardyoak.chatgpt.site/ — [actual hosted checks and limits](release/LIVE_DEPLOYMENT.md).
 
+Ask Saathi uses local practice guidance for the current workflow step. Its opening greeting and four suggestions provide app help; unsupported questions receive a bounded recovery message. It never receives the target, expression draft or recordings, reveals a scribe answer, changes comparison results or speaks automatically. Read aloud/Stop are optional; adapter configuration is kept in [developer diagnostics](server/README.md).
+
 **Public source release: no prerecorded audio is included.** All 258 existing provider recordings are preserved privately and excluded from Git history. The build detects the files actually present. Without recordings it uses a matching installed local speech voice, or explicitly reports unavailable narration and keeps structural text readable. User microphone recording and replay remain available. No secrets, cloud AI or transcription are required. Saathi is local English catalog help, not live AI.
 
 ## Start without secrets

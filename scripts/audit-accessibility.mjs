@@ -33,7 +33,7 @@ for (const width of [1440, 390, 320]) {
   }
   await page.goto(process.env.PRACTICE_URL || 'http://localhost:8080');
   await check('welcome');
-  await button('Ask Saathi').click(); await check('help'); await button('Close help').click();
+  await button('Ask Saathi').click(); await check('help'); await button('Close').click();
   await button('Continue in English').click();
   await button('I’m ready for private listening').click();
   await button('Play whole expression').click();

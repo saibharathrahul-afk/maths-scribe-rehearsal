@@ -36,8 +36,8 @@ test('speaking animation follows actual speech start and Stop',async({page})=>{
   });
   await page.goto('/');await page.getByRole('button',{name:'Ask Saathi',exact:true}).click();
   await expect(page.locator('.is-speaking')).toHaveCount(0);
-  await page.getByRole('button',{name:'Listen to reply'}).click();
+  await page.getByRole('button',{name:'Read aloud'}).click();
   await page.evaluate(()=>(window as any).testUtterance.onstart({}));
   await expect(page.locator('.is-speaking')).toHaveCount(1);
-  await page.getByRole('button',{name:'Stop reply audio'}).click();await expect(page.locator('.is-speaking')).toHaveCount(0);
+  await page.getByRole('button',{name:'Stop',exact:true}).click();await expect(page.locator('.is-speaking')).toHaveCount(0);
 });
