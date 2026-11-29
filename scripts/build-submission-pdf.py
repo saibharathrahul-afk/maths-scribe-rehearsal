@@ -14,7 +14,7 @@ out = root / 'output/pdf/Maths-Scribe-Rehearsal-Submission.pdf'
 out.parent.mkdir(parents=True, exist_ok=True)
 c = canvas.Canvas(str(out), pagesize=(960, 600))
 c.setTitle('Maths Scribe Rehearsal - submission brief')
-c.setAuthor('Maths Scribe Rehearsal contributors')
+c.setAuthor('P Sai Bharath; Sai Bharath S; Nitya Malkudkar')
 def plain(s):
     for a,b in {'\u2018':"'",'\u2019':"'",'\u201c':'"','\u201d':'"','\u2013':'-','\u2014':'-','\u2192':' / '}.items(): s=s.replace(a,b)
     return s

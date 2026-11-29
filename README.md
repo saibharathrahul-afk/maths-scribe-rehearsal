@@ -71,6 +71,7 @@ For HTTPS, prepare a static build from clean source and follow [deployment prepa
 - [Publication status](release/PUBLICATION.md)
 - [2:55 demo script](DEMO_SCRIPT.md) - a plan, not a recorded or timed human rehearsal
 - [Slide manuscript](release/SUBMISSION_DECK.md) and [PDF brief](output/pdf/Maths-Scribe-Rehearsal-Submission.pdf)
+- [Current submission checklist and public team details](release/SUBMISSION_CHECKLIST.md)
 - [Architecture](ARCHITECTURE.md), [design history](DESIGN.md), [decisions](DECISIONS.md), [audio provenance](AUDIO_PROVENANCE.md)
 
-Team/contact, recorded video, human review and portal-specific fields remain pending. No Wispr Flow SDK integration, accessibility certification, customer traction or paid demand is claimed. Historic documents describing bundled local recordings are context; the public-release scope above governs what this repository supplies.
+Team lead P Sai Bharath and members Sai Bharath S and Nitya Malkudkar are supplied. Public contact: saibharathrahul@gmail.com. Team name/additional roles if required, recorded video, human review and portal-specific fields remain pending; see the current submission checklist. No Wispr Flow SDK integration, accessibility certification, customer traction or paid demand is claimed. Historic documents describing bundled local recordings are context; the public-release scope above governs what this repository supplies.

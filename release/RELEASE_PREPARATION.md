@@ -1,5 +1,7 @@
 # Release preparation - 29 November 2026
 
+Historical preparation snapshot. Public source and HTTPS deployment were subsequently completed; use [current submission checklist](SUBMISSION_CHECKLIST.md) and [live deployment evidence](LIVE_DEPLOYMENT.md) for current readiness. Team names and public lead contact are now supplied. Private contact values are not stored here.
+
 ## Ready locally
 
 - Manual-testing app started and HTTP 200 checked at **http://127.0.0.1:5173/**. It uses the existing local audio; no feature or cosmetic changes were made. Do not refresh a session with valuable recordings/drafts.
@@ -21,6 +23,6 @@
 
 1. **Audio distribution:** owner has not confirmed any audio release. 43 Zira English WAVs need generation-machine/output rights or replacement; 43 ElevenLabs Kannada MP3s need generation-time plan/output entitlement (owner checking, no separate permission reported); 172 original regional eSpeak WAVs need owner publication approval with the retained output/licence provenance. Exact paths/hashes are in [AUDIO_INVENTORY.json](AUDIO_INVENTORY.json). Official Eleven v3 GA predates generation; no assumption about account-plan rights is made. [Smallest replacement proposal](AUDIO_RIGHTS.md#smallest-replacement-proposal-not-applied) is documented, not applied. No paid generation occurred.
 2. **Public verification:** no repo/deployment URL exists because publishing the complete app would distribute held audio. Sites authentication is available, and the static package is prepared; actual public playback, secure-context headers and real permission prompt remain unverified until an authorised rights-cleared deployment exists.
-3. **Submission completion:** team/member/contact details, portal-specific fields, a real timed rehearsal/video and actual hardware/screen-reader/native-language review are still missing. The PDF content is ready; these fields and any portal-mandated format/page limit must be finalised before submission. Market range is a transparent planning scenario, not validated demand.
+3. **Submission completion:** the supplied lead/member names and public lead email are recorded in SUBMISSION_CHECKLIST.md. Team name/additional roles if required, portal-specific fields, a timed rehearsal/video and actual hardware/screen-reader/native-language review remain pending. The PDF content is ready; these fields and any portal-mandated format/page limit must be finalised before submission. Market range is a transparent planning scenario, not validated demand.
 
 The app is for practice, not live examination use. Saathi remains local help, regional speech quality varies, and no certification/participant validation is claimed.

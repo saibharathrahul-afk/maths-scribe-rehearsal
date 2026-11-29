@@ -1,5 +1,9 @@
 # Verification for the 30 November submission
 
+## Submission team/contact update - 29 November 2026
+
+Owner-supplied team lead P Sai Bharath, members Sai Bharath S and Nitya Malkudkar, and public lead email saibharathrahul@gmail.com are recorded in the deck, public PDF and [current checklist](release/SUBMISSION_CHECKLIST.md). No team name or additional member roles were assigned. Phone/private contact values are excluded from repository material and PDF; any required private fields must be entered directly in the portal. PDF layout and public-contact exclusion were checked; existing deployment/test evidence is reused. Hosting reports version 1 active/public. No new physical microphone, screen-reader, language-review or video result is claimed.
+
 ## Public HTTPS deployment - 29 November 2026
 
 Published https://maths-scribe-rehearsal.hardyoak.chatgpt.site/ with public anonymous access through Sites. The frontend matches source-only GitHub commit `6f8a045`; no held media or credentials were uploaded. Anonymous load/refresh, built JS/CSS/SVG matches, local Saathi, secure context/self microphone policy and browser-enforced denied-permission recovery passed. **14 hosted desktop/narrow browser tests passed**, using synthetic capture and explicitly simulated failure/speech cases. Physical microphone/speaker output, native prompt UI, screen readers and native-language approval remain unverified. Details and current evidence: [live deployment](release/LIVE_DEPLOYMENT.md). No purchase/paid generation was used; no application or styling change was required.
