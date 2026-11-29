@@ -1,0 +1,690 @@
+[
+  {
+    "id": "preview",
+    "text": "സ്വകാര്യമായി പരിശോധിച്ച് ഗണിത വ്യഞ്ജകം വിവരിക്കുക. തുടർന്ന് ഉപകരണം എഴുത്തുസഹായിക്ക് നൽകുക.",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "9be0a7d4ad3bbdb5aacd596b92a242540cb44dfaf54285893248141065dd80a8",
+      "wavSha256": "fcbdc5fccbc3a0955baeac7817903f78c5aea29bddd257c23b88448984a8ca88"
+    }
+  },
+  {
+    "id": "match",
+    "text": "നിങ്ങളുടെ എൻട്രി ലക്ഷ്യവുമായി പൊരുത്തപ്പെടുന്നു. വ്യഞ്ജകങ്ങൾ ഒരേ നിർവചനമേഖലയിൽ ഒരേ ഗണിതമൂല്യം നൽകുന്നു.",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "7ec00602488be797214914d9d2674384b3d9932e4d1e35ca91e2b9b0a5966791",
+      "wavSha256": "9fc76fd580f945aac8d88be0e40c48f9cf3a523cda3a55453779d93d494e4a3d"
+    }
+  },
+  {
+    "id": "sum-fraction-whole",
+    "text": "ഭിന്നം: അംശം തുക: x; കൂട്ടുക ഒന്ന്; തുക അവസാനിച്ചു; ഛേദം രണ്ട്; ഭിന്നം അവസാനിച്ചു",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "2cd737a332329eebb1a5b28ea92c45f13509ef5bf2b2fabc601ecee7067481d6",
+      "wavSha256": "2239d47e12fc8f9c8e33868bbb44768cd1b015f194a222c95eb11c296346e495"
+    }
+  },
+  {
+    "id": "sum-fraction-contrast",
+    "text": "തുക: x; കൂട്ടുക ഭിന്നം: അംശം ഒന്ന്; ഛേദം രണ്ട്; ഭിന്നം അവസാനിച്ചു; തുക അവസാനിച്ചു",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "ec2ae6af3dc52235025a935b6df80cf5f34081d74df72f32fa73e3cd4ab77c6a",
+      "wavSha256": "c6e3ebc2bcb25c1d04b1cf60db3ada334060243886fc8fb70bf11731b99cf064"
+    }
+  },
+  {
+    "id": "sum-fraction-part-0",
+    "text": "തുക: x; കൂട്ടുക ഒന്ന്; തുക അവസാനിച്ചു",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "e761df2b9812f7210e6bdf1b8a23fe16bf5850cb2781ff26b47ea048b55b9853",
+      "wavSha256": "49f1ebb8fa1f2d7640bada95f582e7a5c1b7f43f8447d83350e3d0bd879ea612"
+    }
+  },
+  {
+    "id": "sum-fraction-part-1",
+    "text": "രണ്ട്",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "29d9c72c07923989e15805c42f2267ea385ccecee7f34d96bdd097a914bc2007",
+      "wavSha256": "602c73dc2759174a929def878d5bda9529a570e9e45818ee5eaa86055cc69ba8"
+    }
+  },
+  {
+    "id": "sum-fraction-feedback",
+    "text": "ലക്ഷ്യം മുഴുവൻ തുകയെയും രണ്ടുകൊണ്ട് ഹരിക്കുന്നു. നിങ്ങളുടെ എൻട്രി ഒന്നിനെ മാത്രം രണ്ടുകൊണ്ട് ഹരിക്കുന്നു. ചില x മൂല്യങ്ങളിൽ വ്യഞ്ജകങ്ങളുടെ മൂല്യമോ നിർവചനമേഖലയോ വ്യത്യസ്തമാണ്.",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "563053cacea37aadbd56d005998b24139ad549d9ee26b96bb4d15d574d4715f3",
+      "wavSha256": "19d8d842d3cf53a856fdb9adfee8fcaa730e68d372b9cf7f68eb7ab4aef3525d"
+    }
+  },
+  {
+    "id": "difference-fraction-whole",
+    "text": "ഭിന്നം: അംശം വ്യത്യാസം: x; കുറയ്ക്കുക മൂന്ന്; വ്യത്യാസം അവസാനിച്ചു; ഛേദം നാല്; ഭിന്നം അവസാനിച്ചു",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "38a172b1440c73a215e6cfd9dec99d64f52f02f653f6d028f52d6899bf98df6f",
+      "wavSha256": "43fddeb600f45413fed6b94436cdaaffca0b5be208a717ab5fdf82649191a372"
+    }
+  },
+  {
+    "id": "difference-fraction-contrast",
+    "text": "വ്യത്യാസം: x; കുറയ്ക്കുക ഭിന്നം: അംശം മൂന്ന്; ഛേദം നാല്; ഭിന്നം അവസാനിച്ചു; വ്യത്യാസം അവസാനിച്ചു",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "a33fb23fb5ac6edaf2cb37660a4e660d5371eb00daafbcd5d26dc15da039c72c",
+      "wavSha256": "dcde81609273a67caab997bd37fcb288d020c21b3eecf80fbbfae3f5860a2c54"
+    }
+  },
+  {
+    "id": "difference-fraction-part-0",
+    "text": "വ്യത്യാസം: x; കുറയ്ക്കുക മൂന്ന്; വ്യത്യാസം അവസാനിച്ചു",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "f1795367f45f977d86caa913edf65fbf3018a53a247c29bcf503bceb20a04188",
+      "wavSha256": "7446e0c87c5e4bec8854e47d7e5108d63e28213bfc9a9363f8f60b5c66b31bf4"
+    }
+  },
+  {
+    "id": "difference-fraction-part-1",
+    "text": "നാല്",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "0ad1165f0e94bc42a73d0ccc7e15373563438df3f17de8933b484c738850afd0",
+      "wavSha256": "88cea67e005252f6ca9a4eebaeb85c110b57838f383b0f7de5e72f58ae1cae07"
+    }
+  },
+  {
+    "id": "difference-fraction-feedback",
+    "text": "ലക്ഷ്യം മുഴുവൻ വ്യത്യാസത്തെയും നാലുകൊണ്ട് ഹരിക്കുന്നു. നിങ്ങളുടെ എൻട്രി മൂന്നിനെ മാത്രം നാലുകൊണ്ട് ഹരിക്കുന്നു. ചില x മൂല്യങ്ങളിൽ വ്യഞ്ജകങ്ങളുടെ മൂല്യമോ നിർവചനമേഖലയോ വ്യത്യസ്തമാണ്.",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "9a27e7515f2740eb214a70ab69339a220adb8e00052564d33b3f712ea036a741",
+      "wavSha256": "2a99d90bbae2b9e3562b4683aba75a2f92c6cd3f13265b68a786e64f64a2f395"
+    }
+  },
+  {
+    "id": "denominator-group-whole",
+    "text": "ഭിന്നം: അംശം ഒന്ന്; ഛേദം തുക: x; കൂട്ടുക രണ്ട്; തുക അവസാനിച്ചു; ഭിന്നം അവസാനിച്ചു",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "fa5747449bd7b5d30f2e90ff3e840a617489e3fa021b80b00ecfebc83beb3b32",
+      "wavSha256": "82a7cfed4897157f64dfc4173eee6821886e610b8de2f66716890d76548bf54f"
+    }
+  },
+  {
+    "id": "denominator-group-contrast",
+    "text": "തുക: ഭിന്നം: അംശം ഒന്ന്; ഛേദം x; ഭിന്നം അവസാനിച്ചു; കൂട്ടുക രണ്ട്; തുക അവസാനിച്ചു",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "eaffaebacf48188aa71e086ef36fe84f738aade53ad6c321d65e48a2c2ea1a4c",
+      "wavSha256": "4f7aa46cca553a8daddee3d5fd33658a76f72e8a73534a8e7a2e733d3e7f732e"
+    }
+  },
+  {
+    "id": "denominator-group-part-0",
+    "text": "ഒന്ന്",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "60f23f74bc96604920ae6bc872fc5982f4e60ffee1626a55a9934e73e4185940",
+      "wavSha256": "23a9decc68aba30539333c82a413ed810c7e2d30a81c3bbd026c8746608d1913"
+    }
+  },
+  {
+    "id": "denominator-group-part-1",
+    "text": "തുക: x; കൂട്ടുക രണ്ട്; തുക അവസാനിച്ചു",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "e1ba6c285471b4a4c7f2ef21f83d25c13243e432d6da44573df49ba54d759152",
+      "wavSha256": "5e7c56bcb07d8f94eba8a8a4f199fd8f1d1491945ecd695e1406e49b98a9cbe3"
+    }
+  },
+  {
+    "id": "denominator-group-feedback",
+    "text": "ലക്ഷ്യത്തിൽ x-ഉം രണ്ടും ചേർന്ന തുക ഛേദത്തിലാണ്. നിങ്ങളുടെ എൻട്രി ഒന്നിനെ x കൊണ്ട് ഹരിച്ച ശേഷം ഭിന്നത്തിന് പുറത്ത് രണ്ട് കൂട്ടുന്നു. ചില x മൂല്യങ്ങളിൽ വ്യഞ്ജകങ്ങളുടെ മൂല്യമോ നിർവചനമേഖലയോ വ്യത്യസ്തമാണ്.",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "60a35aa6b286df376162af981c9c27a6c7da90c27fad6de6780bee0dffb46ca5",
+      "wavSha256": "2aa2ddddb86eddb83f4e545aaa33397bec32226fd9ba3d8ef99d582094d76ce1"
+    }
+  },
+  {
+    "id": "nested-fraction-whole",
+    "text": "ഭിന്നം: അംശം ഭിന്നം: അംശം x; ഛേദം രണ്ട്; ഭിന്നം അവസാനിച്ചു; ഛേദം മൂന്ന്; ഭിന്നം അവസാനിച്ചു",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "3aa253210f34825c031759112c2938f3a775f8c4cdf183d62cdb7f50a49594b7",
+      "wavSha256": "d0cc0bd13784bcf99adf4261e9fc1bb9176df29e6b40447d40f9e7af21921d39"
+    }
+  },
+  {
+    "id": "nested-fraction-contrast",
+    "text": "ഭിന്നം: അംശം x; ഛേദം ഭിന്നം: അംശം രണ്ട്; ഛേദം മൂന്ന്; ഭിന്നം അവസാനിച്ചു; ഭിന്നം അവസാനിച്ചു",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "a7f140959d54d9a57efbd4ca684f9d8a59561022ce08b1a38401815d52e28e03",
+      "wavSha256": "ef00599d4506135e85a67c4500862e73ef126dcfaa1ed651558da8138dd16df3"
+    }
+  },
+  {
+    "id": "nested-fraction-part-0",
+    "text": "ഭിന്നം: അംശം x; ഛേദം രണ്ട്; ഭിന്നം അവസാനിച്ചു",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "3a5f0817ed0e986d57ee4220f2473038a6586f0669fa6f213ca90fdb6a29a887",
+      "wavSha256": "2474f93be527eaad6946374ecb3a90418e41e641bc8801ee36f01c5b6c9ed90a"
+    }
+  },
+  {
+    "id": "nested-fraction-part-1",
+    "text": "മൂന്ന്",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "c3e7258177d30349cc46fbf1244efc3cf2f755a12f8066e2f038447666fb2448",
+      "wavSha256": "cfa61dfc61ad931404b5d5f6dc26870d92ac366c226efe6089a2676454891644"
+    }
+  },
+  {
+    "id": "nested-fraction-feedback",
+    "text": "ലക്ഷ്യം x-നെ രണ്ടുകൊണ്ട് ഹരിച്ച് ആ ഫലത്തെ മൂന്നുകൊണ്ട് ഹരിക്കുന്നു. നിങ്ങളുടെ എൻട്രി x-നെ മൂന്നിൽ രണ്ട് എന്ന ഭിന്നം കൊണ്ട് ഹരിക്കുന്നു. ചില x മൂല്യങ്ങളിൽ വ്യഞ്ജകങ്ങളുടെ മൂല്യമോ നിർവചനമേഖലയോ വ്യത്യസ്തമാണ്.",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "c2791deab5a64ef1b4aa598b49c075160fb18ce0ad4b84a9638a4f80ac61b6d6",
+      "wavSha256": "9d98a17969ed1524a5822d7ad9772ffd42bd0dfbc6190c9f0d6f21c327e5f284"
+    }
+  },
+  {
+    "id": "subtract-sum-whole",
+    "text": "വ്യത്യാസം: x; കുറയ്ക്കുക തുക: രണ്ട്; കൂട്ടുക ഒന്ന്; തുക അവസാനിച്ചു; വ്യത്യാസം അവസാനിച്ചു",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "8efbe9c3f970f5dae6d0aa5fd54d022afe6c9d7bfb000649e9e59a105708c188",
+      "wavSha256": "6cd3390d097e8366589f28b77fa9cc2cf574032a1fb5c143d76ed608ac0abdea"
+    }
+  },
+  {
+    "id": "subtract-sum-contrast",
+    "text": "തുക: വ്യത്യാസം: x; കുറയ്ക്കുക രണ്ട്; വ്യത്യാസം അവസാനിച്ചു; കൂട്ടുക ഒന്ന്; തുക അവസാനിച്ചു",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "64819681cc40adda67a069b4723b2d5e439ef7a576ba20e44e156014a78781aa",
+      "wavSha256": "b0ac021ccc7aaddc80636987ac7e11cf8b1572a40d4f45914b1bcda4ed5a23c4"
+    }
+  },
+  {
+    "id": "subtract-sum-part-0",
+    "text": "x",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881",
+      "wavSha256": "0baf1f6d080f03ef064e86b87eb71c7e8bbf0baa8f1fa5c3b8dc364ca55741f8"
+    }
+  },
+  {
+    "id": "subtract-sum-part-1",
+    "text": "തുക: രണ്ട്; കൂട്ടുക ഒന്ന്; തുക അവസാനിച്ചു",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "4c0b177ded190f2ed5a731c6f07a9d087a6d0ea64a73f4ce3c0356c42feaff84",
+      "wavSha256": "8d8522ec3d4ec004a6e717658274c1251716ae50fd9086463738936593a152e8"
+    }
+  },
+  {
+    "id": "subtract-sum-feedback",
+    "text": "ലക്ഷ്യം x-ൽ നിന്ന് രണ്ടിന്റെയും ഒന്നിന്റെയും മുഴുവൻ തുക കുറയ്ക്കുന്നു. നിങ്ങളുടെ എൻട്രി x-ൽ നിന്ന് രണ്ട് കുറച്ച് പിന്നീട് ഒന്ന് കൂട്ടുന്നു. ചില x മൂല്യങ്ങളിൽ വ്യഞ്ജകങ്ങളുടെ മൂല്യമോ നിർവചനമേഖലയോ വ്യത്യസ്തമാണ്.",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "4de5bedd2e7b437b30dd95bbd6b533aadf2df9edb52a462b67308ea3981bf264",
+      "wavSha256": "240f6562c0afaf71b1a1d7e7dc533991ca91b6b7970cd8d41eeedc46a9d23955"
+    }
+  },
+  {
+    "id": "subtract-difference-whole",
+    "text": "വ്യത്യാസം: x; കുറയ്ക്കുക വ്യത്യാസം: രണ്ട്; കുറയ്ക്കുക ഒന്ന്; വ്യത്യാസം അവസാനിച്ചു; വ്യത്യാസം അവസാനിച്ചു",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "59f9192855638ca009ef4e2a972e30064e18abf965d70fafa66740b2db7ec847",
+      "wavSha256": "88953ea1f5a586c5b98b2cebc3927357a4161cf0039f544b6a1ae4603b2d8fc9"
+    }
+  },
+  {
+    "id": "subtract-difference-contrast",
+    "text": "വ്യത്യാസം: വ്യത്യാസം: x; കുറയ്ക്കുക രണ്ട്; വ്യത്യാസം അവസാനിച്ചു; കുറയ്ക്കുക ഒന്ന്; വ്യത്യാസം അവസാനിച്ചു",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "6616a38f58364117154b45cbd25e494bd8156050bca788b19a34f0255c3e76cb",
+      "wavSha256": "b23b580fc81cc29ae0a0b57f83e2649bfdc45dcb0643f50a06e3235d754f25d8"
+    }
+  },
+  {
+    "id": "subtract-difference-part-1",
+    "text": "വ്യത്യാസം: രണ്ട്; കുറയ്ക്കുക ഒന്ന്; വ്യത്യാസം അവസാനിച്ചു",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "c4c1ee5f9f59e9c624a38f50e0f58a8cd6c7b89b9c428d233f6719ebe88c2fd5",
+      "wavSha256": "b82cfe38dda3113e64a9e29af4e917bfffaab5dd12c8ff016cd94b20c1531e3a"
+    }
+  },
+  {
+    "id": "subtract-difference-feedback",
+    "text": "ലക്ഷ്യം x-ൽ നിന്ന് രണ്ടിന്റെയും ഒന്നിന്റെയും വ്യത്യാസം കുറയ്ക്കുന്നു. നിങ്ങളുടെ എൻട്രി x-ൽ നിന്ന് രണ്ട് കുറച്ച് വീണ്ടും ഒന്ന് കുറയ്ക്കുന്നു. ചില x മൂല്യങ്ങളിൽ വ്യഞ്ജകങ്ങളുടെ മൂല്യമോ നിർവചനമേഖലയോ വ്യത്യസ്തമാണ്.",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "69d3a6af5606a0d59bb1b35f36955d24e83e804eb5b59ba3b3405e46e5ab48a3",
+      "wavSha256": "0cd7188a94b59566245c0fd5ae9588795fa143c963350138516e19b7129f9f7c"
+    }
+  },
+  {
+    "id": "sum-power-whole",
+    "text": "ഘാതം: ആധാരം തുക: x; കൂട്ടുക ഒന്ന്; തുക അവസാനിച്ചു; ഘാതാങ്കം രണ്ട്; ഘാതം അവസാനിച്ചു",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "1a791e53af3615566093c54306d02daf3fe2e757cfa39694ce0e7d33a1744937",
+      "wavSha256": "a23ecfcf5aa7b724e0abcd10246e0fef425283d67286528f6c5f59f145f2880b"
+    }
+  },
+  {
+    "id": "sum-power-contrast",
+    "text": "തുക: x; കൂട്ടുക ഘാതം: ആധാരം ഒന്ന്; ഘാതാങ്കം രണ്ട്; ഘാതം അവസാനിച്ചു; തുക അവസാനിച്ചു",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "438da96a58457d1ce754c3f149f5d2e6b187b7077eaaefba59799657be4feb43",
+      "wavSha256": "165f1540b8c8ee4a404ab6814a5224382065d353aeb15867063933a6a376c26c"
+    }
+  },
+  {
+    "id": "sum-power-feedback",
+    "text": "ലക്ഷ്യം x-ഉം ഒന്നും ചേർന്ന മുഴുവൻ തുകയുടെ വർഗം എടുക്കുന്നു. നിങ്ങളുടെ എൻട്രി ഒന്നിന്റെ മാത്രം വർഗം എടുത്ത് x കൂട്ടുന്നു. ചില x മൂല്യങ്ങളിൽ വ്യഞ്ജകങ്ങളുടെ മൂല്യമോ നിർവചനമേഖലയോ വ്യത്യസ്തമാണ്.",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "3c9390558f93d5725ace9a358a9e42eda60a2c52428d0631312185d7e684ab64",
+      "wavSha256": "ab73cbb55078226d65eae9ea620cdb317b9eeddbdd8df034213b60132afba28e"
+    }
+  },
+  {
+    "id": "power-then-add-whole",
+    "text": "തുക: ഘാതം: ആധാരം x; ഘാതാങ്കം രണ്ട്; ഘാതം അവസാനിച്ചു; കൂട്ടുക ഒന്ന്; തുക അവസാനിച്ചു",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "57b8e9d5aa6fb15ebf8e63bb4d0d0383d9f7b8aa02e0bd8fe095bbe509f8b026",
+      "wavSha256": "9eedfc724254a0d3dcfa6c505b619056953ead41f8c128f1f0ed7a371f152c22"
+    }
+  },
+  {
+    "id": "power-then-add-part-0",
+    "text": "ഘാതം: ആധാരം x; ഘാതാങ്കം രണ്ട്; ഘാതം അവസാനിച്ചു",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "767cf657ab7ea297463bd846b66b0196e147e5bbe87bc433e524a18fe9e3a070",
+      "wavSha256": "dadc793d59298c48b354f3be9bd602962f944ba8332076a1ef4d1e0f5e5632b2"
+    }
+  },
+  {
+    "id": "power-then-add-feedback",
+    "text": "ലക്ഷ്യം x-ന്റെ മാത്രം വർഗം എടുത്ത് ഒന്ന് കൂട്ടുന്നു. നിങ്ങളുടെ എൻട്രി x-ഉം ഒന്നും ചേർന്ന മുഴുവൻ തുകയുടെ വർഗം എടുക്കുന്നു. ചില x മൂല്യങ്ങളിൽ വ്യഞ്ജകങ്ങളുടെ മൂല്യമോ നിർവചനമേഖലയോ വ്യത്യസ്തമാണ്.",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "d8912b3027b091d6331bd0ce06ed52c5d1bbdac9300ed0c5df0859a98dd1000b",
+      "wavSha256": "73d3425a80801194587a38e8b007eedf1cf6ad530d165a8b29c312304bf0f382"
+    }
+  },
+  {
+    "id": "fraction-power-whole",
+    "text": "ഘാതം: ആധാരം ഭിന്നം: അംശം x; ഛേദം രണ്ട്; ഭിന്നം അവസാനിച്ചു; ഘാതാങ്കം രണ്ട്; ഘാതം അവസാനിച്ചു",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "e97c88561a43cbd3fcce093e3f6e2bf9d144ee376a71bd77414d50e81b7499ec",
+      "wavSha256": "e6dd81ca7e7a402b880958e4db1528f303b981a2401877db841054a0b4391d63"
+    }
+  },
+  {
+    "id": "fraction-power-contrast",
+    "text": "ഭിന്നം: അംശം x; ഛേദം ഘാതം: ആധാരം രണ്ട്; ഘാതാങ്കം രണ്ട്; ഘാതം അവസാനിച്ചു; ഭിന്നം അവസാനിച്ചു",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "574f85d81cf770683245d32771f192f53e18082b5bfeae13c3b92b55ea749272",
+      "wavSha256": "bfc697fe52a0d98576f864cbd3ebc0c6a8b811fba150da50c3ab07ce67279eec"
+    }
+  },
+  {
+    "id": "fraction-power-feedback",
+    "text": "ലക്ഷ്യം x-നെ രണ്ടുകൊണ്ട് ഹരിച്ച മുഴുവൻ ഭിന്നത്തിന്റെ വർഗം എടുക്കുന്നു. നിങ്ങളുടെ എൻട്രി ഛേദമായ രണ്ടിന്റെ മാത്രം വർഗം എടുക്കുന്നു. ചില x മൂല്യങ്ങളിൽ വ്യഞ്ജകങ്ങളുടെ മൂല്യമോ നിർവചനമേഖലയോ വ്യത്യസ്തമാണ്.",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "e087fca9ae4577f15d8102fef11d78bb7c14fcf2e5509a5841118a83c566eef5",
+      "wavSha256": "a40805b315adaa44553587036c1bf3727492ea70fdeb06c8ec6a654e93a61d67"
+    }
+  },
+  {
+    "id": "denominator-power-whole",
+    "text": "ഭിന്നം: അംശം ഒന്ന്; ഛേദം തുക: ഘാതം: ആധാരം x; ഘാതാങ്കം രണ്ട്; ഘാതം അവസാനിച്ചു; കൂട്ടുക ഒന്ന്; തുക അവസാനിച്ചു; ഭിന്നം അവസാനിച്ചു",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "8035ebfd990dbc0e558f93d1c4c3d1b951eb5cfa0982e73831948326fa845ef6",
+      "wavSha256": "8b3fcf065703d0c9f6845c788ea02d19ab45193a2b5cf36b4c735443e8653cbd"
+    }
+  },
+  {
+    "id": "denominator-power-contrast",
+    "text": "ഭിന്നം: അംശം ഒന്ന്; ഛേദം ഘാതം: ആധാരം തുക: x; കൂട്ടുക ഒന്ന്; തുക അവസാനിച്ചു; ഘാതാങ്കം രണ്ട്; ഘാതം അവസാനിച്ചു; ഭിന്നം അവസാനിച്ചു",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "ea2095176a7fc727d5bf84100867ea9ac845821616f0b282172678b2f440d53b",
+      "wavSha256": "7182487b98e3324aeae6973bf829ba6cb7c6fc5a29fded926697e5b9c9e60ba7"
+    }
+  },
+  {
+    "id": "denominator-power-feedback",
+    "text": "ലക്ഷ്യത്തിന്റെ ഛേദത്തിൽ x-ന്റെ മാത്രം വർഗം എടുത്ത് ഒന്ന് കൂട്ടുന്നു. നിങ്ങളുടെ എൻട്രിയുടെ ഛേദത്തിൽ x-ഉം ഒന്നും ചേർന്ന മുഴുവൻ തുകയുടെ വർഗം എടുക്കുന്നു. ചില x മൂല്യങ്ങളിൽ വ്യഞ്ജകങ്ങളുടെ മൂല്യമോ നിർവചനമേഖലയോ വ്യത്യസ്തമാണ്.",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "da3dadfcd5e01b16bba9241c2da4e399855da36e74d73168fd7d050a132ab465",
+      "wavSha256": "8fa0e84ae5faa45826d84c3b3c0700492c4706f981b71dc4e5aca7c142988e64"
+    }
+  }
+]

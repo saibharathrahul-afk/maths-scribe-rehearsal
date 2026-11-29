@@ -1,0 +1,25 @@
+import {test,expect} from '@playwright/test';
+test('language tiles, disclosure, persistence and preview cancellation',async({page},info)=>{
+  await page.addInitScript(()=>{const play=HTMLMediaElement.prototype.play;HTMLMediaElement.prototype.play=function(){Object.assign(window,{pickerAudio:this});return play.call(this);};});
+  await page.goto('/');
+  await expect(page.getByRole('heading',{name:'Which language feels comfortable?'})).toBeFocused();
+  await expect(page.locator('.language-picker').getByRole('radio')).toHaveCount(5);
+  await page.getByRole('button',{name:'Hear sample',exact:true}).click();
+  await expect.poll(()=>page.evaluate(()=>(window as any).pickerAudio?.currentTime||0)).toBeGreaterThan(0);
+  await page.getByRole('radio',{name:/English/}).focus();await page.keyboard.press('ArrowRight');
+  await expect(page.getByRole('radio',{name:/Kannada/})).toBeChecked();
+  expect(await page.evaluate(()=>(window as any).pickerAudio.paused)).toBe(true);
+  await page.reload();await expect(page.getByRole('radio',{name:/Kannada/})).toBeChecked();
+  await expect(page.getByRole('button',{name:'Continue in Kannada',exact:true})).toBeDisabled();
+  await page.getByText('Language details',{exact:true}).focus();await page.keyboard.press('Enter');
+  await expect(page.locator('.language-status')).toBeVisible();
+  await page.getByRole('checkbox').check();
+  await page.getByText('Language details',{exact:true}).click();
+  if(info.project.name==='narrow') await page.setViewportSize({width:320,height:844});
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+  await page.screenshot({path:info.outputPath('picker.png'),fullPage:true});
+  await page.getByRole('button',{name:'Hear sample',exact:true}).click();
+  await expect.poll(()=>page.evaluate(()=>(window as any).pickerAudio?.currentTime||0)).toBeGreaterThan(0);
+  await page.getByRole('button',{name:'Continue in Kannada',exact:true}).click();
+  expect(await page.evaluate(()=>(window as any).pickerAudio.paused)).toBe(true);
+});

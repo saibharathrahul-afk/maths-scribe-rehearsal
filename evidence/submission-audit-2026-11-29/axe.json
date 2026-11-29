@@ -1,0 +1,516 @@
+{
+  "simulatedRecording": true,
+  "errors": [],
+  "report": [
+    {
+      "width": 1440,
+      "stage": "welcome",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 4
+        }
+      ],
+      "passes": 28
+    },
+    {
+      "width": 1440,
+      "stage": "help",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "passes": 20
+    },
+    {
+      "width": 1440,
+      "stage": "student",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 5
+        }
+      ],
+      "passes": 25
+    },
+    {
+      "width": 1440,
+      "stage": "recording-review",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 5
+        }
+      ],
+      "passes": 25
+    },
+    {
+      "width": 1440,
+      "stage": "handoff",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 5
+        }
+      ],
+      "passes": 25
+    },
+    {
+      "width": 1440,
+      "stage": "scribe",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 5
+        }
+      ],
+      "passes": 26
+    },
+    {
+      "width": 1440,
+      "stage": "clarification-return",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 5
+        }
+      ],
+      "passes": 26
+    },
+    {
+      "width": 1440,
+      "stage": "confirmation",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 5
+        }
+      ],
+      "passes": 25
+    },
+    {
+      "width": 1440,
+      "stage": "mismatch",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 7
+        }
+      ],
+      "passes": 25
+    },
+    {
+      "width": 1440,
+      "stage": "success",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 7
+        }
+      ],
+      "passes": 25
+    },
+    {
+      "width": 1440,
+      "stage": "success-text200",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 8
+        }
+      ],
+      "passes": 26
+    },
+    {
+      "width": 390,
+      "stage": "welcome",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 16
+        }
+      ],
+      "passes": 29
+    },
+    {
+      "width": 390,
+      "stage": "help",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "passes": 20
+    },
+    {
+      "width": 390,
+      "stage": "student",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 8
+        }
+      ],
+      "passes": 26
+    },
+    {
+      "width": 390,
+      "stage": "recording-review",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 18
+        }
+      ],
+      "passes": 26
+    },
+    {
+      "width": 390,
+      "stage": "handoff",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 6
+        }
+      ],
+      "passes": 26
+    },
+    {
+      "width": 390,
+      "stage": "scribe",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 16
+        }
+      ],
+      "passes": 27
+    },
+    {
+      "width": 390,
+      "stage": "clarification-return",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 16
+        }
+      ],
+      "passes": 27
+    },
+    {
+      "width": 390,
+      "stage": "confirmation",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 10
+        }
+      ],
+      "passes": 26
+    },
+    {
+      "width": 390,
+      "stage": "mismatch",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 13
+        }
+      ],
+      "passes": 26
+    },
+    {
+      "width": 390,
+      "stage": "success",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 12
+        }
+      ],
+      "passes": 26
+    },
+    {
+      "width": 390,
+      "stage": "success-text200",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 13
+        }
+      ],
+      "passes": 27
+    },
+    {
+      "width": 320,
+      "stage": "welcome",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 16
+        }
+      ],
+      "passes": 29
+    },
+    {
+      "width": 320,
+      "stage": "help",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "passes": 20
+    },
+    {
+      "width": 320,
+      "stage": "student",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 8
+        }
+      ],
+      "passes": 26
+    },
+    {
+      "width": 320,
+      "stage": "recording-review",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 18
+        }
+      ],
+      "passes": 26
+    },
+    {
+      "width": 320,
+      "stage": "handoff",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 6
+        }
+      ],
+      "passes": 26
+    },
+    {
+      "width": 320,
+      "stage": "scribe",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 14
+        }
+      ],
+      "passes": 27
+    },
+    {
+      "width": 320,
+      "stage": "clarification-return",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 16
+        }
+      ],
+      "passes": 27
+    },
+    {
+      "width": 320,
+      "stage": "confirmation",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 10
+        }
+      ],
+      "passes": 26
+    },
+    {
+      "width": 320,
+      "stage": "mismatch",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 13
+        }
+      ],
+      "passes": 26
+    },
+    {
+      "width": 320,
+      "stage": "success",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 12
+        }
+      ],
+      "passes": 26
+    },
+    {
+      "width": 320,
+      "stage": "success-text200",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 13
+        }
+      ],
+      "passes": 27
+    }
+  ]
+}

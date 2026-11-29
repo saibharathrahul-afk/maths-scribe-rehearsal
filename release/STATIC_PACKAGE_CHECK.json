@@ -1,0 +1,12 @@
+{
+  "url": "http://127.0.0.1:4175/",
+  "localPackage": true,
+  "secureContext": true,
+  "welcomeVisible": true,
+  "helpMode": {
+    "mode": "local",
+    "adapterConfigured": false
+  },
+  "pageErrors": [],
+  "publicVerification": false
+}

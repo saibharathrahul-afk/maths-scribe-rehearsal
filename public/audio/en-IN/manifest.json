@@ -1,0 +1,303 @@
+[
+  {
+    "id": "preview",
+    "text": "Explore privately, describe your expression, then pass the device to your human scribe.",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending"
+  },
+  {
+    "id": "match",
+    "text": "Your entry matches the target. The expressions have the same mathematical value on the same domain.",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending"
+  },
+  {
+    "id": "whole",
+    "text": "fraction: numerator sum: x; plus one; end sum; denominator two; end fraction",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending"
+  },
+  {
+    "id": "mismatch-entry",
+    "text": "sum: x; plus fraction: numerator one; denominator two; end fraction; end sum",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending"
+  },
+  {
+    "id": "numerator",
+    "text": "sum: x; plus one; end sum",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending"
+  },
+  {
+    "id": "denominator",
+    "text": "two",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending"
+  },
+  {
+    "id": "grouping",
+    "text": "The target divides the whole sum by two. Your entry divides only the one by two. The expressions have different values or different domains for some x.",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending"
+  },
+  {
+    "id": "difference-fraction-whole",
+    "text": "fraction: numerator difference: x; minus three; end difference; denominator four; end fraction",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending"
+  },
+  {
+    "id": "difference-fraction-contrast",
+    "text": "difference: x; minus fraction: numerator three; denominator four; end fraction; end difference",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending"
+  },
+  {
+    "id": "difference-fraction-part-0",
+    "text": "difference: x; minus three; end difference",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending"
+  },
+  {
+    "id": "difference-fraction-part-1",
+    "text": "four",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending"
+  },
+  {
+    "id": "difference-fraction-feedback",
+    "text": "The target divides the whole difference by four. Your entry divides only the three by four. The expressions have different values or different domains for some x.",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending"
+  },
+  {
+    "id": "denominator-group-whole",
+    "text": "fraction: numerator one; denominator sum: x; plus two; end sum; end fraction",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending"
+  },
+  {
+    "id": "denominator-group-contrast",
+    "text": "sum: fraction: numerator one; denominator x; end fraction; plus two; end sum",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending"
+  },
+  {
+    "id": "denominator-group-part-0",
+    "text": "one",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending"
+  },
+  {
+    "id": "denominator-group-part-1",
+    "text": "sum: x; plus two; end sum",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending"
+  },
+  {
+    "id": "denominator-group-feedback",
+    "text": "The target has x plus two together in the denominator. Your entry divides one by x, then adds two outside the fraction. The expressions have different values or different domains for some x.",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending"
+  },
+  {
+    "id": "nested-fraction-whole",
+    "text": "fraction: numerator fraction: numerator x; denominator two; end fraction; denominator three; end fraction",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending"
+  },
+  {
+    "id": "nested-fraction-contrast",
+    "text": "fraction: numerator x; denominator fraction: numerator two; denominator three; end fraction; end fraction",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending"
+  },
+  {
+    "id": "nested-fraction-part-0",
+    "text": "fraction: numerator x; denominator two; end fraction",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending"
+  },
+  {
+    "id": "nested-fraction-part-1",
+    "text": "three",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending"
+  },
+  {
+    "id": "nested-fraction-feedback",
+    "text": "The target divides x by two, then divides that result by three. Your entry divides x by the fraction two thirds. The expressions have different values or different domains for some x.",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending"
+  },
+  {
+    "id": "subtract-sum-whole",
+    "text": "difference: x; minus sum: two; plus one; end sum; end difference",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending"
+  },
+  {
+    "id": "subtract-sum-contrast",
+    "text": "sum: difference: x; minus two; end difference; plus one; end sum",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending"
+  },
+  {
+    "id": "subtract-sum-part-0",
+    "text": "x",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending"
+  },
+  {
+    "id": "subtract-sum-part-1",
+    "text": "sum: two; plus one; end sum",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending"
+  },
+  {
+    "id": "subtract-sum-feedback",
+    "text": "The target subtracts the whole sum of two and one from x. Your entry subtracts two from x, then adds one. The expressions have different values or different domains for some x.",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending"
+  },
+  {
+    "id": "subtract-difference-whole",
+    "text": "difference: x; minus difference: two; minus one; end difference; end difference",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending"
+  },
+  {
+    "id": "subtract-difference-contrast",
+    "text": "difference: difference: x; minus two; end difference; minus one; end difference",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending"
+  },
+  {
+    "id": "subtract-difference-part-1",
+    "text": "difference: two; minus one; end difference",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending"
+  },
+  {
+    "id": "subtract-difference-feedback",
+    "text": "The target subtracts the difference of two and one from x. Your entry subtracts two from x, then subtracts one again. The expressions have different values or different domains for some x.",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending"
+  },
+  {
+    "id": "sum-power-whole",
+    "text": "power: base sum: x; plus one; end sum; exponent two; end power",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending"
+  },
+  {
+    "id": "sum-power-contrast",
+    "text": "sum: x; plus power: base one; exponent two; end power; end sum",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending"
+  },
+  {
+    "id": "sum-power-feedback",
+    "text": "The target squares the whole sum of x and one. Your entry squares only the one, then adds x. The expressions have different values or different domains for some x.",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending"
+  },
+  {
+    "id": "power-then-add-whole",
+    "text": "sum: power: base x; exponent two; end power; plus one; end sum",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending"
+  },
+  {
+    "id": "power-then-add-part-0",
+    "text": "power: base x; exponent two; end power",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending"
+  },
+  {
+    "id": "power-then-add-feedback",
+    "text": "The target squares only x, then adds one. Your entry squares the whole sum of x and one. The expressions have different values or different domains for some x.",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending"
+  },
+  {
+    "id": "fraction-power-whole",
+    "text": "power: base fraction: numerator x; denominator two; end fraction; exponent two; end power",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending"
+  },
+  {
+    "id": "fraction-power-contrast",
+    "text": "fraction: numerator x; denominator power: base two; exponent two; end power; end fraction",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending"
+  },
+  {
+    "id": "fraction-power-feedback",
+    "text": "The target squares the whole fraction x over two. Your entry squares only the denominator two. The expressions have different values or different domains for some x.",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending"
+  },
+  {
+    "id": "denominator-power-whole",
+    "text": "fraction: numerator one; denominator sum: power: base x; exponent two; end power; plus one; end sum; end fraction",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending"
+  },
+  {
+    "id": "denominator-power-contrast",
+    "text": "fraction: numerator one; denominator power: base sum: x; plus one; end sum; exponent two; end power; end fraction",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending"
+  },
+  {
+    "id": "denominator-power-feedback",
+    "text": "In the target denominator, only x is squared before adding one. In your entry denominator, the whole sum of x and one is squared. The expressions have different values or different domains for some x.",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending"
+  }
+]

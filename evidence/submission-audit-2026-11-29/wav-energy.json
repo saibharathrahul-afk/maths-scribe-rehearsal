@@ -1,0 +1,32 @@
+[
+  {
+    "lang": "en-IN",
+    "clips": 43,
+    "minRms": 1141.3762251457274,
+    "maxMagnitude": 26311
+  },
+  {
+    "lang": "kn-IN",
+    "clips": 43,
+    "minRms": 2556.442633486782,
+    "maxMagnitude": 26444
+  },
+  {
+    "lang": "ta-IN",
+    "clips": 43,
+    "minRms": 2481.6969041761977,
+    "maxMagnitude": 27462
+  },
+  {
+    "lang": "te-IN",
+    "clips": 43,
+    "minRms": 2560.0446487059758,
+    "maxMagnitude": 25101
+  },
+  {
+    "lang": "ml-IN",
+    "clips": 43,
+    "minRms": 2381.758144167022,
+    "maxMagnitude": 22743
+  }
+]

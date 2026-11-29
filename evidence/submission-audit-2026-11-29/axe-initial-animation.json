@@ -1,0 +1,1480 @@
+{
+  "simulatedRecording": true,
+  "errors": [],
+  "report": [
+    {
+      "width": 1440,
+      "stage": "welcome",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 4
+        }
+      ],
+      "passes": 28
+    },
+    {
+      "width": 1440,
+      "stage": "help",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "tags": [
+            "cat.color",
+            "wcag2aa",
+            "wcag143",
+            "TTv5",
+            "TT13.c",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "ACT",
+            "RGAAv4",
+            "RGAA-3.2.1"
+          ],
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": "#9c8da5",
+                    "bgColor": "#f0dad5",
+                    "contrastRatio": 2.31,
+                    "fontSize": "12.0pt (16px)",
+                    "fontWeight": "normal",
+                    "messageKey": null,
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<button class=\"secondary\">Close help</button>",
+                      "target": [
+                        ".section-heading > .secondary"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has insufficient color contrast of 2.31 (foreground color: #9c8da5, background color: #f0dad5, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"secondary\">Close help</button>",
+              "target": [
+                ".section-heading > .secondary"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.31 (foreground color: #9c8da5, background color: #f0dad5, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": "#9c8da5",
+                    "bgColor": "#f0dad5",
+                    "contrastRatio": 2.31,
+                    "fontSize": "12.0pt (16px)",
+                    "fontWeight": "normal",
+                    "messageKey": null,
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<button class=\"secondary\">How do I start?</button>",
+                      "target": [
+                        ".saathi-suggestions > .secondary:nth-child(1)"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has insufficient color contrast of 2.31 (foreground color: #9c8da5, background color: #f0dad5, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"secondary\">How do I start?</button>",
+              "target": [
+                ".saathi-suggestions > .secondary:nth-child(1)"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.31 (foreground color: #9c8da5, background color: #f0dad5, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": "#9c8da5",
+                    "bgColor": "#f0dad5",
+                    "contrastRatio": 2.31,
+                    "fontSize": "12.0pt (16px)",
+                    "fontWeight": "normal",
+                    "messageKey": null,
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<button class=\"secondary\">How do I enter a fraction?</button>",
+                      "target": [
+                        ".saathi-suggestions > .secondary:nth-child(2)"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has insufficient color contrast of 2.31 (foreground color: #9c8da5, background color: #f0dad5, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"secondary\">How do I enter a fraction?</button>",
+              "target": [
+                ".saathi-suggestions > .secondary:nth-child(2)"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.31 (foreground color: #9c8da5, background color: #f0dad5, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": "#9c8da5",
+                    "bgColor": "#f0dad5",
+                    "contrastRatio": 2.31,
+                    "fontSize": "12.0pt (16px)",
+                    "fontWeight": "normal",
+                    "messageKey": null,
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<button class=\"secondary\">Why is audio unavailable?</button>",
+                      "target": [
+                        ".saathi-suggestions > .secondary:nth-child(3)"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has insufficient color contrast of 2.31 (foreground color: #9c8da5, background color: #f0dad5, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"secondary\">Why is audio unavailable?</button>",
+              "target": [
+                ".saathi-suggestions > .secondary:nth-child(3)"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.31 (foreground color: #9c8da5, background color: #f0dad5, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": "#9c8da5",
+                    "bgColor": "#f0dad5",
+                    "contrastRatio": 2.31,
+                    "fontSize": "12.0pt (16px)",
+                    "fontWeight": "normal",
+                    "messageKey": null,
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<button class=\"secondary\">How do I ask for clarification?</button>",
+                      "target": [
+                        ".secondary:nth-child(4)"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has insufficient color contrast of 2.31 (foreground color: #9c8da5, background color: #f0dad5, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"secondary\">How do I ask for clarification?</button>",
+              "target": [
+                ".secondary:nth-child(4)"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.31 (foreground color: #9c8da5, background color: #f0dad5, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": "#94858d",
+                    "bgColor": "#fff9f3",
+                    "contrastRatio": 3.35,
+                    "fontSize": "15.0pt (20px)",
+                    "fontWeight": "normal",
+                    "messageKey": null,
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<form><label for=\"saathi-question\">Your question</label><textarea id=\"saathi-question\" maxlength=\"500\"></textarea><button disabled=\"\">Ask</button></form>",
+                      "target": [
+                        "form"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has insufficient color contrast of 3.35 (foreground color: #94858d, background color: #fff9f3, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<label for=\"saathi-question\">Your question</label>",
+              "target": [
+                "label[for=\"saathi-question\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.35 (foreground color: #94858d, background color: #fff9f3, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 8
+        }
+      ],
+      "passes": 20
+    },
+    {
+      "width": 1440,
+      "stage": "student",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 5
+        }
+      ],
+      "passes": 25
+    },
+    {
+      "width": 1440,
+      "stage": "recording-review",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 5
+        }
+      ],
+      "passes": 25
+    },
+    {
+      "width": 1440,
+      "stage": "handoff",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 5
+        }
+      ],
+      "passes": 25
+    },
+    {
+      "width": 1440,
+      "stage": "scribe",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 5
+        }
+      ],
+      "passes": 26
+    },
+    {
+      "width": 1440,
+      "stage": "clarification-return",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 5
+        }
+      ],
+      "passes": 26
+    },
+    {
+      "width": 1440,
+      "stage": "confirmation",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 5
+        }
+      ],
+      "passes": 25
+    },
+    {
+      "width": 1440,
+      "stage": "mismatch",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 7
+        }
+      ],
+      "passes": 25
+    },
+    {
+      "width": 1440,
+      "stage": "success",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 7
+        }
+      ],
+      "passes": 25
+    },
+    {
+      "width": 1440,
+      "stage": "success-text200",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 8
+        }
+      ],
+      "passes": 26
+    },
+    {
+      "width": 390,
+      "stage": "welcome",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 16
+        }
+      ],
+      "passes": 29
+    },
+    {
+      "width": 390,
+      "stage": "help",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "tags": [
+            "cat.color",
+            "wcag2aa",
+            "wcag143",
+            "TTv5",
+            "TT13.c",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "ACT",
+            "RGAAv4",
+            "RGAA-3.2.1"
+          ],
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": "#907890",
+                    "bgColor": "#edccc4",
+                    "contrastRatio": 2.66,
+                    "fontSize": "12.0pt (16px)",
+                    "fontWeight": "normal",
+                    "messageKey": null,
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<button class=\"secondary\">Close help</button>",
+                      "target": [
+                        ".section-heading > .secondary"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has insufficient color contrast of 2.66 (foreground color: #907890, background color: #edccc4, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"secondary\">Close help</button>",
+              "target": [
+                ".section-heading > .secondary"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.66 (foreground color: #907890, background color: #edccc4, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": "#866e76",
+                    "bgColor": "#fdefe6",
+                    "contrastRatio": 4.14,
+                    "fontSize": "11.3pt (15px)",
+                    "fontWeight": "normal",
+                    "messageKey": null,
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<dialog id=\"saathi-dialog\" class=\"saathi-panel\" aria-labelledby=\"saathi-title\" open=\"\" style=\"--saathi-vh: 1000px; --saathi-top: 0px;\">",
+                      "target": [
+                        "#saathi-dialog"
+                      ]
+                    },
+                    {
+                      "html": "<html lang=\"en-IN\" data-saathi-motion=\"on\" data-saathi-paused=\"false\">",
+                      "target": [
+                        "html"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has insufficient color contrast of 4.14 (foreground color: #866e76, background color: #fdefe6, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<label class=\"motion-preference\"><input type=\"checkbox\" checked=\"\"> Animate Saathi</label>",
+              "target": [
+                ".motion-preference"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.14 (foreground color: #866e76, background color: #fdefe6, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": "#a48598",
+                    "bgColor": "#fdefe6",
+                    "contrastRatio": 2.92,
+                    "fontSize": "12.0pt (16px)",
+                    "fontWeight": "normal",
+                    "messageKey": null,
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<dialog id=\"saathi-dialog\" class=\"saathi-panel\" aria-labelledby=\"saathi-title\" open=\"\" style=\"--saathi-vh: 1000px; --saathi-top: 0px;\">",
+                      "target": [
+                        "#saathi-dialog"
+                      ]
+                    },
+                    {
+                      "html": "<html lang=\"en-IN\" data-saathi-motion=\"on\" data-saathi-paused=\"false\">",
+                      "target": [
+                        "html"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has insufficient color contrast of 2.92 (foreground color: #a48598, background color: #fdefe6, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<p class=\"small\">Practice help in English. Your progress stays in place. I cannot reveal targets or change your practice.</p>",
+              "target": [
+                ".saathi-content > .small:nth-child(3)"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.92 (foreground color: #a48598, background color: #fdefe6, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": "#866e76",
+                    "bgColor": "#fdefe6",
+                    "contrastRatio": 4.14,
+                    "fontSize": "15.0pt (20px)",
+                    "fontWeight": "normal",
+                    "messageKey": null,
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<dialog id=\"saathi-dialog\" class=\"saathi-panel\" aria-labelledby=\"saathi-title\" open=\"\" style=\"--saathi-vh: 1000px; --saathi-top: 0px;\">",
+                      "target": [
+                        "#saathi-dialog"
+                      ]
+                    },
+                    {
+                      "html": "<html lang=\"en-IN\" data-saathi-motion=\"on\" data-saathi-paused=\"false\">",
+                      "target": [
+                        "html"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has insufficient color contrast of 4.14 (foreground color: #866e76, background color: #fdefe6, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<p role=\"status\">Local help</p>",
+              "target": [
+                "p[role=\"status\"]:nth-child(4)"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.14 (foreground color: #866e76, background color: #fdefe6, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": "#a48598",
+                    "bgColor": "#fdefe6",
+                    "contrastRatio": 2.92,
+                    "fontSize": "12.0pt (16px)",
+                    "fontWeight": "normal",
+                    "messageKey": null,
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<dialog id=\"saathi-dialog\" class=\"saathi-panel\" aria-labelledby=\"saathi-title\" open=\"\" style=\"--saathi-vh: 1000px; --saathi-top: 0px;\">",
+                      "target": [
+                        "#saathi-dialog"
+                      ]
+                    },
+                    {
+                      "html": "<html lang=\"en-IN\" data-saathi-motion=\"on\" data-saathi-paused=\"false\">",
+                      "target": [
+                        "html"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has insufficient color contrast of 2.92 (foreground color: #a48598, background color: #fdefe6, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<p class=\"small\">Optional AI is unavailable or unconfigured. Help works locally without keys.</p>",
+              "target": [
+                ".small:nth-child(5)"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.92 (foreground color: #a48598, background color: #fdefe6, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": "#907890",
+                    "bgColor": "#edccc4",
+                    "contrastRatio": 2.66,
+                    "fontSize": "12.0pt (16px)",
+                    "fontWeight": "normal",
+                    "messageKey": null,
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<button class=\"secondary\">How do I start?</button>",
+                      "target": [
+                        ".saathi-suggestions > .secondary:nth-child(1)"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has insufficient color contrast of 2.66 (foreground color: #907890, background color: #edccc4, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"secondary\">How do I start?</button>",
+              "target": [
+                ".saathi-suggestions > .secondary:nth-child(1)"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.66 (foreground color: #907890, background color: #edccc4, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": "#907890",
+                    "bgColor": "#edccc4",
+                    "contrastRatio": 2.66,
+                    "fontSize": "12.0pt (16px)",
+                    "fontWeight": "normal",
+                    "messageKey": null,
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<button class=\"secondary\">How do I enter a fraction?</button>",
+                      "target": [
+                        ".saathi-suggestions > .secondary:nth-child(2)"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has insufficient color contrast of 2.66 (foreground color: #907890, background color: #edccc4, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"secondary\">How do I enter a fraction?</button>",
+              "target": [
+                ".saathi-suggestions > .secondary:nth-child(2)"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.66 (foreground color: #907890, background color: #edccc4, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": "#907890",
+                    "bgColor": "#edccc4",
+                    "contrastRatio": 2.66,
+                    "fontSize": "12.0pt (16px)",
+                    "fontWeight": "normal",
+                    "messageKey": null,
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<button class=\"secondary\">Why is audio unavailable?</button>",
+                      "target": [
+                        ".saathi-suggestions > .secondary:nth-child(3)"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has insufficient color contrast of 2.66 (foreground color: #907890, background color: #edccc4, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"secondary\">Why is audio unavailable?</button>",
+              "target": [
+                ".saathi-suggestions > .secondary:nth-child(3)"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.66 (foreground color: #907890, background color: #edccc4, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": "#866e76",
+                    "bgColor": "#fdefe6",
+                    "contrastRatio": 4.14,
+                    "fontSize": "15.0pt (20px)",
+                    "fontWeight": "normal",
+                    "messageKey": null,
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<form><label for=\"saathi-question\">Your question</label><textarea id=\"saathi-question\" maxlength=\"500\"></textarea><button disabled=\"\">Ask</button></form>",
+                      "target": [
+                        "form"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has insufficient color contrast of 4.14 (foreground color: #866e76, background color: #fdefe6, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<label for=\"saathi-question\">Your question</label>",
+              "target": [
+                "label[for=\"saathi-question\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.14 (foreground color: #866e76, background color: #fdefe6, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "passes": 20
+    },
+    {
+      "width": 390,
+      "stage": "student",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 8
+        }
+      ],
+      "passes": 26
+    },
+    {
+      "width": 390,
+      "stage": "recording-review",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 18
+        }
+      ],
+      "passes": 26
+    },
+    {
+      "width": 390,
+      "stage": "handoff",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 6
+        }
+      ],
+      "passes": 26
+    },
+    {
+      "width": 390,
+      "stage": "scribe",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 16
+        }
+      ],
+      "passes": 27
+    },
+    {
+      "width": 390,
+      "stage": "clarification-return",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 16
+        }
+      ],
+      "passes": 27
+    },
+    {
+      "width": 390,
+      "stage": "confirmation",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 10
+        }
+      ],
+      "passes": 26
+    },
+    {
+      "width": 390,
+      "stage": "mismatch",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 13
+        }
+      ],
+      "passes": 26
+    },
+    {
+      "width": 390,
+      "stage": "success",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 12
+        }
+      ],
+      "passes": 26
+    },
+    {
+      "width": 390,
+      "stage": "success-text200",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 13
+        }
+      ],
+      "passes": 27
+    },
+    {
+      "width": 320,
+      "stage": "welcome",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 16
+        }
+      ],
+      "passes": 29
+    },
+    {
+      "width": 320,
+      "stage": "help",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "tags": [
+            "cat.color",
+            "wcag2aa",
+            "wcag143",
+            "TTv5",
+            "TT13.c",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "ACT",
+            "RGAAv4",
+            "RGAA-3.2.1"
+          ],
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": "#a28a8d",
+                    "bgColor": "#fdece3",
+                    "contrastRatio": 2.78,
+                    "fontSize": "15.0pt (20px)",
+                    "fontWeight": "bold",
+                    "messageKey": null,
+                    "expectedContrastRatio": "3:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<div class=\"section-heading\">",
+                      "target": [
+                        ".section-heading"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has insufficient color contrast of 2.78 (foreground color: #a28a8d, background color: #fdece3, font size: 15.0pt (20px), font weight: bold). Expected contrast ratio of 3:1"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<h2 id=\"saathi-title\">Ask Saathi</h2>",
+              "target": [
+                "#saathi-title"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.78 (foreground color: #a28a8d, background color: #fdece3, font size: 15.0pt (20px), font weight: bold). Expected contrast ratio of 3:1"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": "#a991a1",
+                    "bgColor": "#f0d2c9",
+                    "contrastRatio": 2.03,
+                    "fontSize": "12.0pt (16px)",
+                    "fontWeight": "normal",
+                    "messageKey": null,
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<button class=\"secondary\">Close help</button>",
+                      "target": [
+                        ".section-heading > .secondary"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has insufficient color contrast of 2.03 (foreground color: #a991a1, background color: #f0d2c9, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"secondary\">Close help</button>",
+              "target": [
+                ".section-heading > .secondary"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.03 (foreground color: #a991a1, background color: #f0d2c9, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": "#a28a8d",
+                    "bgColor": "#fdece3",
+                    "contrastRatio": 2.78,
+                    "fontSize": "11.3pt (15px)",
+                    "fontWeight": "normal",
+                    "messageKey": null,
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<dialog id=\"saathi-dialog\" class=\"saathi-panel\" aria-labelledby=\"saathi-title\" open=\"\" style=\"--saathi-vh: 1000px; --saathi-top: 0px;\">",
+                      "target": [
+                        "#saathi-dialog"
+                      ]
+                    },
+                    {
+                      "html": "<html lang=\"en-IN\" data-saathi-motion=\"on\" data-saathi-paused=\"false\">",
+                      "target": [
+                        "html"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has insufficient color contrast of 2.78 (foreground color: #a28a8d, background color: #fdece3, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<label class=\"motion-preference\"><input type=\"checkbox\" checked=\"\"> Animate Saathi</label>",
+              "target": [
+                ".motion-preference"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.78 (foreground color: #a28a8d, background color: #fdece3, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": "#b89ba7",
+                    "bgColor": "#fdece3",
+                    "contrastRatio": 2.2,
+                    "fontSize": "12.0pt (16px)",
+                    "fontWeight": "normal",
+                    "messageKey": null,
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<dialog id=\"saathi-dialog\" class=\"saathi-panel\" aria-labelledby=\"saathi-title\" open=\"\" style=\"--saathi-vh: 1000px; --saathi-top: 0px;\">",
+                      "target": [
+                        "#saathi-dialog"
+                      ]
+                    },
+                    {
+                      "html": "<html lang=\"en-IN\" data-saathi-motion=\"on\" data-saathi-paused=\"false\">",
+                      "target": [
+                        "html"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has insufficient color contrast of 2.2 (foreground color: #b89ba7, background color: #fdece3, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<p class=\"small\">Practice help in English. Your progress stays in place. I cannot reveal targets or change your practice.</p>",
+              "target": [
+                ".saathi-content > .small:nth-child(3)"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.2 (foreground color: #b89ba7, background color: #fdece3, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": "#a28a8d",
+                    "bgColor": "#fdece3",
+                    "contrastRatio": 2.78,
+                    "fontSize": "15.0pt (20px)",
+                    "fontWeight": "normal",
+                    "messageKey": null,
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<dialog id=\"saathi-dialog\" class=\"saathi-panel\" aria-labelledby=\"saathi-title\" open=\"\" style=\"--saathi-vh: 1000px; --saathi-top: 0px;\">",
+                      "target": [
+                        "#saathi-dialog"
+                      ]
+                    },
+                    {
+                      "html": "<html lang=\"en-IN\" data-saathi-motion=\"on\" data-saathi-paused=\"false\">",
+                      "target": [
+                        "html"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has insufficient color contrast of 2.78 (foreground color: #a28a8d, background color: #fdece3, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<p role=\"status\">Local help</p>",
+              "target": [
+                "p[role=\"status\"]:nth-child(4)"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.78 (foreground color: #a28a8d, background color: #fdece3, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": "#b89ba7",
+                    "bgColor": "#fdece3",
+                    "contrastRatio": 2.2,
+                    "fontSize": "12.0pt (16px)",
+                    "fontWeight": "normal",
+                    "messageKey": null,
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<dialog id=\"saathi-dialog\" class=\"saathi-panel\" aria-labelledby=\"saathi-title\" open=\"\" style=\"--saathi-vh: 1000px; --saathi-top: 0px;\">",
+                      "target": [
+                        "#saathi-dialog"
+                      ]
+                    },
+                    {
+                      "html": "<html lang=\"en-IN\" data-saathi-motion=\"on\" data-saathi-paused=\"false\">",
+                      "target": [
+                        "html"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has insufficient color contrast of 2.2 (foreground color: #b89ba7, background color: #fdece3, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<p class=\"small\">Optional AI is unavailable or unconfigured. Help works locally without keys.</p>",
+              "target": [
+                ".small:nth-child(5)"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.2 (foreground color: #b89ba7, background color: #fdece3, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": "#a991a1",
+                    "bgColor": "#f0d2c9",
+                    "contrastRatio": 2.03,
+                    "fontSize": "12.0pt (16px)",
+                    "fontWeight": "normal",
+                    "messageKey": null,
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<button class=\"secondary\">How do I start?</button>",
+                      "target": [
+                        ".saathi-suggestions > .secondary:nth-child(1)"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has insufficient color contrast of 2.03 (foreground color: #a991a1, background color: #f0d2c9, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"secondary\">How do I start?</button>",
+              "target": [
+                ".saathi-suggestions > .secondary:nth-child(1)"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.03 (foreground color: #a991a1, background color: #f0d2c9, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": "#a991a1",
+                    "bgColor": "#f0d2c9",
+                    "contrastRatio": 2.03,
+                    "fontSize": "12.0pt (16px)",
+                    "fontWeight": "normal",
+                    "messageKey": null,
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<button class=\"secondary\">How do I enter a fraction?</button>",
+                      "target": [
+                        ".saathi-suggestions > .secondary:nth-child(2)"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has insufficient color contrast of 2.03 (foreground color: #a991a1, background color: #f0d2c9, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"secondary\">How do I enter a fraction?</button>",
+              "target": [
+                ".saathi-suggestions > .secondary:nth-child(2)"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.03 (foreground color: #a991a1, background color: #f0d2c9, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": "#a991a1",
+                    "bgColor": "#f0d2c9",
+                    "contrastRatio": 2.03,
+                    "fontSize": "12.0pt (16px)",
+                    "fontWeight": "normal",
+                    "messageKey": null,
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<button class=\"secondary\">Why is audio unavailable?</button>",
+                      "target": [
+                        ".saathi-suggestions > .secondary:nth-child(3)"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has insufficient color contrast of 2.03 (foreground color: #a991a1, background color: #f0d2c9, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"secondary\">Why is audio unavailable?</button>",
+              "target": [
+                ".saathi-suggestions > .secondary:nth-child(3)"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.03 (foreground color: #a991a1, background color: #f0d2c9, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": "#a28a8d",
+                    "bgColor": "#fdece3",
+                    "contrastRatio": 2.78,
+                    "fontSize": "15.0pt (20px)",
+                    "fontWeight": "normal",
+                    "messageKey": null,
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<form><label for=\"saathi-question\">Your question</label><textarea id=\"saathi-question\" maxlength=\"500\"></textarea><button disabled=\"\">Ask</button></form>",
+                      "target": [
+                        "form"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has insufficient color contrast of 2.78 (foreground color: #a28a8d, background color: #fdece3, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<label for=\"saathi-question\">Your question</label>",
+              "target": [
+                "label[for=\"saathi-question\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.78 (foreground color: #a28a8d, background color: #fdece3, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "passes": 19
+    },
+    {
+      "width": 320,
+      "stage": "student",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 8
+        }
+      ],
+      "passes": 26
+    },
+    {
+      "width": 320,
+      "stage": "recording-review",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 18
+        }
+      ],
+      "passes": 26
+    },
+    {
+      "width": 320,
+      "stage": "handoff",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 6
+        }
+      ],
+      "passes": 26
+    },
+    {
+      "width": 320,
+      "stage": "scribe",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 14
+        }
+      ],
+      "passes": 27
+    },
+    {
+      "width": 320,
+      "stage": "clarification-return",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 16
+        }
+      ],
+      "passes": 27
+    },
+    {
+      "width": 320,
+      "stage": "confirmation",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 10
+        }
+      ],
+      "passes": 26
+    },
+    {
+      "width": 320,
+      "stage": "mismatch",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 13
+        }
+      ],
+      "passes": 26
+    },
+    {
+      "width": 320,
+      "stage": "success",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 12
+        }
+      ],
+      "passes": 26
+    },
+    {
+      "width": 320,
+      "stage": "success-text200",
+      "pageOverflow": false,
+      "appOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 13
+        }
+      ],
+      "passes": 27
+    }
+  ]
+}

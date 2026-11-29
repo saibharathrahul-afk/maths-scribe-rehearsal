@@ -1,0 +1,7 @@
+*.pdf binary
+*.png binary
+*.wav binary
+*.mp3 binary
+# Retained machine evidence is immutable output, not hand-authored whitespace.
+evidence/** -whitespace
+licenses/** -whitespace

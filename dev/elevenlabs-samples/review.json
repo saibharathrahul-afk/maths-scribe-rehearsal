@@ -1,0 +1,53 @@
+{
+  "reviewedOn": "2026-11-27",
+  "reviewer": "user",
+  "statement": "I listened to all three ElevenLabs Kannada samples and approve their voice quality. Proceed with Kannada integration.",
+  "scope": "Voice quality of these three exact recordings only; no blanket text, pronunciation, mathematical meaning or remaining-clip listening approval.",
+  "samples": {
+    "elevenlabs-kn-IN-instruction": {
+      "audioSha256": "a2d994ed41b1a6388552bdc4e537cef686c83219f4b6c73135b50940b0b08cd9",
+      "sourceTextSha256": "3a8a752bde11a02863b1de4dc4f307ef701e422e4df253b5159aa6435e4abfaf",
+      "model": "eleven_v3",
+      "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+      "listened": true,
+      "voiceQualityReview": "approved",
+      "textReview": "pending",
+      "pronunciationReview": "pending",
+      "fullContentReview": "pending"
+    },
+    "elevenlabs-kn-IN-question": {
+      "audioSha256": "f61562f4de25bcb5f7324d3149b4082270bd3ce4eac917d8f489efe0d778a58b",
+      "sourceTextSha256": "07befc75c856ce50232d0a93723a6c2e9480b5ce29c3e5886c06020ac3ddb654",
+      "model": "eleven_v3",
+      "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+      "listened": true,
+      "voiceQualityReview": "approved",
+      "textReview": "pending",
+      "pronunciationReview": "pending",
+      "fullContentReview": "pending"
+    },
+    "elevenlabs-kn-IN-mismatch": {
+      "audioSha256": "5d258aef7e5bfa94359092bf7730ce3fd4a597c91dbc09cf9bfa180b21168255",
+      "sourceTextSha256": "5ad8183589ec9a1cd8d088c85a06f41b07b92712e8f1efb9db1382adc0c94748",
+      "model": "eleven_v3",
+      "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+      "listened": true,
+      "voiceQualityReview": "approved",
+      "textReview": "pending",
+      "pronunciationReview": "pending",
+      "fullContentReview": "pending"
+    }
+  },
+  "flowFeedback": [
+    {
+      "reviewedOn": "2026-11-27",
+      "reviewer": "user",
+      "statement": "I tested the Kannada app flow and its audio works properly.",
+      "scope": "User listening feedback for the tested Kannada app flow; individual exercises and clips were not specified. Does not establish exhaustive review of all 43 clips, native-speaker pronunciation, text approval or redistribution rights.",
+      "outcome": "audio works properly in tested flow",
+      "locale": "kn-IN",
+      "manifestSha256": "b2a70203d9040ef7cce6f6f68fdde8e983f9d00217bb78593e9e974e6cdf3ae0",
+      "integrationAction": "preserve working integration"
+    }
+  ]
+}

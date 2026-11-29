@@ -1,0 +1,4732 @@
+[
+  {
+    "file": "public/audio/en-IN/preview.wav",
+    "locale": "en-IN",
+    "id": "preview",
+    "bytes": 304482,
+    "sha256": "41bb58a741b1402421012e5761fc623784a21d4aeb3bc9a5f3b64d29febe6f12",
+    "provider": "Microsoft Windows System.Speech",
+    "generator": {
+      "voice": "Microsoft Zira Desktop",
+      "rate": -1
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/en-IN/match.wav",
+    "locale": "en-IN",
+    "id": "match",
+    "bytes": 327412,
+    "sha256": "a83fa1f274b994f1e89d09c29faf3baaa6bbd236c1e70da1c9a8d5992ae9a66d",
+    "provider": "Microsoft Windows System.Speech",
+    "generator": {
+      "voice": "Microsoft Zira Desktop",
+      "rate": -1
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/en-IN/whole.wav",
+    "locale": "en-IN",
+    "id": "whole",
+    "bytes": 394446,
+    "sha256": "d924fbaf279aa178858b7aa468b2875e9613d9c155aca4c4dee85016c0af20df",
+    "provider": "Microsoft Windows System.Speech",
+    "generator": {
+      "voice": "Microsoft Zira Desktop",
+      "rate": -1
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/en-IN/mismatch-entry.wav",
+    "locale": "en-IN",
+    "id": "mismatch-entry",
+    "bytes": 395328,
+    "sha256": "bfee2a39c41d3e41db6c745aa5a1f0376405ece6d926c860f9b19b46e0726301",
+    "provider": "Microsoft Windows System.Speech",
+    "generator": {
+      "voice": "Microsoft Zira Desktop",
+      "rate": -1
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/en-IN/numerator.wav",
+    "locale": "en-IN",
+    "id": "numerator",
+    "bytes": 199556,
+    "sha256": "fb8804fd9a10fd2307f7d7d705b6799bd66d0a4ab6552c4b1aa6ae7384e44702",
+    "provider": "Microsoft Windows System.Speech",
+    "generator": {
+      "voice": "Microsoft Zira Desktop",
+      "rate": -1
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/en-IN/denominator.wav",
+    "locale": "en-IN",
+    "id": "denominator",
+    "bytes": 55808,
+    "sha256": "777a57d7745fa658436edd84148a21e57ac96349ffd75994290699a4f3fd616d",
+    "provider": "Microsoft Windows System.Speech",
+    "generator": {
+      "voice": "Microsoft Zira Desktop",
+      "rate": -1
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/en-IN/grouping.wav",
+    "locale": "en-IN",
+    "id": "grouping",
+    "bytes": 502462,
+    "sha256": "ec539970f409f48033e4ac9f2d2f90bd139c5eb5bb3ea23693a7dbff3b7bd335",
+    "provider": "Microsoft Windows System.Speech",
+    "generator": {
+      "voice": "Microsoft Zira Desktop",
+      "rate": -1
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/en-IN/difference-fraction-whole.wav",
+    "locale": "en-IN",
+    "id": "difference-fraction-whole",
+    "bytes": 423994,
+    "sha256": "805953469852b6763ca9a721f6726c489ae2938ab99838f4349fab1e122ca073",
+    "provider": "Microsoft Windows System.Speech",
+    "generator": {
+      "voice": "Microsoft Zira Desktop",
+      "rate": -1
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/en-IN/difference-fraction-contrast.wav",
+    "locale": "en-IN",
+    "id": "difference-fraction-contrast",
+    "bytes": 421562,
+    "sha256": "3cae9b75747a313241b37219329093f9ee7f73b0a9c2a2079a66652a8bfe3851",
+    "provider": "Microsoft Windows System.Speech",
+    "generator": {
+      "voice": "Microsoft Zira Desktop",
+      "rate": -1
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/en-IN/difference-fraction-part-0.wav",
+    "locale": "en-IN",
+    "id": "difference-fraction-part-0",
+    "bytes": 224036,
+    "sha256": "9c0da6af0798da1298950fe8ff3ee8d5cfbd4aec6b44b84191fed89f3a0b7887",
+    "provider": "Microsoft Windows System.Speech",
+    "generator": {
+      "voice": "Microsoft Zira Desktop",
+      "rate": -1
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/en-IN/difference-fraction-part-1.wav",
+    "locale": "en-IN",
+    "id": "difference-fraction-part-1",
+    "bytes": 66832,
+    "sha256": "2c49156f44ec22ffa2bdeb02adea813fb72fbac29a35dcd8012ee1d141ba660d",
+    "provider": "Microsoft Windows System.Speech",
+    "generator": {
+      "voice": "Microsoft Zira Desktop",
+      "rate": -1
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/en-IN/difference-fraction-feedback.wav",
+    "locale": "en-IN",
+    "id": "difference-fraction-feedback",
+    "bytes": 517670,
+    "sha256": "bfc72578793bdcc5f3909a37943b783504d60100306eef8415988c2ac8ea908c",
+    "provider": "Microsoft Windows System.Speech",
+    "generator": {
+      "voice": "Microsoft Zira Desktop",
+      "rate": -1
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/en-IN/denominator-group-whole.wav",
+    "locale": "en-IN",
+    "id": "denominator-group-whole",
+    "bytes": 393570,
+    "sha256": "503afb6857edb83a188d7697b8c783a68bc312cbf1a7385b2fadfa6ff9850c84",
+    "provider": "Microsoft Windows System.Speech",
+    "generator": {
+      "voice": "Microsoft Zira Desktop",
+      "rate": -1
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/en-IN/denominator-group-contrast.wav",
+    "locale": "en-IN",
+    "id": "denominator-group-contrast",
+    "bytes": 394670,
+    "sha256": "8a0496b0c299fc0df14fce8f730fd220abb94717eebe4271c1ea155c15a91963",
+    "provider": "Microsoft Windows System.Speech",
+    "generator": {
+      "voice": "Microsoft Zira Desktop",
+      "rate": -1
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/en-IN/denominator-group-part-0.wav",
+    "locale": "en-IN",
+    "id": "denominator-group-part-0",
+    "bytes": 63746,
+    "sha256": "10c71c6aee022a38c55f4795ddfa78ac2bb997df3dabf995065a078cb82225d1",
+    "provider": "Microsoft Windows System.Speech",
+    "generator": {
+      "voice": "Microsoft Zira Desktop",
+      "rate": -1
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/en-IN/denominator-group-part-1.wav",
+    "locale": "en-IN",
+    "id": "denominator-group-part-1",
+    "bytes": 198016,
+    "sha256": "e8d711348bdcf23dce756d886c3c404896bb62cb11d0308808d2ae39349a97e3",
+    "provider": "Microsoft Windows System.Speech",
+    "generator": {
+      "voice": "Microsoft Zira Desktop",
+      "rate": -1
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/en-IN/denominator-group-feedback.wav",
+    "locale": "en-IN",
+    "id": "denominator-group-feedback",
+    "bytes": 631872,
+    "sha256": "3f2a60471b2fd38030f54d337d015ecf364160edb640c58019cad04ae6f5c6af",
+    "provider": "Microsoft Windows System.Speech",
+    "generator": {
+      "voice": "Microsoft Zira Desktop",
+      "rate": -1
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/en-IN/nested-fraction-whole.wav",
+    "locale": "en-IN",
+    "id": "nested-fraction-whole",
+    "bytes": 459258,
+    "sha256": "1aae56c6dc443cb80263e47afb65ccdd979eee7e95abb2b7c4b210523731ff51",
+    "provider": "Microsoft Windows System.Speech",
+    "generator": {
+      "voice": "Microsoft Zira Desktop",
+      "rate": -1
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/en-IN/nested-fraction-contrast.wav",
+    "locale": "en-IN",
+    "id": "nested-fraction-contrast",
+    "bytes": 457928,
+    "sha256": "68b31b84e097999e50ac2e1b2e8d4cdad41821192b6615818b6a81bc38137d35",
+    "provider": "Microsoft Windows System.Speech",
+    "generator": {
+      "voice": "Microsoft Zira Desktop",
+      "rate": -1
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/en-IN/nested-fraction-part-0.wav",
+    "locale": "en-IN",
+    "id": "nested-fraction-part-0",
+    "bytes": 259738,
+    "sha256": "1d598e31d8a70c7690444e62b2737e823c5303bb291f6300772bcd051836c5f0",
+    "provider": "Microsoft Windows System.Speech",
+    "generator": {
+      "voice": "Microsoft Zira Desktop",
+      "rate": -1
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/en-IN/nested-fraction-part-1.wav",
+    "locale": "en-IN",
+    "id": "nested-fraction-part-1",
+    "bytes": 62200,
+    "sha256": "16955d04da7b6b09197893b1582caae6f79f9469cc523b8dcf591edbf81c84f4",
+    "provider": "Microsoft Windows System.Speech",
+    "generator": {
+      "voice": "Microsoft Zira Desktop",
+      "rate": -1
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/en-IN/nested-fraction-feedback.wav",
+    "locale": "en-IN",
+    "id": "nested-fraction-feedback",
+    "bytes": 616890,
+    "sha256": "a2db2dcc3546a873b2f4cc06bc5c52c3a67e4c18e5067dac7c782dd706644290",
+    "provider": "Microsoft Windows System.Speech",
+    "generator": {
+      "voice": "Microsoft Zira Desktop",
+      "rate": -1
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/en-IN/subtract-sum-whole.wav",
+    "locale": "en-IN",
+    "id": "subtract-sum-whole",
+    "bytes": 353448,
+    "sha256": "2f2a56b7a9686dacffec17453f54d76ca9db2c0d37ebf30eb3d3dcb723456721",
+    "provider": "Microsoft Windows System.Speech",
+    "generator": {
+      "voice": "Microsoft Zira Desktop",
+      "rate": -1
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/en-IN/subtract-sum-contrast.wav",
+    "locale": "en-IN",
+    "id": "subtract-sum-contrast",
+    "bytes": 353890,
+    "sha256": "edd51b1cdb88c93931efa3ff1eb21ab814febb00287a13009b0cc1e431c97517",
+    "provider": "Microsoft Windows System.Speech",
+    "generator": {
+      "voice": "Microsoft Zira Desktop",
+      "rate": -1
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/en-IN/subtract-sum-part-0.wav",
+    "locale": "en-IN",
+    "id": "subtract-sum-part-0",
+    "bytes": 63966,
+    "sha256": "bf31e4f79971e9026220b89b65b36fca39331b99d778a4e2c8a74cda3c9e5bce",
+    "provider": "Microsoft Windows System.Speech",
+    "generator": {
+      "voice": "Microsoft Zira Desktop",
+      "rate": -1
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/en-IN/subtract-sum-part-1.wav",
+    "locale": "en-IN",
+    "id": "subtract-sum-part-1",
+    "bytes": 196028,
+    "sha256": "202dbc2962055926725b2931716280802da490f1fd3263f75e7c2040b730be25",
+    "provider": "Microsoft Windows System.Speech",
+    "generator": {
+      "voice": "Microsoft Zira Desktop",
+      "rate": -1
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/en-IN/subtract-sum-feedback.wav",
+    "locale": "en-IN",
+    "id": "subtract-sum-feedback",
+    "bytes": 603434,
+    "sha256": "1e9278752489dc35cb1b8f88e9ea724b38c246be18ba9cf6befcd0fa78bbdd02",
+    "provider": "Microsoft Windows System.Speech",
+    "generator": {
+      "voice": "Microsoft Zira Desktop",
+      "rate": -1
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/en-IN/subtract-difference-whole.wav",
+    "locale": "en-IN",
+    "id": "subtract-difference-whole",
+    "bytes": 377258,
+    "sha256": "754a6c2bd60de27b96a19b835d5538b1c0ca1846b93c9b4617f505a804319f49",
+    "provider": "Microsoft Windows System.Speech",
+    "generator": {
+      "voice": "Microsoft Zira Desktop",
+      "rate": -1
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/en-IN/subtract-difference-contrast.wav",
+    "locale": "en-IN",
+    "id": "subtract-difference-contrast",
+    "bytes": 374614,
+    "sha256": "042e413c28abbd0a362a18c1736f39debce01ef5daf9908137039c53d6195dd4",
+    "provider": "Microsoft Windows System.Speech",
+    "generator": {
+      "voice": "Microsoft Zira Desktop",
+      "rate": -1
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/en-IN/subtract-difference-part-1.wav",
+    "locale": "en-IN",
+    "id": "subtract-difference-part-1",
+    "bytes": 216318,
+    "sha256": "fdebd3f04ca811684cf6f48c439ffaa3ce38147243503e84dbec3c0b247b5a4b",
+    "provider": "Microsoft Windows System.Speech",
+    "generator": {
+      "voice": "Microsoft Zira Desktop",
+      "rate": -1
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/en-IN/subtract-difference-feedback.wav",
+    "locale": "en-IN",
+    "id": "subtract-difference-feedback",
+    "bytes": 627014,
+    "sha256": "8b39a6ab525738a14a4518b21064483a0fb85cef30284cb97f96f5184e73df4f",
+    "provider": "Microsoft Windows System.Speech",
+    "generator": {
+      "voice": "Microsoft Zira Desktop",
+      "rate": -1
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/en-IN/sum-power-whole.wav",
+    "locale": "en-IN",
+    "id": "sum-power-whole",
+    "bytes": 355218,
+    "sha256": "0b71a7e68e3f5d4b80f9607052b87747b2b172ea9b15cdf41c2b2193a9ea10d7",
+    "provider": "Microsoft Windows System.Speech",
+    "generator": {
+      "voice": "Microsoft Zira Desktop",
+      "rate": -1
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/en-IN/sum-power-contrast.wav",
+    "locale": "en-IN",
+    "id": "sum-power-contrast",
+    "bytes": 360728,
+    "sha256": "71a0cc54de353ac8de36d129acd2821f062e11f56fbb49fdfb8237233a500fb1",
+    "provider": "Microsoft Windows System.Speech",
+    "generator": {
+      "voice": "Microsoft Zira Desktop",
+      "rate": -1
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/en-IN/sum-power-feedback.wav",
+    "locale": "en-IN",
+    "id": "sum-power-feedback",
+    "bytes": 562872,
+    "sha256": "61f75ce1754f06c2f9c5534933e7afd9e84ac278726d837108022170f427daac",
+    "provider": "Microsoft Windows System.Speech",
+    "generator": {
+      "voice": "Microsoft Zira Desktop",
+      "rate": -1
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/en-IN/power-then-add-whole.wav",
+    "locale": "en-IN",
+    "id": "power-then-add-whole",
+    "bytes": 358302,
+    "sha256": "4184e183efc5800d1c6f49a748ed05d41b8669a8136baeeb48eefbd6820fb853",
+    "provider": "Microsoft Windows System.Speech",
+    "generator": {
+      "voice": "Microsoft Zira Desktop",
+      "rate": -1
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/en-IN/power-then-add-part-0.wav",
+    "locale": "en-IN",
+    "id": "power-then-add-part-0",
+    "bytes": 221608,
+    "sha256": "e0675c88aee136fb8c4443635f9296dc6d0fae1291ea6c06bb92e6a1f43570d4",
+    "provider": "Microsoft Windows System.Speech",
+    "generator": {
+      "voice": "Microsoft Zira Desktop",
+      "rate": -1
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/en-IN/power-then-add-feedback.wav",
+    "locale": "en-IN",
+    "id": "power-then-add-feedback",
+    "bytes": 556694,
+    "sha256": "aee69808deee2db3fa6ae2696a8fb5622bf479f616a8fabd17b1a381aad9253a",
+    "provider": "Microsoft Windows System.Speech",
+    "generator": {
+      "voice": "Microsoft Zira Desktop",
+      "rate": -1
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/en-IN/fraction-power-whole.wav",
+    "locale": "en-IN",
+    "id": "fraction-power-whole",
+    "bytes": 420242,
+    "sha256": "b0f6ff85c4cd52d08335a4492bc07a503d8159c4544d4e2fd56c7e81a3fa7ed9",
+    "provider": "Microsoft Windows System.Speech",
+    "generator": {
+      "voice": "Microsoft Zira Desktop",
+      "rate": -1
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/en-IN/fraction-power-contrast.wav",
+    "locale": "en-IN",
+    "id": "fraction-power-contrast",
+    "bytes": 424430,
+    "sha256": "1f683d84d95e8edacd52ba7ed86d30166a7f56dca29befbbd219ff3bd55d87bc",
+    "provider": "Microsoft Windows System.Speech",
+    "generator": {
+      "voice": "Microsoft Zira Desktop",
+      "rate": -1
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/en-IN/fraction-power-feedback.wav",
+    "locale": "en-IN",
+    "id": "fraction-power-feedback",
+    "bytes": 537954,
+    "sha256": "1234db2cf7b78e09ec5797f8a1de0f164619d2338ba7d92ebd49e5ca45d1a8bf",
+    "provider": "Microsoft Windows System.Speech",
+    "generator": {
+      "voice": "Microsoft Zira Desktop",
+      "rate": -1
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/en-IN/denominator-power-whole.wav",
+    "locale": "en-IN",
+    "id": "denominator-power-whole",
+    "bytes": 556714,
+    "sha256": "2b7f81ebcee6acbc09f0e038a130e2583bbd0ea5673f422e9457854dfbf5e5eb",
+    "provider": "Microsoft Windows System.Speech",
+    "generator": {
+      "voice": "Microsoft Zira Desktop",
+      "rate": -1
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/en-IN/denominator-power-contrast.wav",
+    "locale": "en-IN",
+    "id": "denominator-power-contrast",
+    "bytes": 559146,
+    "sha256": "ae6a99e2608c2cf9d222845cb495f9d1af2b7557d2eeb5dc71b0ec6c989407f6",
+    "provider": "Microsoft Windows System.Speech",
+    "generator": {
+      "voice": "Microsoft Zira Desktop",
+      "rate": -1
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/en-IN/denominator-power-feedback.wav",
+    "locale": "en-IN",
+    "id": "denominator-power-feedback",
+    "bytes": 665592,
+    "sha256": "e520e0b7739371d05033940d4a394048092082635c7f809f08f014cdada3f78b",
+    "provider": "Microsoft Windows System.Speech",
+    "generator": {
+      "voice": "Microsoft Zira Desktop",
+      "rate": -1
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/preview.wav",
+    "locale": "kn-IN",
+    "id": "preview",
+    "bytes": 362660,
+    "sha256": "98fb0dcc8b05c50cd594068641a54d849c70933796bf0090a73d4019ca8f63b3",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/kn",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "3a8a752bde11a02863b1de4dc4f307ef701e422e4df253b5159aa6435e4abfaf",
+      "wavSha256": "98fb0dcc8b05c50cd594068641a54d849c70933796bf0090a73d4019ca8f63b3"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/match.wav",
+    "locale": "kn-IN",
+    "id": "match",
+    "bytes": 350186,
+    "sha256": "506b447aa42f042cd56566de335c215d041ac04156d41e6a16bb73b368d7475f",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/kn",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "30cd7c1687c190a041b0ce0c0e0bc43c4781b655fe15ef10d455614dc015e7d3",
+      "wavSha256": "506b447aa42f042cd56566de335c215d041ac04156d41e6a16bb73b368d7475f"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/sum-fraction-whole.wav",
+    "locale": "kn-IN",
+    "id": "sum-fraction-whole",
+    "bytes": 363202,
+    "sha256": "43732b02937b80bb3ec5f0c75ee21d9a74e35177b6d7b19bfefa5ca0baa56a14",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/kn",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "07befc75c856ce50232d0a93723a6c2e9480b5ce29c3e5886c06020ac3ddb654",
+      "wavSha256": "43732b02937b80bb3ec5f0c75ee21d9a74e35177b6d7b19bfefa5ca0baa56a14"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/sum-fraction-contrast.wav",
+    "locale": "kn-IN",
+    "id": "sum-fraction-contrast",
+    "bytes": 365054,
+    "sha256": "46b42579534b4e1ac32005ef0ca42a90490572cbbe636269c4002d04d1526e06",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/kn",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "97c791aa0a7d1d04125e5e8d0b0f09ae4d0fd32ffa5c0c09ffc180cdb8b62c6e",
+      "wavSha256": "46b42579534b4e1ac32005ef0ca42a90490572cbbe636269c4002d04d1526e06"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/sum-fraction-part-0.wav",
+    "locale": "kn-IN",
+    "id": "sum-fraction-part-0",
+    "bytes": 166214,
+    "sha256": "116d37a27008158abad232898e4e0517edf2009d3475ce1006480d8dbb208fae",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/kn",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "b580680d8f69b1a6dfc44d6d0c58c12762b4d80a3a1435bb170d00000f73a9c5",
+      "wavSha256": "116d37a27008158abad232898e4e0517edf2009d3475ce1006480d8dbb208fae"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/sum-fraction-part-1.wav",
+    "locale": "kn-IN",
+    "id": "sum-fraction-part-1",
+    "bytes": 18754,
+    "sha256": "c3dc740d15d139964fa5420aa3bcbae3e69cb44dba9f20d4848189d12875e953",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/kn",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "06990f4c72a6a0318edb2452fa00eec6069fbd85fe33d69b0b61cd61c7063364",
+      "wavSha256": "c3dc740d15d139964fa5420aa3bcbae3e69cb44dba9f20d4848189d12875e953"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/sum-fraction-feedback.wav",
+    "locale": "kn-IN",
+    "id": "sum-fraction-feedback",
+    "bytes": 611022,
+    "sha256": "e08c953fa63c7966010f1900f056475adcdd885e31c0760155661ec14376f99b",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/kn",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "d2d21f7848653d18b87bb55682d4d755d28eacce4cb03f9c067a691e92bf0a40",
+      "wavSha256": "e08c953fa63c7966010f1900f056475adcdd885e31c0760155661ec14376f99b"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/difference-fraction-whole.wav",
+    "locale": "kn-IN",
+    "id": "difference-fraction-whole",
+    "bytes": 401630,
+    "sha256": "d30b1ac9ef99d5dd21d6fe8fcf749a898225dbd8d8a18fd3040042012bd9e004",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/kn",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "3057de83c4b1c91796cbde313f9840aadf503a4bc2037cb63f74ab9d0eee7512",
+      "wavSha256": "d30b1ac9ef99d5dd21d6fe8fcf749a898225dbd8d8a18fd3040042012bd9e004"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/difference-fraction-contrast.wav",
+    "locale": "kn-IN",
+    "id": "difference-fraction-contrast",
+    "bytes": 402684,
+    "sha256": "a25d01f0fa74ffa2af042f2033431be23d9d9695791000d95b5cac026dd22e67",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/kn",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "1343e45f2efef32cf547b11d91cd0c91c7048d989fb237e492d080fbbcdcf5a0",
+      "wavSha256": "a25d01f0fa74ffa2af042f2033431be23d9d9695791000d95b5cac026dd22e67"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/difference-fraction-part-0.wav",
+    "locale": "kn-IN",
+    "id": "difference-fraction-part-0",
+    "bytes": 195920,
+    "sha256": "fd25cba5772df56622c81d8c25fc6cdb88a95a4cfbd6ca5e9b84780959c3df0c",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/kn",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "0e219899c44656349ddec70414f904ab88cba685c68724c22c36ad628a9847f6",
+      "wavSha256": "fd25cba5772df56622c81d8c25fc6cdb88a95a4cfbd6ca5e9b84780959c3df0c"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/difference-fraction-part-1.wav",
+    "locale": "kn-IN",
+    "id": "difference-fraction-part-1",
+    "bytes": 26212,
+    "sha256": "7c8d1f0efe979a1138177fbf29a3467bfeca1550e4e0ac70d2edd454e8165e23",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/kn",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "539b6adba4174d4f744d1a353e6cf75690b07bc6fd41a32f53f1734cf8af94ac",
+      "wavSha256": "7c8d1f0efe979a1138177fbf29a3467bfeca1550e4e0ac70d2edd454e8165e23"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/difference-fraction-feedback.wav",
+    "locale": "kn-IN",
+    "id": "difference-fraction-feedback",
+    "bytes": 642544,
+    "sha256": "fb5b950958f6c2de6c64c6175d7b43398479a785ca2d21dfb32e4cd7da885499",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/kn",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "ff565cfaa8a3aa19a86e2016dc5b645511287f2953c409f277b86ca96642b4b5",
+      "wavSha256": "fb5b950958f6c2de6c64c6175d7b43398479a785ca2d21dfb32e4cd7da885499"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/denominator-group-whole.wav",
+    "locale": "kn-IN",
+    "id": "denominator-group-whole",
+    "bytes": 363706,
+    "sha256": "f9db389978aff0ddacedcbc4251a14e1bb766aa5a10cc9fefc7aadc2a8d42f37",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/kn",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "fc1d3cbc3cb0dc08a9bd178e97697b2361e1c46761dda58492dc067b63a8a1f8",
+      "wavSha256": "f9db389978aff0ddacedcbc4251a14e1bb766aa5a10cc9fefc7aadc2a8d42f37"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/denominator-group-contrast.wav",
+    "locale": "kn-IN",
+    "id": "denominator-group-contrast",
+    "bytes": 363858,
+    "sha256": "cca24a8c623373bc664c9661ffeafcb1cca5834ea5976b7a5fcfeca6231330cb",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/kn",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "dd0a15eee2de4bce3cf59da5e018cba24e05cb5a1dd4bc408c6c3a207bac3074",
+      "wavSha256": "cca24a8c623373bc664c9661ffeafcb1cca5834ea5976b7a5fcfeca6231330cb"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/denominator-group-part-0.wav",
+    "locale": "kn-IN",
+    "id": "denominator-group-part-0",
+    "bytes": 16504,
+    "sha256": "241b36bc38646b8ef8b2de71bb9bd3220e1f6bf71ef16355197e74db7c1ef155",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/kn",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "1378caee5f216cb5d344c0dc01ca52f1d54cb280fe7374feaf6ae8844675b7c3",
+      "wavSha256": "241b36bc38646b8ef8b2de71bb9bd3220e1f6bf71ef16355197e74db7c1ef155"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/denominator-group-part-1.wav",
+    "locale": "kn-IN",
+    "id": "denominator-group-part-1",
+    "bytes": 168174,
+    "sha256": "3086efb9f9dea6a44f46c0d07c08d8ce8394117f60482fe1276e3c4da9dbbdf1",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/kn",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "cb0d41dc0453ce271243c40313e0f9e5941e5600b882a3b0f340fb3f4f33a955",
+      "wavSha256": "3086efb9f9dea6a44f46c0d07c08d8ce8394117f60482fe1276e3c4da9dbbdf1"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/denominator-group-feedback.wav",
+    "locale": "kn-IN",
+    "id": "denominator-group-feedback",
+    "bytes": 728658,
+    "sha256": "cd7ee1e0843bef3de291b814fda3ddd8fda483b5faf8c914986eaf0a50d616fb",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/kn",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "9c21a7ec4345b16f56b24a95f8abffac62074eb8ce4f71a37448dc48d4f94a22",
+      "wavSha256": "cd7ee1e0843bef3de291b814fda3ddd8fda483b5faf8c914986eaf0a50d616fb"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/nested-fraction-whole.wav",
+    "locale": "kn-IN",
+    "id": "nested-fraction-whole",
+    "bytes": 413332,
+    "sha256": "f597a8bc88e7b286d512b3b3101698399390929695dc03ddef08631a3b223c17",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/kn",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "50af3a87692e53cfb6f89438004c19aad74eb098a3f6c1a36947645efb437d36",
+      "wavSha256": "f597a8bc88e7b286d512b3b3101698399390929695dc03ddef08631a3b223c17"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/nested-fraction-contrast.wav",
+    "locale": "kn-IN",
+    "id": "nested-fraction-contrast",
+    "bytes": 413788,
+    "sha256": "f43e678e58cd7e6df34d59ece28c941e9915bdaf79c25717cb8c98b2f19c77a9",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/kn",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "9553a28e8cb2d016139f36ca92456090f8e56342f999b20b716ee98f2b5d19bd",
+      "wavSha256": "f43e678e58cd7e6df34d59ece28c941e9915bdaf79c25717cb8c98b2f19c77a9"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/nested-fraction-part-0.wav",
+    "locale": "kn-IN",
+    "id": "nested-fraction-part-0",
+    "bytes": 213938,
+    "sha256": "8eee95b617b9323479155600d380527b0c2bd33b289bbc1f85db343ba9211322",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/kn",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "2290724f459d1b144507833b75a9d93fb3424ed4ea84c76d87dadc5e30df64e1",
+      "wavSha256": "8eee95b617b9323479155600d380527b0c2bd33b289bbc1f85db343ba9211322"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/nested-fraction-part-1.wav",
+    "locale": "kn-IN",
+    "id": "nested-fraction-part-1",
+    "bytes": 19548,
+    "sha256": "91ae9496fd578e685121cd65d9dfb652a2f30dc6b126ab52129c452073c598e1",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/kn",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "1474e80fc3772c6044e23a8bb96d0f59c96f9e18e1110fbc195dff41b4f99d00",
+      "wavSha256": "91ae9496fd578e685121cd65d9dfb652a2f30dc6b126ab52129c452073c598e1"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/nested-fraction-feedback.wav",
+    "locale": "kn-IN",
+    "id": "nested-fraction-feedback",
+    "bytes": 770244,
+    "sha256": "cb91a53c70d478382c5d8802d6e32dfa642c00da29f020694d2bca6e8082f00d",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/kn",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "913647e194e475326ffae509e00bbbc1034aae881dc45e2b2c1b4f99b3844189",
+      "wavSha256": "cb91a53c70d478382c5d8802d6e32dfa642c00da29f020694d2bca6e8082f00d"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/subtract-sum-whole.wav",
+    "locale": "kn-IN",
+    "id": "subtract-sum-whole",
+    "bytes": 345608,
+    "sha256": "0a723cc6d006ff1e29b3f4ac9035c8c1b083bba82730240e30d566674933c9e0",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/kn",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "edab0f5da1c7d567cff2c6c0ad49a52c0084ace61105373f380dde400b664795",
+      "wavSha256": "0a723cc6d006ff1e29b3f4ac9035c8c1b083bba82730240e30d566674933c9e0"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/subtract-sum-contrast.wav",
+    "locale": "kn-IN",
+    "id": "subtract-sum-contrast",
+    "bytes": 345380,
+    "sha256": "2ed753ae37d9d83eaf55199b4fc89c9778582c2c33f9d57bce7cf291b81bc727",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/kn",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "95d1853f587429d96e5968e64ef0542f34b978ead82a179e1f51fa82e9ae47d5",
+      "wavSha256": "2ed753ae37d9d83eaf55199b4fc89c9778582c2c33f9d57bce7cf291b81bc727"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/subtract-sum-part-0.wav",
+    "locale": "kn-IN",
+    "id": "subtract-sum-part-0",
+    "bytes": 15962,
+    "sha256": "171c0a138d7b1bb47cd57867645a4764cbeabc565d456e05116ced37d05c13bd",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/kn",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881",
+      "wavSha256": "171c0a138d7b1bb47cd57867645a4764cbeabc565d456e05116ced37d05c13bd"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/subtract-sum-part-1.wav",
+    "locale": "kn-IN",
+    "id": "subtract-sum-part-1",
+    "bytes": 168180,
+    "sha256": "a88e416c570fe3cbf8619b059ecd1a228ddf10198dacb54ad52883711ad55bd0",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/kn",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "2f97825c101eaef4cadd3cc2e313f83fab36ab0d90cf4431f1b900c06ae3e665",
+      "wavSha256": "a88e416c570fe3cbf8619b059ecd1a228ddf10198dacb54ad52883711ad55bd0"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/subtract-sum-feedback.wav",
+    "locale": "kn-IN",
+    "id": "subtract-sum-feedback",
+    "bytes": 674406,
+    "sha256": "df733bab9d6444f65ff1d5ae1fa8745fd0d8f1b4ce23e0378709d1343f45be25",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/kn",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "75822a4dc1ad0c12c7acbd8740db40865c04f33ea9c310c0191b1c1f5d706862",
+      "wavSha256": "df733bab9d6444f65ff1d5ae1fa8745fd0d8f1b4ce23e0378709d1343f45be25"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/subtract-difference-whole.wav",
+    "locale": "kn-IN",
+    "id": "subtract-difference-whole",
+    "bytes": 372608,
+    "sha256": "19f4cc6bd7f3e96e5c94123c0b93954752f0b87db4f8c1dee6a90d10fb03d627",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/kn",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "b947ff6c40925bd5a10ea8e7bc02c8594a9dac5dcadc6c2767e6f96cfbbdaed8",
+      "wavSha256": "19f4cc6bd7f3e96e5c94123c0b93954752f0b87db4f8c1dee6a90d10fb03d627"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/subtract-difference-contrast.wav",
+    "locale": "kn-IN",
+    "id": "subtract-difference-contrast",
+    "bytes": 372290,
+    "sha256": "bc2ecb28d1b169ff48c36e4a16b7aa6d8af1bba32a77b0771721ba0d9342a448",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/kn",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "823fe52305147f7a03d893ddacde8b2c36c16c8ebb9e17fbcee2ef8dd01ce40a",
+      "wavSha256": "bc2ecb28d1b169ff48c36e4a16b7aa6d8af1bba32a77b0771721ba0d9342a448"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/subtract-difference-part-1.wav",
+    "locale": "kn-IN",
+    "id": "subtract-difference-part-1",
+    "bytes": 195502,
+    "sha256": "894bfdcd69277e1f26c67471047c6a99c89c4889b671723c2ef1b47817163b85",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/kn",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "4cbf1cb7dd204046cb11beb7cc0afa92d548d220215e182e63d8f8e1dd492689",
+      "wavSha256": "894bfdcd69277e1f26c67471047c6a99c89c4889b671723c2ef1b47817163b85"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/subtract-difference-feedback.wav",
+    "locale": "kn-IN",
+    "id": "subtract-difference-feedback",
+    "bytes": 648148,
+    "sha256": "938eedd0c753941a8e56f9c0850796fc280fe9057d41949880113004b06c5878",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/kn",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "26c88f2119af8797e7d61ef8588e33c4163c34063f3c3a7c9e758617f10a79c5",
+      "wavSha256": "938eedd0c753941a8e56f9c0850796fc280fe9057d41949880113004b06c5878"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/sum-power-whole.wav",
+    "locale": "kn-IN",
+    "id": "sum-power-whole",
+    "bytes": 351340,
+    "sha256": "dc114c6acd0fcc06d5e7f299304e477d2d9549116033e225cc1b7772830e25dc",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/kn",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "0192b7fb17867a64865705782128eb5f0b7aa343829581f1ba3c8a61364137e6",
+      "wavSha256": "dc114c6acd0fcc06d5e7f299304e477d2d9549116033e225cc1b7772830e25dc"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/sum-power-contrast.wav",
+    "locale": "kn-IN",
+    "id": "sum-power-contrast",
+    "bytes": 354202,
+    "sha256": "b3713f3dd0ae2ae00de82b2d47c854a12b1439732b2543a3b66a12ced5aa2a70",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/kn",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "73e1aaf4a724eb448e0735717cbaae54235943c834f2b1fa61cac8ed85515b68",
+      "wavSha256": "b3713f3dd0ae2ae00de82b2d47c854a12b1439732b2543a3b66a12ced5aa2a70"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/sum-power-feedback.wav",
+    "locale": "kn-IN",
+    "id": "sum-power-feedback",
+    "bytes": 684810,
+    "sha256": "e82dada3f229d5eb0432b48d10bc4f5c1073770bdd7b6eb9f290071b53b44332",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/kn",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "3c34e2d816df80078403cac42c31f5ded56bee134ffdd9de501cc1731d746013",
+      "wavSha256": "e82dada3f229d5eb0432b48d10bc4f5c1073770bdd7b6eb9f290071b53b44332"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/power-then-add-whole.wav",
+    "locale": "kn-IN",
+    "id": "power-then-add-whole",
+    "bytes": 351602,
+    "sha256": "a1228e5b1c0f518f74174692ede495469c65a709ae2cf998abf9c01f84850d27",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/kn",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "579f3721f2d1eab9fa217ff9e2786e6c69729e3baec0c510031cb5885f0757b4",
+      "wavSha256": "a1228e5b1c0f518f74174692ede495469c65a709ae2cf998abf9c01f84850d27"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/power-then-add-part-0.wav",
+    "locale": "kn-IN",
+    "id": "power-then-add-part-0",
+    "bytes": 201712,
+    "sha256": "9a6714968d2d2711d9c9879bc6854d4a46e6c0cc4930521e1355f554d963883a",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/kn",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "e347b253a1a88d7bd807ca1a2c6b1cdb252748f2973a879279d2f8d0e408d0b7",
+      "wavSha256": "9a6714968d2d2711d9c9879bc6854d4a46e6c0cc4930521e1355f554d963883a"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/power-then-add-feedback.wav",
+    "locale": "kn-IN",
+    "id": "power-then-add-feedback",
+    "bytes": 686730,
+    "sha256": "274d3201647d0223ab5c569c499b6dc5fd3d26b225a1b9afd2f17da66244638b",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/kn",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "152ba48d1f6a151afd4c5025647566546a6242fcb7de61cec2d5126c38d5561a",
+      "wavSha256": "274d3201647d0223ab5c569c499b6dc5fd3d26b225a1b9afd2f17da66244638b"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/fraction-power-whole.wav",
+    "locale": "kn-IN",
+    "id": "fraction-power-whole",
+    "bytes": 401884,
+    "sha256": "38e31a5934d619b6f92b188c04659712bfdead9aeb09c21beff302f12b194c84",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/kn",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "d5871d7e1583109afb5de6b5237d012dd742e44a2ede5543ad3b9eae20508297",
+      "wavSha256": "38e31a5934d619b6f92b188c04659712bfdead9aeb09c21beff302f12b194c84"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/fraction-power-contrast.wav",
+    "locale": "kn-IN",
+    "id": "fraction-power-contrast",
+    "bytes": 402300,
+    "sha256": "3b56d8ca9fefba0900efd0f69824e74d93db4b992a1af063d7d1d12680abcc36",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/kn",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "10b333bc3ddbbaf2a049c153bd499aad47b6ef191a4cb36d00b2615dc3a72131",
+      "wavSha256": "3b56d8ca9fefba0900efd0f69824e74d93db4b992a1af063d7d1d12680abcc36"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/fraction-power-feedback.wav",
+    "locale": "kn-IN",
+    "id": "fraction-power-feedback",
+    "bytes": 701134,
+    "sha256": "8064fb50805a00b141ea5753952bd4975df838cb6f85885f2de96657370612b6",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/kn",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "bdd631e569d9a9effa8b59b25dbce8088dc895c06c50a49e57af73ff294bf683",
+      "wavSha256": "8064fb50805a00b141ea5753952bd4975df838cb6f85885f2de96657370612b6"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/denominator-power-whole.wav",
+    "locale": "kn-IN",
+    "id": "denominator-power-whole",
+    "bytes": 547122,
+    "sha256": "854c3067b3e6900faf508721310b046f8bb4e1ee341bd221220f8b825db47b14",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/kn",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "a748cbe6ba4ac9d8ce3ad3d41b534c413086a8e9c14a1369f4d61b2118733016",
+      "wavSha256": "854c3067b3e6900faf508721310b046f8bb4e1ee341bd221220f8b825db47b14"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/denominator-power-contrast.wav",
+    "locale": "kn-IN",
+    "id": "denominator-power-contrast",
+    "bytes": 549222,
+    "sha256": "5696dd1f98e9653ec1d42a290eb1d65e3d10d2688069c3354aca6746b341f675",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/kn",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "c242560e7862916bb85c2fcac47e268bd91de9a185bba6de75ed13494328774e",
+      "wavSha256": "5696dd1f98e9653ec1d42a290eb1d65e3d10d2688069c3354aca6746b341f675"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/denominator-power-feedback.wav",
+    "locale": "kn-IN",
+    "id": "denominator-power-feedback",
+    "bytes": 777928,
+    "sha256": "b0eca40e1d900a2e028de323be55b286b9e2332047b3f022f5716039393e0bc4",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/kn",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "32a8c40da85269e94a9a53a939b91a0b4b37400519c02b0455103160a2d52f9c",
+      "wavSha256": "b0eca40e1d900a2e028de323be55b286b9e2332047b3f022f5716039393e0bc4"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/elevenlabs/preview.mp3",
+    "locale": "kn-IN",
+    "id": "preview",
+    "bytes": 121251,
+    "sha256": "a2d994ed41b1a6388552bdc4e537cef686c83219f4b6c73135b50940b0b08cd9",
+    "provider": "ElevenLabs",
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T10:50:48.299Z",
+      "sourceTextSha256": "3a8a752bde11a02863b1de4dc4f307ef701e422e4df253b5159aa6435e4abfaf",
+      "audioSha256": "a2d994ed41b1a6388552bdc4e537cef686c83219f4b6c73135b50940b0b08cd9",
+      "reusedFrom": "elevenlabs-kn-IN-instruction"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/elevenlabs/match.mp3",
+    "locale": "kn-IN",
+    "id": "match",
+    "bytes": 108712,
+    "sha256": "bf4699dbd5f5ada333fc858b8fcf4dbb63da2abdc2325bdd79a718b87a83010e",
+    "provider": "ElevenLabs",
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:01:42.004Z",
+      "sourceTextSha256": "30cd7c1687c190a041b0ce0c0e0bc43c4781b655fe15ef10d455614dc015e7d3",
+      "audioSha256": "bf4699dbd5f5ada333fc858b8fcf4dbb63da2abdc2325bdd79a718b87a83010e",
+      "reusedFrom": null
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/elevenlabs/sum-fraction-whole.mp3",
+    "locale": "kn-IN",
+    "id": "sum-fraction-whole",
+    "bytes": 140477,
+    "sha256": "f61562f4de25bcb5f7324d3149b4082270bd3ce4eac917d8f489efe0d778a58b",
+    "provider": "ElevenLabs",
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T10:50:51.510Z",
+      "sourceTextSha256": "07befc75c856ce50232d0a93723a6c2e9480b5ce29c3e5886c06020ac3ddb654",
+      "audioSha256": "f61562f4de25bcb5f7324d3149b4082270bd3ce4eac917d8f489efe0d778a58b",
+      "reusedFrom": "elevenlabs-kn-IN-question"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/elevenlabs/sum-fraction-contrast.mp3",
+    "locale": "kn-IN",
+    "id": "sum-fraction-contrast",
+    "bytes": 150926,
+    "sha256": "2825d2fbc5bcc11c643e1ca9c4d2e4856649af6cc7b56ed887e8d8d6d99c7a0b",
+    "provider": "ElevenLabs",
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:01:46.246Z",
+      "sourceTextSha256": "97c791aa0a7d1d04125e5e8d0b0f09ae4d0fd32ffa5c0c09ffc180cdb8b62c6e",
+      "audioSha256": "2825d2fbc5bcc11c643e1ca9c4d2e4856649af6cc7b56ed887e8d8d6d99c7a0b",
+      "reusedFrom": null
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/elevenlabs/sum-fraction-part-0.mp3",
+    "locale": "kn-IN",
+    "id": "sum-fraction-part-0",
+    "bytes": 71514,
+    "sha256": "2fda8107f602077af80101cfe509dbde329fe4e6041d1cf585a6db7f434ded18",
+    "provider": "ElevenLabs",
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:01:48.589Z",
+      "sourceTextSha256": "b580680d8f69b1a6dfc44d6d0c58c12762b4d80a3a1435bb170d00000f73a9c5",
+      "audioSha256": "2fda8107f602077af80101cfe509dbde329fe4e6041d1cf585a6db7f434ded18",
+      "reusedFrom": null
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/elevenlabs/sum-fraction-part-1.mp3",
+    "locale": "kn-IN",
+    "id": "sum-fraction-part-1",
+    "bytes": 11327,
+    "sha256": "75384a8301cad17f2bd7024413352ccdff829574a690e859ff23037fdfbd97c7",
+    "provider": "ElevenLabs",
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:01:49.481Z",
+      "sourceTextSha256": "06990f4c72a6a0318edb2452fa00eec6069fbd85fe33d69b0b61cd61c7063364",
+      "audioSha256": "75384a8301cad17f2bd7024413352ccdff829574a690e859ff23037fdfbd97c7",
+      "reusedFrom": null
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/elevenlabs/sum-fraction-feedback.mp3",
+    "locale": "kn-IN",
+    "id": "sum-fraction-feedback",
+    "bytes": 204425,
+    "sha256": "0651dd5add13206903477a25b23e97cdd3959d665fca4fd1158f2072c0d1e78d",
+    "provider": "ElevenLabs",
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:01:54.659Z",
+      "sourceTextSha256": "d2d21f7848653d18b87bb55682d4d755d28eacce4cb03f9c067a691e92bf0a40",
+      "audioSha256": "0651dd5add13206903477a25b23e97cdd3959d665fca4fd1158f2072c0d1e78d",
+      "reusedFrom": null
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/elevenlabs/difference-fraction-whole.mp3",
+    "locale": "kn-IN",
+    "id": "difference-fraction-whole",
+    "bytes": 159703,
+    "sha256": "e28634ee11060a545480746c0792768f4f3435f75658d192ede34b1db8014f6c",
+    "provider": "ElevenLabs",
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:01:59.215Z",
+      "sourceTextSha256": "3057de83c4b1c91796cbde313f9840aadf503a4bc2037cb63f74ab9d0eee7512",
+      "audioSha256": "e28634ee11060a545480746c0792768f4f3435f75658d192ede34b1db8014f6c",
+      "reusedFrom": null
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/elevenlabs/difference-fraction-contrast.mp3",
+    "locale": "kn-IN",
+    "id": "difference-fraction-contrast",
+    "bytes": 167644,
+    "sha256": "beeadd5cc51e67c1c6e353d877aad592f6f1f3d9be251bb4856bc67e0629f20e",
+    "provider": "ElevenLabs",
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:02:03.513Z",
+      "sourceTextSha256": "1343e45f2efef32cf547b11d91cd0c91c7048d989fb237e492d080fbbcdcf5a0",
+      "audioSha256": "beeadd5cc51e67c1c6e353d877aad592f6f1f3d9be251bb4856bc67e0629f20e",
+      "reusedFrom": null
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/elevenlabs/difference-fraction-part-0.mp3",
+    "locale": "kn-IN",
+    "id": "difference-fraction-part-0",
+    "bytes": 77783,
+    "sha256": "296d5cc75846e60fa338ccc9aa74db263621440bcda842b5e5b095fcd3a27bd7",
+    "provider": "ElevenLabs",
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:02:05.905Z",
+      "sourceTextSha256": "0e219899c44656349ddec70414f904ab88cba685c68724c22c36ad628a9847f6",
+      "audioSha256": "296d5cc75846e60fa338ccc9aa74db263621440bcda842b5e5b095fcd3a27bd7",
+      "reusedFrom": null
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/elevenlabs/difference-fraction-part-1.mp3",
+    "locale": "kn-IN",
+    "id": "difference-fraction-part-1",
+    "bytes": 18851,
+    "sha256": "fd6d2bda69deb8ab79823769159df8c6ef2e2950659a0d80bef25ae020a45852",
+    "provider": "ElevenLabs",
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:02:07.123Z",
+      "sourceTextSha256": "539b6adba4174d4f744d1a353e6cf75690b07bc6fd41a32f53f1734cf8af94ac",
+      "audioSha256": "fd6d2bda69deb8ab79823769159df8c6ef2e2950659a0d80bef25ae020a45852",
+      "reusedFrom": null
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/elevenlabs/difference-fraction-feedback.mp3",
+    "locale": "kn-IN",
+    "id": "difference-fraction-feedback",
+    "bytes": 211112,
+    "sha256": "ae7f58538ae65e2476abe8732d544018773ab1e51ec594b63efe3e6696101809",
+    "provider": "ElevenLabs",
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:02:15.303Z",
+      "sourceTextSha256": "ff565cfaa8a3aa19a86e2016dc5b645511287f2953c409f277b86ca96642b4b5",
+      "audioSha256": "ae7f58538ae65e2476abe8732d544018773ab1e51ec594b63efe3e6696101809",
+      "reusedFrom": null
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/elevenlabs/denominator-group-whole.mp3",
+    "locale": "kn-IN",
+    "id": "denominator-group-whole",
+    "bytes": 142985,
+    "sha256": "a4252088c8ab4252170e562113d531d72bd8ac25fc71f2a3f324b7b3cb0903c9",
+    "provider": "ElevenLabs",
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:02:19.572Z",
+      "sourceTextSha256": "fc1d3cbc3cb0dc08a9bd178e97697b2361e1c46761dda58492dc067b63a8a1f8",
+      "audioSha256": "a4252088c8ab4252170e562113d531d72bd8ac25fc71f2a3f324b7b3cb0903c9",
+      "reusedFrom": null
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/elevenlabs/denominator-group-contrast.mp3",
+    "locale": "kn-IN",
+    "id": "denominator-group-contrast",
+    "bytes": 153434,
+    "sha256": "3a80b7702cd156055b6ae2abc3cf4caae8822c3c1ce4fb63e9d9007763b46979",
+    "provider": "ElevenLabs",
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:02:24.369Z",
+      "sourceTextSha256": "dd0a15eee2de4bce3cf59da5e018cba24e05cb5a1dd4bc408c6c3a207bac3074",
+      "audioSha256": "3a80b7702cd156055b6ae2abc3cf4caae8822c3c1ce4fb63e9d9007763b46979",
+      "reusedFrom": null
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/elevenlabs/denominator-group-part-0.mp3",
+    "locale": "kn-IN",
+    "id": "denominator-group-part-0",
+    "bytes": 15089,
+    "sha256": "7eaf7a9a154cbbc7da118512e0084ec82590c281877d0e3eb58bb03dd29a3867",
+    "provider": "ElevenLabs",
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:02:25.453Z",
+      "sourceTextSha256": "1378caee5f216cb5d344c0dc01ca52f1d54cb280fe7374feaf6ae8844675b7c3",
+      "audioSha256": "7eaf7a9a154cbbc7da118512e0084ec82590c281877d0e3eb58bb03dd29a3867",
+      "reusedFrom": null
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/elevenlabs/denominator-group-part-1.mp3",
+    "locale": "kn-IN",
+    "id": "denominator-group-part-1",
+    "bytes": 75275,
+    "sha256": "4f0d5472c7fbfa9e39c7441f84b49ac9c38bce5f45776dd76f695bd59034d6c8",
+    "provider": "ElevenLabs",
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:02:27.460Z",
+      "sourceTextSha256": "cb0d41dc0453ce271243c40313e0f9e5941e5600b882a3b0f340fb3f4f33a955",
+      "audioSha256": "4f0d5472c7fbfa9e39c7441f84b49ac9c38bce5f45776dd76f695bd59034d6c8",
+      "reusedFrom": null
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/elevenlabs/denominator-group-feedback.mp3",
+    "locale": "kn-IN",
+    "id": "denominator-group-feedback",
+    "bytes": 241623,
+    "sha256": "1790ce9cba1448f391eb95bcff6165b5f01fb93a9c216b2df1e34534d67d9ab1",
+    "provider": "ElevenLabs",
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:02:35.728Z",
+      "sourceTextSha256": "9c21a7ec4345b16f56b24a95f8abffac62074eb8ce4f71a37448dc48d4f94a22",
+      "audioSha256": "1790ce9cba1448f391eb95bcff6165b5f01fb93a9c216b2df1e34534d67d9ab1",
+      "reusedFrom": null
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/elevenlabs/nested-fraction-whole.mp3",
+    "locale": "kn-IN",
+    "id": "nested-fraction-whole",
+    "bytes": 159703,
+    "sha256": "f4144cda7573f5717f4cff570d4a1cf6ea4e4395ed42e227e0f3658e490378d5",
+    "provider": "ElevenLabs",
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:02:40.617Z",
+      "sourceTextSha256": "50af3a87692e53cfb6f89438004c19aad74eb098a3f6c1a36947645efb437d36",
+      "audioSha256": "f4144cda7573f5717f4cff570d4a1cf6ea4e4395ed42e227e0f3658e490378d5",
+      "reusedFrom": null
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/elevenlabs/nested-fraction-contrast.mp3",
+    "locale": "kn-IN",
+    "id": "nested-fraction-contrast",
+    "bytes": 170152,
+    "sha256": "099f447c7dfebd37c7fc3621dfffbfadb06e56cd410556cf3d652617684344c5",
+    "provider": "ElevenLabs",
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:02:47.708Z",
+      "sourceTextSha256": "9553a28e8cb2d016139f36ca92456090f8e56342f999b20b716ee98f2b5d19bd",
+      "audioSha256": "099f447c7dfebd37c7fc3621dfffbfadb06e56cd410556cf3d652617684344c5",
+      "reusedFrom": null
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/elevenlabs/nested-fraction-part-0.mp3",
+    "locale": "kn-IN",
+    "id": "nested-fraction-part-0",
+    "bytes": 82798,
+    "sha256": "f2d0cb86478d7af576ed5da8898f7d0068adc35b682dcf3dfede827706f20c0d",
+    "provider": "ElevenLabs",
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:02:50.929Z",
+      "sourceTextSha256": "2290724f459d1b144507833b75a9d93fb3424ed4ea84c76d87dadc5e30df64e1",
+      "audioSha256": "f2d0cb86478d7af576ed5da8898f7d0068adc35b682dcf3dfede827706f20c0d",
+      "reusedFrom": null
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/elevenlabs/nested-fraction-part-1.mp3",
+    "locale": "kn-IN",
+    "id": "nested-fraction-part-1",
+    "bytes": 16343,
+    "sha256": "27617718e364adf9c850b32eb0a1542a9934c7e716c27efbf8f67d2cecc23c72",
+    "provider": "ElevenLabs",
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:02:51.911Z",
+      "sourceTextSha256": "1474e80fc3772c6044e23a8bb96d0f59c96f9e18e1110fbc195dff41b4f99d00",
+      "audioSha256": "27617718e364adf9c850b32eb0a1542a9934c7e716c27efbf8f67d2cecc23c72",
+      "reusedFrom": null
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/elevenlabs/nested-fraction-feedback.mp3",
+    "locale": "kn-IN",
+    "id": "nested-fraction-feedback",
+    "bytes": 272552,
+    "sha256": "fd814311280c4a5080ec397efc36987dde00e72b2dd86729551146974fc7d384",
+    "provider": "ElevenLabs",
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:02:59.022Z",
+      "sourceTextSha256": "913647e194e475326ffae509e00bbbc1034aae881dc45e2b2c1b4f99b3844189",
+      "audioSha256": "fd814311280c4a5080ec397efc36987dde00e72b2dd86729551146974fc7d384",
+      "reusedFrom": null
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/elevenlabs/subtract-sum-whole.mp3",
+    "locale": "kn-IN",
+    "id": "subtract-sum-whole",
+    "bytes": 154687,
+    "sha256": "57610fce3e70c4fb0355f92db381c6dff3c39d289da3cc5c2f3d59e2e739cfe2",
+    "provider": "ElevenLabs",
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:03:02.999Z",
+      "sourceTextSha256": "edab0f5da1c7d567cff2c6c0ad49a52c0084ace61105373f380dde400b664795",
+      "audioSha256": "57610fce3e70c4fb0355f92db381c6dff3c39d289da3cc5c2f3d59e2e739cfe2",
+      "reusedFrom": null
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/elevenlabs/subtract-sum-contrast.mp3",
+    "locale": "kn-IN",
+    "id": "subtract-sum-contrast",
+    "bytes": 142985,
+    "sha256": "61f0a3bc48ec00b3fcff77d4983a382d268c2876851aed830c1d224790051023",
+    "provider": "ElevenLabs",
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:03:06.248Z",
+      "sourceTextSha256": "95d1853f587429d96e5968e64ef0542f34b978ead82a179e1f51fa82e9ae47d5",
+      "audioSha256": "61f0a3bc48ec00b3fcff77d4983a382d268c2876851aed830c1d224790051023",
+      "reusedFrom": null
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/elevenlabs/subtract-sum-part-0.mp3",
+    "locale": "kn-IN",
+    "id": "subtract-sum-part-0",
+    "bytes": 26792,
+    "sha256": "f8a8f897c8102b3cf4837bd1a237c8157a1a6a4a94526f36cd4316ea66a4b7da",
+    "provider": "ElevenLabs",
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:03:07.121Z",
+      "sourceTextSha256": "2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881",
+      "audioSha256": "f8a8f897c8102b3cf4837bd1a237c8157a1a6a4a94526f36cd4316ea66a4b7da",
+      "reusedFrom": null
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/elevenlabs/subtract-sum-part-1.mp3",
+    "locale": "kn-IN",
+    "id": "subtract-sum-part-1",
+    "bytes": 71514,
+    "sha256": "faffb52752c8297f7ac7e63ad4c6fe20842a4bb8da8349f35ecad7b01dca5834",
+    "provider": "ElevenLabs",
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:03:09.449Z",
+      "sourceTextSha256": "2f97825c101eaef4cadd3cc2e313f83fab36ab0d90cf4431f1b900c06ae3e665",
+      "audioSha256": "faffb52752c8297f7ac7e63ad4c6fe20842a4bb8da8349f35ecad7b01dca5834",
+      "reusedFrom": null
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/elevenlabs/subtract-sum-feedback.mp3",
+    "locale": "kn-IN",
+    "id": "subtract-sum-feedback",
+    "bytes": 236607,
+    "sha256": "8767d21b3df3d730e73cd00f2bfbc11fe16b14274e95009e5ceaa06e8f11c816",
+    "provider": "ElevenLabs",
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:03:15.791Z",
+      "sourceTextSha256": "75822a4dc1ad0c12c7acbd8740db40865c04f33ea9c310c0191b1c1f5d706862",
+      "audioSha256": "8767d21b3df3d730e73cd00f2bfbc11fe16b14274e95009e5ceaa06e8f11c816",
+      "reusedFrom": null
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/elevenlabs/subtract-difference-whole.mp3",
+    "locale": "kn-IN",
+    "id": "subtract-difference-whole",
+    "bytes": 180183,
+    "sha256": "d61fc00001a1fb500825c4d29344861056b6ee1add98b31a31790e07c2e9d1c5",
+    "provider": "ElevenLabs",
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:03:22.571Z",
+      "sourceTextSha256": "b947ff6c40925bd5a10ea8e7bc02c8594a9dac5dcadc6c2767e6f96cfbbdaed8",
+      "audioSha256": "d61fc00001a1fb500825c4d29344861056b6ee1add98b31a31790e07c2e9d1c5",
+      "reusedFrom": null
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/elevenlabs/subtract-difference-contrast.mp3",
+    "locale": "kn-IN",
+    "id": "subtract-difference-contrast",
+    "bytes": 148418,
+    "sha256": "d17b54a96a3e4acfb79cb6b5904cf93af15c4cadcdf4e8cf56b28a3afcfd27d8",
+    "provider": "ElevenLabs",
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:03:27.735Z",
+      "sourceTextSha256": "823fe52305147f7a03d893ddacde8b2c36c16c8ebb9e17fbcee2ef8dd01ce40a",
+      "audioSha256": "d17b54a96a3e4acfb79cb6b5904cf93af15c4cadcdf4e8cf56b28a3afcfd27d8",
+      "reusedFrom": null
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/elevenlabs/subtract-difference-part-1.mp3",
+    "locale": "kn-IN",
+    "id": "subtract-difference-part-1",
+    "bytes": 84470,
+    "sha256": "1c14d4f8a31252eba4c1d08082d2d4710b062b66e1f8811da5eedfda02cce662",
+    "provider": "ElevenLabs",
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:03:30.344Z",
+      "sourceTextSha256": "4cbf1cb7dd204046cb11beb7cc0afa92d548d220215e182e63d8f8e1dd492689",
+      "audioSha256": "1c14d4f8a31252eba4c1d08082d2d4710b062b66e1f8811da5eedfda02cce662",
+      "reusedFrom": null
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/elevenlabs/subtract-difference-feedback.mp3",
+    "locale": "kn-IN",
+    "id": "subtract-difference-feedback",
+    "bytes": 218635,
+    "sha256": "edadc2f3ebde3f0976856d3e80af2fd82506f6067ae2c7bbb071c5811eb6aea6",
+    "provider": "ElevenLabs",
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:03:36.468Z",
+      "sourceTextSha256": "26c88f2119af8797e7d61ef8588e33c4163c34063f3c3a7c9e758617f10a79c5",
+      "audioSha256": "edadc2f3ebde3f0976856d3e80af2fd82506f6067ae2c7bbb071c5811eb6aea6",
+      "reusedFrom": null
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/elevenlabs/sum-power-whole.mp3",
+    "locale": "kn-IN",
+    "id": "sum-power-whole",
+    "bytes": 142985,
+    "sha256": "074128aac297b0a6562f9e18bdc3670a10a1d909c7a7bcc9b3614d2057a2dd0b",
+    "provider": "ElevenLabs",
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:03:40.508Z",
+      "sourceTextSha256": "0192b7fb17867a64865705782128eb5f0b7aa343829581f1ba3c8a61364137e6",
+      "audioSha256": "074128aac297b0a6562f9e18bdc3670a10a1d909c7a7bcc9b3614d2057a2dd0b",
+      "reusedFrom": null
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/elevenlabs/sum-power-contrast.mp3",
+    "locale": "kn-IN",
+    "id": "sum-power-contrast",
+    "bytes": 154687,
+    "sha256": "44bd98e13ac7bfaa703ead041fa0b05145d462badc923e08ac709c70a19dd662",
+    "provider": "ElevenLabs",
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:03:44.331Z",
+      "sourceTextSha256": "73e1aaf4a724eb448e0735717cbaae54235943c834f2b1fa61cac8ed85515b68",
+      "audioSha256": "44bd98e13ac7bfaa703ead041fa0b05145d462badc923e08ac709c70a19dd662",
+      "reusedFrom": null
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/elevenlabs/sum-power-feedback.mp3",
+    "locale": "kn-IN",
+    "id": "sum-power-feedback",
+    "bytes": 241623,
+    "sha256": "cce14ed0d4b1b7b523379534c9fc9d6c4d94acbb18da410c06de330b19a1aae7",
+    "provider": "ElevenLabs",
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:03:50.607Z",
+      "sourceTextSha256": "3c34e2d816df80078403cac42c31f5ded56bee134ffdd9de501cc1731d746013",
+      "audioSha256": "cce14ed0d4b1b7b523379534c9fc9d6c4d94acbb18da410c06de330b19a1aae7",
+      "reusedFrom": null
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/elevenlabs/power-then-add-whole.mp3",
+    "locale": "kn-IN",
+    "id": "power-then-add-whole",
+    "bytes": 159703,
+    "sha256": "b63d6cdfaa66a65a6d4c7cd3f5cfcadac6c10c2fcc153f2b37881acfd8fc6c4f",
+    "provider": "ElevenLabs",
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:03:55.617Z",
+      "sourceTextSha256": "579f3721f2d1eab9fa217ff9e2786e6c69729e3baec0c510031cb5885f0757b4",
+      "audioSha256": "b63d6cdfaa66a65a6d4c7cd3f5cfcadac6c10c2fcc153f2b37881acfd8fc6c4f",
+      "reusedFrom": null
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/elevenlabs/power-then-add-part-0.mp3",
+    "locale": "kn-IN",
+    "id": "power-then-add-part-0",
+    "bytes": 84470,
+    "sha256": "fedc1368ec78b43eb16641125413d31c7d30b3b5b74d7505ca89051053276039",
+    "provider": "ElevenLabs",
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:03:58.253Z",
+      "sourceTextSha256": "e347b253a1a88d7bd807ca1a2c6b1cdb252748f2973a879279d2f8d0e408d0b7",
+      "audioSha256": "fedc1368ec78b43eb16641125413d31c7d30b3b5b74d7505ca89051053276039",
+      "reusedFrom": null
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/elevenlabs/power-then-add-feedback.mp3",
+    "locale": "kn-IN",
+    "id": "power-then-add-feedback",
+    "bytes": 239115,
+    "sha256": "76fc3906b0d2738fc40b7c8b7521f569cdf5e4e63391ac7c50e6520166b86ec1",
+    "provider": "ElevenLabs",
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:04:05.812Z",
+      "sourceTextSha256": "152ba48d1f6a151afd4c5025647566546a6242fcb7de61cec2d5126c38d5561a",
+      "audioSha256": "76fc3906b0d2738fc40b7c8b7521f569cdf5e4e63391ac7c50e6520166b86ec1",
+      "reusedFrom": null
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/elevenlabs/fraction-power-whole.mp3",
+    "locale": "kn-IN",
+    "id": "fraction-power-whole",
+    "bytes": 150926,
+    "sha256": "7610a6232687ad915480596963b9c77a97af5140a24fa6b041a5e0b6cad12df9",
+    "provider": "ElevenLabs",
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:04:13.512Z",
+      "sourceTextSha256": "d5871d7e1583109afb5de6b5237d012dd742e44a2ede5543ad3b9eae20508297",
+      "audioSha256": "7610a6232687ad915480596963b9c77a97af5140a24fa6b041a5e0b6cad12df9",
+      "reusedFrom": null
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/elevenlabs/fraction-power-contrast.mp3",
+    "locale": "kn-IN",
+    "id": "fraction-power-contrast",
+    "bytes": 155941,
+    "sha256": "1159ab1058d5319827820f478f95a7c391f9aeb5e4f5187381512cf8901738b8",
+    "provider": "ElevenLabs",
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:04:18.365Z",
+      "sourceTextSha256": "10b333bc3ddbbaf2a049c153bd499aad47b6ef191a4cb36d00b2615dc3a72131",
+      "audioSha256": "1159ab1058d5319827820f478f95a7c391f9aeb5e4f5187381512cf8901738b8",
+      "reusedFrom": null
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/elevenlabs/fraction-power-feedback.mp3",
+    "locale": "kn-IN",
+    "id": "fraction-power-feedback",
+    "bytes": 229084,
+    "sha256": "e3530fcebc326e5db2c825989f88c92e684f1489910225a3a0d6785ad29001f2",
+    "provider": "ElevenLabs",
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:04:28.519Z",
+      "sourceTextSha256": "bdd631e569d9a9effa8b59b25dbce8088dc895c06c50a49e57af73ff294bf683",
+      "audioSha256": "e3530fcebc326e5db2c825989f88c92e684f1489910225a3a0d6785ad29001f2",
+      "reusedFrom": null
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/elevenlabs/denominator-power-whole.mp3",
+    "locale": "kn-IN",
+    "id": "denominator-power-whole",
+    "bytes": 217381,
+    "sha256": "364db529f35e8464794693f33c84871621f1d460cee7c4507c8ffaec0d9db180",
+    "provider": "ElevenLabs",
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:04:33.566Z",
+      "sourceTextSha256": "a748cbe6ba4ac9d8ce3ad3d41b534c413086a8e9c14a1369f4d61b2118733016",
+      "audioSha256": "364db529f35e8464794693f33c84871621f1d460cee7c4507c8ffaec0d9db180",
+      "reusedFrom": null
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/elevenlabs/denominator-power-contrast.mp3",
+    "locale": "kn-IN",
+    "id": "denominator-power-contrast",
+    "bytes": 218635,
+    "sha256": "d7c64fe70deb0dee3ad47622ba8f1e9dffa7b6512e7d107d169b7946ab41e654",
+    "provider": "ElevenLabs",
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:04:38.854Z",
+      "sourceTextSha256": "c242560e7862916bb85c2fcac47e268bd91de9a185bba6de75ed13494328774e",
+      "audioSha256": "d7c64fe70deb0dee3ad47622ba8f1e9dffa7b6512e7d107d169b7946ab41e654",
+      "reusedFrom": null
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/kn-IN/elevenlabs/denominator-power-feedback.mp3",
+    "locale": "kn-IN",
+    "id": "denominator-power-feedback",
+    "bytes": 258341,
+    "sha256": "91a9c128034412a2eb6ab64a5c0206cf94101e4946ab9c67f3b3aa8f84118d6a",
+    "provider": "ElevenLabs",
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:04:50.152Z",
+      "sourceTextSha256": "32a8c40da85269e94a9a53a939b91a0b4b37400519c02b0455103160a2d52f9c",
+      "audioSha256": "91a9c128034412a2eb6ab64a5c0206cf94101e4946ab9c67f3b3aa8f84118d6a",
+      "reusedFrom": null
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ta-IN/preview.wav",
+    "locale": "ta-IN",
+    "id": "preview",
+    "bytes": 299332,
+    "sha256": "60ab8104f253b379d1aa506854b022a125ef30a93360dadbf7de8250580cb307",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "b7d2016f312fd56bfe1a792afbc15667a52588b420725e51d48b25dddab4ea8d",
+      "wavSha256": "60ab8104f253b379d1aa506854b022a125ef30a93360dadbf7de8250580cb307"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ta-IN/match.wav",
+    "locale": "ta-IN",
+    "id": "match",
+    "bytes": 333878,
+    "sha256": "49b3af7ab640cbe15c3c8f656a7a8ff1433aa54ec12c3a90912d0e6c82886747",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "1a02e96b6feac88ad8c81b061c9b5f65276ec6c8f69c392da0b2caf587d85ee6",
+      "wavSha256": "49b3af7ab640cbe15c3c8f656a7a8ff1433aa54ec12c3a90912d0e6c82886747"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ta-IN/sum-fraction-whole.wav",
+    "locale": "ta-IN",
+    "id": "sum-fraction-whole",
+    "bytes": 362418,
+    "sha256": "9363c03467482b314872bcfe677abd708e00cafe6f6478a561840beb00e507e4",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "80467669a629e0a4892ce1a4a48390a18a972e3e0c7af3dd27e6758615600188",
+      "wavSha256": "9363c03467482b314872bcfe677abd708e00cafe6f6478a561840beb00e507e4"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ta-IN/sum-fraction-contrast.wav",
+    "locale": "ta-IN",
+    "id": "sum-fraction-contrast",
+    "bytes": 363912,
+    "sha256": "440707de9f4c3b6a1e38be2c689a96c53f129f0b5247943352c5bde6e8ecd56c",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "96ffcca1af6bc8a330e74442e01bc54f35bb241d525a278910208058c701541c",
+      "wavSha256": "440707de9f4c3b6a1e38be2c689a96c53f129f0b5247943352c5bde6e8ecd56c"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ta-IN/sum-fraction-part-0.wav",
+    "locale": "ta-IN",
+    "id": "sum-fraction-part-0",
+    "bytes": 202504,
+    "sha256": "62c3e7ffc4e6732c09a588ebb85bc0a732b49b7143cb63f5c9ca103fbe610acc",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "20701a40884f1c03adb27925a3fa9c9b9bc74ddae7c97e062377d6d2ad2cde09",
+      "wavSha256": "62c3e7ffc4e6732c09a588ebb85bc0a732b49b7143cb63f5c9ca103fbe610acc"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ta-IN/sum-fraction-part-1.wav",
+    "locale": "ta-IN",
+    "id": "sum-fraction-part-1",
+    "bytes": 18682,
+    "sha256": "fe65b9ababcbd1b2f868670f86145c8025d17a5fc631b9a49f89d4d1ef5a1c3e",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "9a8b17b7005dc0c97fac63df10378b44437af8fd4c7bfaa1a1e51d63e4894377",
+      "wavSha256": "fe65b9ababcbd1b2f868670f86145c8025d17a5fc631b9a49f89d4d1ef5a1c3e"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ta-IN/sum-fraction-feedback.wav",
+    "locale": "ta-IN",
+    "id": "sum-fraction-feedback",
+    "bytes": 577702,
+    "sha256": "d50fdc128cb155bcdcf1c850edd4069a035b86d4efc6415495038564072a6280",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "76e30ac494cec05348779d1973e914c3fb011aac0223a1cf56ad92222ccaaba7",
+      "wavSha256": "d50fdc128cb155bcdcf1c850edd4069a035b86d4efc6415495038564072a6280"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ta-IN/difference-fraction-whole.wav",
+    "locale": "ta-IN",
+    "id": "difference-fraction-whole",
+    "bytes": 368382,
+    "sha256": "1c899534ed82a9c5dada44514320042d3d20d2742395bf19affee4ca21191986",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "f795e7fe1d273e1c59a9f854377ecdab793bc41e6e8e1186ae656e09b337d395",
+      "wavSha256": "1c899534ed82a9c5dada44514320042d3d20d2742395bf19affee4ca21191986"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ta-IN/difference-fraction-contrast.wav",
+    "locale": "ta-IN",
+    "id": "difference-fraction-contrast",
+    "bytes": 367726,
+    "sha256": "69ae805fd48148e8639cb5910e78ec15a6edf133ac79c5f59c830d657bb4411b",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "df7911ff72a0afc4d5861781c4b91eea4d4b7450975cc6867e0d180fab208532",
+      "wavSha256": "69ae805fd48148e8639cb5910e78ec15a6edf133ac79c5f59c830d657bb4411b"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ta-IN/difference-fraction-part-0.wav",
+    "locale": "ta-IN",
+    "id": "difference-fraction-part-0",
+    "bytes": 201840,
+    "sha256": "a87536b4bc99f5fc23f77d8e852a463a724b38ef0b75a89abe358874af7e2cfe",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "b6f702df7a41ff4adaab4b9885249e73eeb6f145ea4116c03d1a835051cf21ee",
+      "wavSha256": "a87536b4bc99f5fc23f77d8e852a463a724b38ef0b75a89abe358874af7e2cfe"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ta-IN/difference-fraction-part-1.wav",
+    "locale": "ta-IN",
+    "id": "difference-fraction-part-1",
+    "bytes": 23962,
+    "sha256": "97e6cd2d0ee25fa651254f0cb2ef93a702049292125ddfb2ad5fdbab10f15152",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "87d04524e56dbe6e15474771069fcf045c1178d2da300def9871900c08406603",
+      "wavSha256": "97e6cd2d0ee25fa651254f0cb2ef93a702049292125ddfb2ad5fdbab10f15152"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ta-IN/difference-fraction-feedback.wav",
+    "locale": "ta-IN",
+    "id": "difference-fraction-feedback",
+    "bytes": 579334,
+    "sha256": "de42b218e1571486a039d9ea96a2e5cffc5032e0c35a800297e475e29c169ebc",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "3a01cc2e06168fb8273373960de5c30af23ee190e0e4882beffade3925543cca",
+      "wavSha256": "de42b218e1571486a039d9ea96a2e5cffc5032e0c35a800297e475e29c169ebc"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ta-IN/denominator-group-whole.wav",
+    "locale": "ta-IN",
+    "id": "denominator-group-whole",
+    "bytes": 363284,
+    "sha256": "f5e3cfc5c3af15c706f469756e42b346885b68aef3f11303d30f7aab2381d4de",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "07812a6493b57cc61b5a1753c940fd60e29261a49efca419aaf1b3a50d3c585c",
+      "wavSha256": "f5e3cfc5c3af15c706f469756e42b346885b68aef3f11303d30f7aab2381d4de"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ta-IN/denominator-group-contrast.wav",
+    "locale": "ta-IN",
+    "id": "denominator-group-contrast",
+    "bytes": 362896,
+    "sha256": "3fb305e5b899147703472d63903df55d558c64c7bf5ca4b507bdcbb4c1526d26",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "5214d5d487df72c82f2ef8379c490537e58f16cdd1e8d49632e96b43062dcbeb",
+      "wavSha256": "3fb305e5b899147703472d63903df55d558c64c7bf5ca4b507bdcbb4c1526d26"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ta-IN/denominator-group-part-0.wav",
+    "locale": "ta-IN",
+    "id": "denominator-group-part-0",
+    "bytes": 16674,
+    "sha256": "d522082676707e476fb09d0a2644154cff149d4988b26b5990fa166e69cbe71a",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "958162d89e6f85f40b6bff05f4f123fa7975004a95c612aaf2aadd2f73509d3e",
+      "wavSha256": "d522082676707e476fb09d0a2644154cff149d4988b26b5990fa166e69cbe71a"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ta-IN/denominator-group-part-1.wav",
+    "locale": "ta-IN",
+    "id": "denominator-group-part-1",
+    "bytes": 204310,
+    "sha256": "b1a84cf2438426c46ff8aff3cf5c2cf754c4c0bb00c5cbb096ca9f8d6a3e2fcf",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "c22d2004508db38759b7bcf041571683071337f2fed21a802ca2cecbedb66a61",
+      "wavSha256": "b1a84cf2438426c46ff8aff3cf5c2cf754c4c0bb00c5cbb096ca9f8d6a3e2fcf"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ta-IN/denominator-group-feedback.wav",
+    "locale": "ta-IN",
+    "id": "denominator-group-feedback",
+    "bytes": 677106,
+    "sha256": "5012fd5991adcd6127b62aac6fcb3c62cb0e5ffd8cb9e3ce5188aa2a5b2200ac",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "814b7c86bf81e9a6ca2aa30aadccffc060b486a3d83b649a88211e64b73312d9",
+      "wavSha256": "5012fd5991adcd6127b62aac6fcb3c62cb0e5ffd8cb9e3ce5188aa2a5b2200ac"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ta-IN/nested-fraction-whole.wav",
+    "locale": "ta-IN",
+    "id": "nested-fraction-whole",
+    "bytes": 343412,
+    "sha256": "9e383764913643b1deed9535f909f6ab3f5e10d2707cc08a141363435ce77f88",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "f0b6c5c3ef3243d5dc95b5993dbf70c1b04515330014bf2a02f15d6cc6562482",
+      "wavSha256": "9e383764913643b1deed9535f909f6ab3f5e10d2707cc08a141363435ce77f88"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ta-IN/nested-fraction-contrast.wav",
+    "locale": "ta-IN",
+    "id": "nested-fraction-contrast",
+    "bytes": 343926,
+    "sha256": "08e0104e67c81c9500427f7ca5297cc37a7e048855856d1b3843bd7a92351846",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "fd33aae9f47dbb10825441a600b63a08c196e054a14069453dd9e0b14c6c1809",
+      "wavSha256": "08e0104e67c81c9500427f7ca5297cc37a7e048855856d1b3843bd7a92351846"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ta-IN/nested-fraction-part-0.wav",
+    "locale": "ta-IN",
+    "id": "nested-fraction-part-0",
+    "bytes": 174926,
+    "sha256": "2f7082a26b1b5c6dc87c90f90113654c205abf26519f61cf7306078d454e9175",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "f93c2baf103b32d7faad1f51721a2f5841c6bc5f748f5471867f040b4b4a57e2",
+      "wavSha256": "2f7082a26b1b5c6dc87c90f90113654c205abf26519f61cf7306078d454e9175"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ta-IN/nested-fraction-part-1.wav",
+    "locale": "ta-IN",
+    "id": "nested-fraction-part-1",
+    "bytes": 24616,
+    "sha256": "ca90466162bb43a6cafcc5f54b79b979d18973e37b21ea3acfe981e056236f2f",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "052c25b366fb4eaedfa4f6f7411e11abf6b54d9ee4504bad4045eac736417de4",
+      "wavSha256": "ca90466162bb43a6cafcc5f54b79b979d18973e37b21ea3acfe981e056236f2f"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ta-IN/nested-fraction-feedback.wav",
+    "locale": "ta-IN",
+    "id": "nested-fraction-feedback",
+    "bytes": 670024,
+    "sha256": "398d11b51bedb9e1da12cb34f39d23473362e2c9def266c48fb12510ceb90524",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "3dab86a8c1d9de89d6ac9fa70ce5b04619b067d04cdf149fe507570ea4107cbd",
+      "wavSha256": "398d11b51bedb9e1da12cb34f39d23473362e2c9def266c48fb12510ceb90524"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ta-IN/subtract-sum-whole.wav",
+    "locale": "ta-IN",
+    "id": "subtract-sum-whole",
+    "bytes": 383186,
+    "sha256": "be6505b3277941f6ecbb6ce393fe57021f4bc2be77c8da3b2935539d05c4c793",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "207a1d5e9dfbab51ee889a78c748e495ddeedf6e5b2015ff04ef86f515e13d64",
+      "wavSha256": "be6505b3277941f6ecbb6ce393fe57021f4bc2be77c8da3b2935539d05c4c793"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ta-IN/subtract-sum-contrast.wav",
+    "locale": "ta-IN",
+    "id": "subtract-sum-contrast",
+    "bytes": 383026,
+    "sha256": "109f82f0e3c7ac3c96e533efd3762622cd50ef1825f29b3d924d0c1302766cbd",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "31118ad9c036e165cd2feab21c5dff967235def7bd9ce0088188dcee6b6a3288",
+      "wavSha256": "109f82f0e3c7ac3c96e533efd3762622cd50ef1825f29b3d924d0c1302766cbd"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ta-IN/subtract-sum-part-0.wav",
+    "locale": "ta-IN",
+    "id": "subtract-sum-part-0",
+    "bytes": 15500,
+    "sha256": "133809592544c886b24355ef97d75475e6ac3620c69aa5c7ebbe4a7611967ffa",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881",
+      "wavSha256": "133809592544c886b24355ef97d75475e6ac3620c69aa5c7ebbe4a7611967ffa"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ta-IN/subtract-sum-part-1.wav",
+    "locale": "ta-IN",
+    "id": "subtract-sum-part-1",
+    "bytes": 205840,
+    "sha256": "26f852cf06bf72777e731a504fdc0bc0a170a7f38af19101d4504dcadd2078c2",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "e5a6a394c6219e89b5d7fefc2f462387f86f7892cc45dc5b6165444d281dac05",
+      "wavSha256": "26f852cf06bf72777e731a504fdc0bc0a170a7f38af19101d4504dcadd2078c2"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ta-IN/subtract-sum-feedback.wav",
+    "locale": "ta-IN",
+    "id": "subtract-sum-feedback",
+    "bytes": 719192,
+    "sha256": "b836d399f0a00d3aa610d75759a945a4ccea3505e80efb30876fbedcf53cd219",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "c3731f9e75851e98396900c61200c680d4d45511a97689e7a1ab3b9887366f38",
+      "wavSha256": "b836d399f0a00d3aa610d75759a945a4ccea3505e80efb30876fbedcf53cd219"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ta-IN/subtract-difference-whole.wav",
+    "locale": "ta-IN",
+    "id": "subtract-difference-whole",
+    "bytes": 374716,
+    "sha256": "086fd57fc975864829c400f689b5dd04b5a0ac1266a91b7e56d744f7ef868496",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "15d78f1b0a3a1d20ddde56acbcc108b6a85ce57f826998e3078a59d7616722c4",
+      "wavSha256": "086fd57fc975864829c400f689b5dd04b5a0ac1266a91b7e56d744f7ef868496"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ta-IN/subtract-difference-contrast.wav",
+    "locale": "ta-IN",
+    "id": "subtract-difference-contrast",
+    "bytes": 374342,
+    "sha256": "885437db2f97b4429834d5af7cdc07d2545cb8cb3123a23ad8a56b9e356bc9ee",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "d97258da82101c0483eb7c1750e46067066cf43e4bbc235cb3fbe9d44f419eea",
+      "wavSha256": "885437db2f97b4429834d5af7cdc07d2545cb8cb3123a23ad8a56b9e356bc9ee"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ta-IN/subtract-difference-part-1.wav",
+    "locale": "ta-IN",
+    "id": "subtract-difference-part-1",
+    "bytes": 197174,
+    "sha256": "8545ad62f1559a2f09d4f384c6f6a786fae03d14605c3ba4dfa386f3406a917f",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "57aead83666d06a92960eaa8f491abcd076e93891b41088d9d4450d90c7030d0",
+      "wavSha256": "8545ad62f1559a2f09d4f384c6f6a786fae03d14605c3ba4dfa386f3406a917f"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ta-IN/subtract-difference-feedback.wav",
+    "locale": "ta-IN",
+    "id": "subtract-difference-feedback",
+    "bytes": 710100,
+    "sha256": "b137d4710056c1480ef3b366000836508e731d8ec51cdcb6f6f4e4bfced9974f",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "5aa9d93a7549144762973a39b743fde1ecef2863e656ea5a0d38b5f71c844283",
+      "wavSha256": "b137d4710056c1480ef3b366000836508e731d8ec51cdcb6f6f4e4bfced9974f"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ta-IN/sum-power-whole.wav",
+    "locale": "ta-IN",
+    "id": "sum-power-whole",
+    "bytes": 377774,
+    "sha256": "e6ca58c5a3592ebc78e7d6d2987b9af7af6ba9c78c0ed7457adf71fd361feba3",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "d2817bb71705a8177a27c978cf8d488fbef5b075779c5e1e971a9662238efe22",
+      "wavSha256": "e6ca58c5a3592ebc78e7d6d2987b9af7af6ba9c78c0ed7457adf71fd361feba3"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ta-IN/sum-power-contrast.wav",
+    "locale": "ta-IN",
+    "id": "sum-power-contrast",
+    "bytes": 376020,
+    "sha256": "caa55a75c8b8822b9e85a2144febcfa35c55180b43008ede46f0a4a0616b2d91",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "ef0616392129aeae69516ef62de8ec547f85efc743646d1f3e329fec80af8244",
+      "wavSha256": "caa55a75c8b8822b9e85a2144febcfa35c55180b43008ede46f0a4a0616b2d91"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ta-IN/sum-power-feedback.wav",
+    "locale": "ta-IN",
+    "id": "sum-power-feedback",
+    "bytes": 664654,
+    "sha256": "9d9b9d6651bd94ce2ba29f78b07d34fad7f76c9f561cb14332c03775c62deb44",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "8fff1866c85d28b9fddd9394950efa4736a14bf3e85a86eece431f301493f248",
+      "wavSha256": "9d9b9d6651bd94ce2ba29f78b07d34fad7f76c9f561cb14332c03775c62deb44"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ta-IN/power-then-add-whole.wav",
+    "locale": "ta-IN",
+    "id": "power-then-add-whole",
+    "bytes": 375550,
+    "sha256": "907d602007b19d01331ace5c9864fb3ef214c7b5315c5b22ffdc0cfdaa336661",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "17c78744ac358866d882dd6be2775bded9a85e00d68a75061d361c4dcdd6bf21",
+      "wavSha256": "907d602007b19d01331ace5c9864fb3ef214c7b5315c5b22ffdc0cfdaa336661"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ta-IN/power-then-add-part-0.wav",
+    "locale": "ta-IN",
+    "id": "power-then-add-part-0",
+    "bytes": 188506,
+    "sha256": "cc14ab1130a6665ef55e40098531cbbc6c63891b91ae820a2bbab4fae4080795",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "049ba388fcdece25f1415c4528743645339ba70f287affb23cde1e3853cd441a",
+      "wavSha256": "cc14ab1130a6665ef55e40098531cbbc6c63891b91ae820a2bbab4fae4080795"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ta-IN/power-then-add-feedback.wav",
+    "locale": "ta-IN",
+    "id": "power-then-add-feedback",
+    "bytes": 687918,
+    "sha256": "ec594ed1c79813af245c2c545e248dda272d4701e127191ba9a6b209ba75170e",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "4d9a5fa504fffca66ab69f8ee0b1c58f12b1ea05253310f5366e8d8eada0b245",
+      "wavSha256": "ec594ed1c79813af245c2c545e248dda272d4701e127191ba9a6b209ba75170e"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ta-IN/fraction-power-whole.wav",
+    "locale": "ta-IN",
+    "id": "fraction-power-whole",
+    "bytes": 352362,
+    "sha256": "a656d0e7d9add89d64a772b484313de63e41ad5155448bb9320063a23c06e7d6",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "88c86a4696db0db6ce7f5173d6fc7b01eb772cd6dbacf24324dfb4678b214b95",
+      "wavSha256": "a656d0e7d9add89d64a772b484313de63e41ad5155448bb9320063a23c06e7d6"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ta-IN/fraction-power-contrast.wav",
+    "locale": "ta-IN",
+    "id": "fraction-power-contrast",
+    "bytes": 348444,
+    "sha256": "dba29ba7dbca16af5914c1801a51af3dac0d93c6707b6334ea3702f7b67fcc12",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "c4905ef181ce306d01103a0e1af8bc7ae2338f95cceedc743830d946abd74793",
+      "wavSha256": "dba29ba7dbca16af5914c1801a51af3dac0d93c6707b6334ea3702f7b67fcc12"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ta-IN/fraction-power-feedback.wav",
+    "locale": "ta-IN",
+    "id": "fraction-power-feedback",
+    "bytes": 657082,
+    "sha256": "cc9d378cdc7e4e01f68591e032259ca48fec608b167dd34b672f7a82f3198c53",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "1db4a3c94c2c4038581a2aac20372ed72c02a57a8f765996b8faac382d1cc2a5",
+      "wavSha256": "cc9d378cdc7e4e01f68591e032259ca48fec608b167dd34b672f7a82f3198c53"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ta-IN/denominator-power-whole.wav",
+    "locale": "ta-IN",
+    "id": "denominator-power-whole",
+    "bytes": 534140,
+    "sha256": "5ed0a88c2b7903b32f64d215a4afc3c4bfd8ece4c2550cac746a11d027593686",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "a4054081ff9531a0c41713e1f9bc610421784617b5c0423293aa34faf62f9911",
+      "wavSha256": "5ed0a88c2b7903b32f64d215a4afc3c4bfd8ece4c2550cac746a11d027593686"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ta-IN/denominator-power-contrast.wav",
+    "locale": "ta-IN",
+    "id": "denominator-power-contrast",
+    "bytes": 535988,
+    "sha256": "2c035f7c46f6b1a998187193eb58de3af73eab4a83e9b27ee0ae25eac58ce580",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "9e882f8b01897a236c7efd865475d5cbc137b348012fa04b73a0a715bfe16a41",
+      "wavSha256": "2c035f7c46f6b1a998187193eb58de3af73eab4a83e9b27ee0ae25eac58ce580"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ta-IN/denominator-power-feedback.wav",
+    "locale": "ta-IN",
+    "id": "denominator-power-feedback",
+    "bytes": 756924,
+    "sha256": "03d1dc8275149aeeab31987e04628025d7e3240694e1c8ed3189af1ec7968cff",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "873ea160f49fb2b0f0e8ac0f8e23d62051d089ef8268f322b691ed25c8c3a431",
+      "wavSha256": "03d1dc8275149aeeab31987e04628025d7e3240694e1c8ed3189af1ec7968cff"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/te-IN/preview.wav",
+    "locale": "te-IN",
+    "id": "preview",
+    "bytes": 339736,
+    "sha256": "b1b37a801cf7ca5069f0a204241189f4d033618bba51a8f3c3481831e67081ac",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "3d89b495ffeb050c2c0a8533650ea5be0b48008f05fb47152e40b02e16214c48",
+      "wavSha256": "b1b37a801cf7ca5069f0a204241189f4d033618bba51a8f3c3481831e67081ac"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/te-IN/match.wav",
+    "locale": "te-IN",
+    "id": "match",
+    "bytes": 378878,
+    "sha256": "5dac2b406603e4192fefb94154f0b6d3e3f4af435517586e6ac094c6aa30008a",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "b01c9c54d26872518b20c674a5599dbbaca9b91de656282e7d75835436629d3e",
+      "wavSha256": "5dac2b406603e4192fefb94154f0b6d3e3f4af435517586e6ac094c6aa30008a"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/te-IN/sum-fraction-whole.wav",
+    "locale": "te-IN",
+    "id": "sum-fraction-whole",
+    "bytes": 363818,
+    "sha256": "40fdf0470c4adfa8766a9c53c763120392ac3165272fe720e7cbef5582aa708b",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "b2599391473cbe416db2e51e970523c9d8689a8a2853f7e1d6488f0b466d0eb7",
+      "wavSha256": "40fdf0470c4adfa8766a9c53c763120392ac3165272fe720e7cbef5582aa708b"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/te-IN/sum-fraction-contrast.wav",
+    "locale": "te-IN",
+    "id": "sum-fraction-contrast",
+    "bytes": 364636,
+    "sha256": "5fc8d368d5c9a63b60e8ab6900d132ef665d3a3ccf4f30eda55f5d838f845bff",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "f3301125e0603b4690d3f674a9e48f22a5953468e3f371d264a34a67d6498659",
+      "wavSha256": "5fc8d368d5c9a63b60e8ab6900d132ef665d3a3ccf4f30eda55f5d838f845bff"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/te-IN/sum-fraction-part-0.wav",
+    "locale": "te-IN",
+    "id": "sum-fraction-part-0",
+    "bytes": 193218,
+    "sha256": "e7cf3d2637791c676858ddda7824a1346704c986f21218c7b9e44836634d29b0",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "c769475d7cdb0d7ab915a0dec58a9df3cc7a372d80d05a025a10152d58472243",
+      "wavSha256": "e7cf3d2637791c676858ddda7824a1346704c986f21218c7b9e44836634d29b0"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/te-IN/sum-fraction-part-1.wav",
+    "locale": "te-IN",
+    "id": "sum-fraction-part-1",
+    "bytes": 20514,
+    "sha256": "b2e402049a3edb19989ad4e87bbad173ee827cb740e4ab0648498c97843332d9",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "0bc11d822f24b9a06bfe423598721cf9d97549b4c8f717acdf3b88391b5099c6",
+      "wavSha256": "b2e402049a3edb19989ad4e87bbad173ee827cb740e4ab0648498c97843332d9"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/te-IN/sum-fraction-feedback.wav",
+    "locale": "te-IN",
+    "id": "sum-fraction-feedback",
+    "bytes": 616598,
+    "sha256": "d29546552cd94c2242907b57158a3499c5081e88593e0e70809805c776641e4a",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "dd36aa28c2f6444bd4069c4912a7430876291ffcab985918689de24222807494",
+      "wavSha256": "d29546552cd94c2242907b57158a3499c5081e88593e0e70809805c776641e4a"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/te-IN/difference-fraction-whole.wav",
+    "locale": "te-IN",
+    "id": "difference-fraction-whole",
+    "bytes": 376980,
+    "sha256": "ed7a02a076fc895503e4776a278c2267233abaead7115e09bebcc6b88b99ea5a",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "039c08f18e6a2efa29d729b9172f9062b2cdb52195de288df3e1a2767a035682",
+      "wavSha256": "ed7a02a076fc895503e4776a278c2267233abaead7115e09bebcc6b88b99ea5a"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/te-IN/difference-fraction-contrast.wav",
+    "locale": "te-IN",
+    "id": "difference-fraction-contrast",
+    "bytes": 376736,
+    "sha256": "ceaf61e0909cf664c6c6819f34f92b2d46280dad3cb453c63ef82fc0a7c7ef9f",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "0e2fd3e7a733cdbf974d60eb9ce350ab3f99c511826cd089dee241095d231199",
+      "wavSha256": "ceaf61e0909cf664c6c6819f34f92b2d46280dad3cb453c63ef82fc0a7c7ef9f"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/te-IN/difference-fraction-part-0.wav",
+    "locale": "te-IN",
+    "id": "difference-fraction-part-0",
+    "bytes": 196690,
+    "sha256": "9c83dd9c51d525282aed746f9fc4f6a82d9fe3d0a03bead813c0feb5457a3829",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "3f3c25ccc2b89b3928afa06c01be620e6a4263ca94c6a98a53530b50d756ea52",
+      "wavSha256": "9c83dd9c51d525282aed746f9fc4f6a82d9fe3d0a03bead813c0feb5457a3829"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/te-IN/difference-fraction-part-1.wav",
+    "locale": "te-IN",
+    "id": "difference-fraction-part-1",
+    "bytes": 28574,
+    "sha256": "c43305baf7280dcc81ef9507071f4a86af799506ac66fc4c2d2374887a748636",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "01872ae182a5123c870ecf22ec5f0c6650b9befc9a42aacefb024f75fe18c026",
+      "wavSha256": "c43305baf7280dcc81ef9507071f4a86af799506ac66fc4c2d2374887a748636"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/te-IN/difference-fraction-feedback.wav",
+    "locale": "te-IN",
+    "id": "difference-fraction-feedback",
+    "bytes": 624994,
+    "sha256": "320bc78d61e2d323691cd39f4802a4083c842aea83f4ff2813424b6617912f4a",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "2d4e8c8853abcd28052f51db25c5fa3444fcd3320f8f8e1732dc3b06206804f6",
+      "wavSha256": "320bc78d61e2d323691cd39f4802a4083c842aea83f4ff2813424b6617912f4a"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/te-IN/denominator-group-whole.wav",
+    "locale": "te-IN",
+    "id": "denominator-group-whole",
+    "bytes": 363582,
+    "sha256": "7ee8dda7a9c401d32bca4062ecfacdd07db3cd9c9ad4f279d41f8a9265002c84",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "616f6df3d5562467a93fc238cb191db6a7405bf91e0a64d1c225526612abc55a",
+      "wavSha256": "7ee8dda7a9c401d32bca4062ecfacdd07db3cd9c9ad4f279d41f8a9265002c84"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/te-IN/denominator-group-contrast.wav",
+    "locale": "te-IN",
+    "id": "denominator-group-contrast",
+    "bytes": 363180,
+    "sha256": "3ec3acfc43c7487aa2ee456d550d3763f9a499705efa137cf2761f20a3ad884e",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "3e2f0c4bdb1295efccd4e1b99baf460ea5cb533087cc0ba9cfbcc67ecfa8f883",
+      "wavSha256": "3ec3acfc43c7487aa2ee456d550d3763f9a499705efa137cf2761f20a3ad884e"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/te-IN/denominator-group-part-0.wav",
+    "locale": "te-IN",
+    "id": "denominator-group-part-0",
+    "bytes": 22388,
+    "sha256": "6d32cc1cb045b73be9a7240cba4a7ef6e7297a9aba9e65c77f935b880f61e24f",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "bd2f5c667cf80255965d3b8b83977a542d933e42c598e01c31e34b85112560b5",
+      "wavSha256": "6d32cc1cb045b73be9a7240cba4a7ef6e7297a9aba9e65c77f935b880f61e24f"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/te-IN/denominator-group-part-1.wav",
+    "locale": "te-IN",
+    "id": "denominator-group-part-1",
+    "bytes": 192796,
+    "sha256": "596209537e2ed895dad872684282ffc61a9654fe650e1000564bce0a411596e6",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "6a6631c327a68360a7ccd8fac3838df77422ddeab9259fdbf372d1fdcc59440c",
+      "wavSha256": "596209537e2ed895dad872684282ffc61a9654fe650e1000564bce0a411596e6"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/te-IN/denominator-group-feedback.wav",
+    "locale": "te-IN",
+    "id": "denominator-group-feedback",
+    "bytes": 701244,
+    "sha256": "2b90d605ac0d6d912f4fe8e03ff8d00547028a3b6fcdf175b1c790ef59bc22cb",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "21bb0bad6e84a4e658bcfa1f67593d9439deb158cb96277271cbe50e2be674fc",
+      "wavSha256": "2b90d605ac0d6d912f4fe8e03ff8d00547028a3b6fcdf175b1c790ef59bc22cb"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/te-IN/nested-fraction-whole.wav",
+    "locale": "te-IN",
+    "id": "nested-fraction-whole",
+    "bytes": 361396,
+    "sha256": "8f88a525df98026be1b59d03a486bf9cc88e28402750abb88f5e377466cbae0c",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "306e5ce4895f85a3e764f22737284f65341aa719cb3504846002f83546fb1e42",
+      "wavSha256": "8f88a525df98026be1b59d03a486bf9cc88e28402750abb88f5e377466cbae0c"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/te-IN/nested-fraction-contrast.wav",
+    "locale": "te-IN",
+    "id": "nested-fraction-contrast",
+    "bytes": 360870,
+    "sha256": "a55897f7ef433c5aa3879808df689854cab1755bbefb43facc1dfdbee2cad83d",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "4cd7433294598c7bb38111e49b217138431db3be8ffa5c7bff19ffe992137ad6",
+      "wavSha256": "a55897f7ef433c5aa3879808df689854cab1755bbefb43facc1dfdbee2cad83d"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/te-IN/nested-fraction-part-0.wav",
+    "locale": "te-IN",
+    "id": "nested-fraction-part-0",
+    "bytes": 186308,
+    "sha256": "39a6051514b7fc6fae9a591fdbdacf7d1d84359075ec973ee5f632911dcc4a6c",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "f79f676e61a0cc7946de129ae18ff59ca2e6f61e82bbf14b3f7c0870f54d0590",
+      "wavSha256": "39a6051514b7fc6fae9a591fdbdacf7d1d84359075ec973ee5f632911dcc4a6c"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/te-IN/nested-fraction-part-1.wav",
+    "locale": "te-IN",
+    "id": "nested-fraction-part-1",
+    "bytes": 23186,
+    "sha256": "a340d69e3d23c2f5493f684cd2612979756c0f413d96e5d8e840960df63ff282",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "14a13f17b892b21581fff4494f06569f2a3d3ee700b9c059536d11f40af010ca",
+      "wavSha256": "a340d69e3d23c2f5493f684cd2612979756c0f413d96e5d8e840960df63ff282"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/te-IN/nested-fraction-feedback.wav",
+    "locale": "te-IN",
+    "id": "nested-fraction-feedback",
+    "bytes": 714474,
+    "sha256": "abe233369ea8c89647214fbe066c0a5e16e62d8d2072ae4fa4f3556f47d139f7",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "dc9a5d7391cacb3928c04dd8e7d64ab72a01b87e2be1d16d98e631842e5a3c60",
+      "wavSha256": "abe233369ea8c89647214fbe066c0a5e16e62d8d2072ae4fa4f3556f47d139f7"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/te-IN/subtract-sum-whole.wav",
+    "locale": "te-IN",
+    "id": "subtract-sum-whole",
+    "bytes": 371888,
+    "sha256": "99ea38cdeaf995e48b42b07b2a638bac60e34266d4ea4e0ee941f961a7654370",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "b0ce2b89bb3d3b1eb2365955039304e4a3760aa582335149b3a4a53136cec0ce",
+      "wavSha256": "99ea38cdeaf995e48b42b07b2a638bac60e34266d4ea4e0ee941f961a7654370"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/te-IN/subtract-sum-contrast.wav",
+    "locale": "te-IN",
+    "id": "subtract-sum-contrast",
+    "bytes": 372788,
+    "sha256": "0a973a7d065377ce223ca27bd3fe23959193ac36fad9e542df5fa1deeec6f0d2",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "b7ef8cbecd048d7f41060d06f584f44b89d4c00356d9299767eddaeb81a0b8fc",
+      "wavSha256": "0a973a7d065377ce223ca27bd3fe23959193ac36fad9e542df5fa1deeec6f0d2"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/te-IN/subtract-sum-part-0.wav",
+    "locale": "te-IN",
+    "id": "subtract-sum-part-0",
+    "bytes": 15958,
+    "sha256": "cea871ee5bb301d49f02ccc33e2488d2e398919debaadec4d16c37c60992c2ad",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881",
+      "wavSha256": "cea871ee5bb301d49f02ccc33e2488d2e398919debaadec4d16c37c60992c2ad"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/te-IN/subtract-sum-part-1.wav",
+    "locale": "te-IN",
+    "id": "subtract-sum-part-1",
+    "bytes": 198250,
+    "sha256": "6bbf7960494961e0ad9b28cc831a067128e18448dcb9d087472afa0098d004ce",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "132126b95399a8743d340b11eda932c873d01c14c7fef7a1373dc1d53fe3897b",
+      "wavSha256": "6bbf7960494961e0ad9b28cc831a067128e18448dcb9d087472afa0098d004ce"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/te-IN/subtract-sum-feedback.wav",
+    "locale": "te-IN",
+    "id": "subtract-sum-feedback",
+    "bytes": 733098,
+    "sha256": "1a9e8491f311c2ae806b6ebaf07b1c16411aa55b5af80eef6b691b19110b6176",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "a150eec52b40c96fe396b36731bede26079af067b225bdc21dabfea97c14498b",
+      "wavSha256": "1a9e8491f311c2ae806b6ebaf07b1c16411aa55b5af80eef6b691b19110b6176"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/te-IN/subtract-difference-whole.wav",
+    "locale": "te-IN",
+    "id": "subtract-difference-whole",
+    "bytes": 376552,
+    "sha256": "87ac4ec5ec6f896837f62e314f3ad9bbde9eb56c606a842a4df9cc60d7ffc102",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "e444bc11b8b5d0ed6d722101af55b432f344b2db8c70cf75f143e8e78c2560ca",
+      "wavSha256": "87ac4ec5ec6f896837f62e314f3ad9bbde9eb56c606a842a4df9cc60d7ffc102"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/te-IN/subtract-difference-contrast.wav",
+    "locale": "te-IN",
+    "id": "subtract-difference-contrast",
+    "bytes": 375772,
+    "sha256": "ccc1368175979868c1bceb836d7639449c553310931514fa83a38f463c16f18b",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "5bb13ecd95b3e356295fb5c99ccb4f3500230e574095b821885783ffc6a15b31",
+      "wavSha256": "ccc1368175979868c1bceb836d7639449c553310931514fa83a38f463c16f18b"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/te-IN/subtract-difference-part-1.wav",
+    "locale": "te-IN",
+    "id": "subtract-difference-part-1",
+    "bytes": 201252,
+    "sha256": "9e612e791291ddb4fda4a57cf7295aad330b38b1404ffb948947d328f20fa72d",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "1327ae3f30ba8d1937d25214a747ac2b3c81cd598854ee9d5e175d3a257dd4d0",
+      "wavSha256": "9e612e791291ddb4fda4a57cf7295aad330b38b1404ffb948947d328f20fa72d"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/te-IN/subtract-difference-feedback.wav",
+    "locale": "te-IN",
+    "id": "subtract-difference-feedback",
+    "bytes": 711710,
+    "sha256": "d3ff8fe9cf28a09baf7bcdbedbab5bab67afd2bdcd05b03a4e68c19d5121d77a",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "85a619e3986062d680b34e42303ab66b5d1a36a62dd279eb9c22cb0256c5c62c",
+      "wavSha256": "d3ff8fe9cf28a09baf7bcdbedbab5bab67afd2bdcd05b03a4e68c19d5121d77a"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/te-IN/sum-power-whole.wav",
+    "locale": "te-IN",
+    "id": "sum-power-whole",
+    "bytes": 395858,
+    "sha256": "00b7129cab8b3bf1ffa4fe17874d36e40b95562ce41e239146a41a8a57b64cc2",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "858c07a6f93929a17623d5a01c804226a44e71b39ae2b1d080013fac903f5d44",
+      "wavSha256": "00b7129cab8b3bf1ffa4fe17874d36e40b95562ce41e239146a41a8a57b64cc2"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/te-IN/sum-power-contrast.wav",
+    "locale": "te-IN",
+    "id": "sum-power-contrast",
+    "bytes": 396678,
+    "sha256": "7af0df769ff8dbee7652868beb7b2ae35fae33e4a06f1d9e16955f32ca17dd13",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "78ce06321ef19ca42a8f7f5ee71b8874f278fa1e70e02fc3d0e6b8016ebc8b06",
+      "wavSha256": "7af0df769ff8dbee7652868beb7b2ae35fae33e4a06f1d9e16955f32ca17dd13"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/te-IN/sum-power-feedback.wav",
+    "locale": "te-IN",
+    "id": "sum-power-feedback",
+    "bytes": 667472,
+    "sha256": "eb385201b00a62a2d84ed35b32cb3c7e8727e52600ed5bea8d93da2203f479e3",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "2ef78c8e57919c55f6f0275a3a38a6beb46a9dfc54c85ce2fc04c1bcc0812dba",
+      "wavSha256": "eb385201b00a62a2d84ed35b32cb3c7e8727e52600ed5bea8d93da2203f479e3"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/te-IN/power-then-add-whole.wav",
+    "locale": "te-IN",
+    "id": "power-then-add-whole",
+    "bytes": 394938,
+    "sha256": "abc587e84ff2513c28c99db59e5f14b80b6cdff84caed4562b4efdf4f38c209a",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "6c3d4be2e1fd41c7075484da8e6b2650165b850f7b02581eab82be1a38de0f67",
+      "wavSha256": "abc587e84ff2513c28c99db59e5f14b80b6cdff84caed4562b4efdf4f38c209a"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/te-IN/power-then-add-part-0.wav",
+    "locale": "te-IN",
+    "id": "power-then-add-part-0",
+    "bytes": 217912,
+    "sha256": "1337747a8d43dd59da45805370b86eeb664850167f8c1668a9b7a66496790996",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "cbc45d000f78089ba0a7ced2923fc25caf380ff24159e490caeb13b4e0f8de80",
+      "wavSha256": "1337747a8d43dd59da45805370b86eeb664850167f8c1668a9b7a66496790996"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/te-IN/power-then-add-feedback.wav",
+    "locale": "te-IN",
+    "id": "power-then-add-feedback",
+    "bytes": 697620,
+    "sha256": "eaa32b5d48c7502bbdf31f2e734016e251dfb5044c8e541716a772e48982f13a",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "48b8391b6e38e58e763e944b7cc5b6e4cff7657356488fb2435a71d7678c8c03",
+      "wavSha256": "eaa32b5d48c7502bbdf31f2e734016e251dfb5044c8e541716a772e48982f13a"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/te-IN/fraction-power-whole.wav",
+    "locale": "te-IN",
+    "id": "fraction-power-whole",
+    "bytes": 391522,
+    "sha256": "c393431b408c544c6de4ca73a42200cac8322ac15747d76fa16dffd0103d6e9a",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "427465acadf340ca4031c42e2fcd7c17bf71b0de146ee3031bc38aaa6d558efb",
+      "wavSha256": "c393431b408c544c6de4ca73a42200cac8322ac15747d76fa16dffd0103d6e9a"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/te-IN/fraction-power-contrast.wav",
+    "locale": "te-IN",
+    "id": "fraction-power-contrast",
+    "bytes": 391444,
+    "sha256": "a9c5d1b19574b5d400b07d4312c4cd393503070f1d9f56ec6eb6521b5e98323f",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "73a53b0dae6d33b362db05316f22de8750093aa00927db9c671f0c6f480f2298",
+      "wavSha256": "a9c5d1b19574b5d400b07d4312c4cd393503070f1d9f56ec6eb6521b5e98323f"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/te-IN/fraction-power-feedback.wav",
+    "locale": "te-IN",
+    "id": "fraction-power-feedback",
+    "bytes": 681812,
+    "sha256": "c88da11f8c4c8071a5743c6e3db20f6df856d2f7903166b612388773ee465a2c",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "caea5c50c4e85e342ff2c5c39d9dcb4a70ae2d16aaf9c127c4c8b1d79a571292",
+      "wavSha256": "c88da11f8c4c8071a5743c6e3db20f6df856d2f7903166b612388773ee465a2c"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/te-IN/denominator-power-whole.wav",
+    "locale": "te-IN",
+    "id": "denominator-power-whole",
+    "bytes": 565732,
+    "sha256": "8c906df247cfabb61c388ed9262079419788b2bf0f4143d3184d8e1c9c277fd2",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "e01625af2a3c78e5aa70022cb6e6b9a7d9a7b96a221f0c6bf98a13ad86edeca0",
+      "wavSha256": "8c906df247cfabb61c388ed9262079419788b2bf0f4143d3184d8e1c9c277fd2"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/te-IN/denominator-power-contrast.wav",
+    "locale": "te-IN",
+    "id": "denominator-power-contrast",
+    "bytes": 569282,
+    "sha256": "de78c60901a0ce25e6dcf4c5322f5594abf4339d554d9c730080f015fe5be144",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "a936bbb9f8d6ac0cb8694893c6bc708a9b9598dd51f1f56767cb61e8c9b5fa41",
+      "wavSha256": "de78c60901a0ce25e6dcf4c5322f5594abf4339d554d9c730080f015fe5be144"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/te-IN/denominator-power-feedback.wav",
+    "locale": "te-IN",
+    "id": "denominator-power-feedback",
+    "bytes": 736312,
+    "sha256": "27244ca4895c36a4029716d8b45d5134989dd7c66d0ad009e0d7fd2277ae494e",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "bd3797db47bae96e399a7d230b48041118d4035286295a1aacc46567489944fe",
+      "wavSha256": "27244ca4895c36a4029716d8b45d5134989dd7c66d0ad009e0d7fd2277ae494e"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ml-IN/preview.wav",
+    "locale": "ml-IN",
+    "id": "preview",
+    "bytes": 317586,
+    "sha256": "fcbdc5fccbc3a0955baeac7817903f78c5aea29bddd257c23b88448984a8ca88",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "9be0a7d4ad3bbdb5aacd596b92a242540cb44dfaf54285893248141065dd80a8",
+      "wavSha256": "fcbdc5fccbc3a0955baeac7817903f78c5aea29bddd257c23b88448984a8ca88"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ml-IN/match.wav",
+    "locale": "ml-IN",
+    "id": "match",
+    "bytes": 336458,
+    "sha256": "9fc76fd580f945aac8d88be0e40c48f9cf3a523cda3a55453779d93d494e4a3d",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "7ec00602488be797214914d9d2674384b3d9932e4d1e35ca91e2b9b0a5966791",
+      "wavSha256": "9fc76fd580f945aac8d88be0e40c48f9cf3a523cda3a55453779d93d494e4a3d"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ml-IN/sum-fraction-whole.wav",
+    "locale": "ml-IN",
+    "id": "sum-fraction-whole",
+    "bytes": 351826,
+    "sha256": "2239d47e12fc8f9c8e33868bbb44768cd1b015f194a222c95eb11c296346e495",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "2cd737a332329eebb1a5b28ea92c45f13509ef5bf2b2fabc601ecee7067481d6",
+      "wavSha256": "2239d47e12fc8f9c8e33868bbb44768cd1b015f194a222c95eb11c296346e495"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ml-IN/sum-fraction-contrast.wav",
+    "locale": "ml-IN",
+    "id": "sum-fraction-contrast",
+    "bytes": 350900,
+    "sha256": "c6e3ebc2bcb25c1d04b1cf60db3ada334060243886fc8fb70bf11731b99cf064",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "ec2ae6af3dc52235025a935b6df80cf5f34081d74df72f32fa73e3cd4ab77c6a",
+      "wavSha256": "c6e3ebc2bcb25c1d04b1cf60db3ada334060243886fc8fb70bf11731b99cf064"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ml-IN/sum-fraction-part-0.wav",
+    "locale": "ml-IN",
+    "id": "sum-fraction-part-0",
+    "bytes": 167680,
+    "sha256": "49f1ebb8fa1f2d7640bada95f582e7a5c1b7f43f8447d83350e3d0bd879ea612",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "e761df2b9812f7210e6bdf1b8a23fe16bf5850cb2781ff26b47ea048b55b9853",
+      "wavSha256": "49f1ebb8fa1f2d7640bada95f582e7a5c1b7f43f8447d83350e3d0bd879ea612"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ml-IN/sum-fraction-part-1.wav",
+    "locale": "ml-IN",
+    "id": "sum-fraction-part-1",
+    "bytes": 13838,
+    "sha256": "602c73dc2759174a929def878d5bda9529a570e9e45818ee5eaa86055cc69ba8",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "29d9c72c07923989e15805c42f2267ea385ccecee7f34d96bdd097a914bc2007",
+      "wavSha256": "602c73dc2759174a929def878d5bda9529a570e9e45818ee5eaa86055cc69ba8"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ml-IN/sum-fraction-feedback.wav",
+    "locale": "ml-IN",
+    "id": "sum-fraction-feedback",
+    "bytes": 540850,
+    "sha256": "19d8d842d3cf53a856fdb9adfee8fcaa730e68d372b9cf7f68eb7ab4aef3525d",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "563053cacea37aadbd56d005998b24139ad549d9ee26b96bb4d15d574d4715f3",
+      "wavSha256": "19d8d842d3cf53a856fdb9adfee8fcaa730e68d372b9cf7f68eb7ab4aef3525d"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ml-IN/difference-fraction-whole.wav",
+    "locale": "ml-IN",
+    "id": "difference-fraction-whole",
+    "bytes": 410454,
+    "sha256": "43fddeb600f45413fed6b94436cdaaffca0b5be208a717ab5fdf82649191a372",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "38a172b1440c73a215e6cfd9dec99d64f52f02f653f6d028f52d6899bf98df6f",
+      "wavSha256": "43fddeb600f45413fed6b94436cdaaffca0b5be208a717ab5fdf82649191a372"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ml-IN/difference-fraction-contrast.wav",
+    "locale": "ml-IN",
+    "id": "difference-fraction-contrast",
+    "bytes": 409304,
+    "sha256": "dcde81609273a67caab997bd37fcb288d020c21b3eecf80fbbfae3f5860a2c54",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "a33fb23fb5ac6edaf2cb37660a4e660d5371eb00daafbcd5d26dc15da039c72c",
+      "wavSha256": "dcde81609273a67caab997bd37fcb288d020c21b3eecf80fbbfae3f5860a2c54"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ml-IN/difference-fraction-part-0.wav",
+    "locale": "ml-IN",
+    "id": "difference-fraction-part-0",
+    "bytes": 220594,
+    "sha256": "7446e0c87c5e4bec8854e47d7e5108d63e28213bfc9a9363f8f60b5c66b31bf4",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "f1795367f45f977d86caa913edf65fbf3018a53a247c29bcf503bceb20a04188",
+      "wavSha256": "7446e0c87c5e4bec8854e47d7e5108d63e28213bfc9a9363f8f60b5c66b31bf4"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ml-IN/difference-fraction-part-1.wav",
+    "locale": "ml-IN",
+    "id": "difference-fraction-part-1",
+    "bytes": 19936,
+    "sha256": "88cea67e005252f6ca9a4eebaeb85c110b57838f383b0f7de5e72f58ae1cae07",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "0ad1165f0e94bc42a73d0ccc7e15373563438df3f17de8933b484c738850afd0",
+      "wavSha256": "88cea67e005252f6ca9a4eebaeb85c110b57838f383b0f7de5e72f58ae1cae07"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ml-IN/difference-fraction-feedback.wav",
+    "locale": "ml-IN",
+    "id": "difference-fraction-feedback",
+    "bytes": 573966,
+    "sha256": "2a99d90bbae2b9e3562b4683aba75a2f92c6cd3f13265b68a786e64f64a2f395",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "9a27e7515f2740eb214a70ab69339a220adb8e00052564d33b3f712ea036a741",
+      "wavSha256": "2a99d90bbae2b9e3562b4683aba75a2f92c6cd3f13265b68a786e64f64a2f395"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ml-IN/denominator-group-whole.wav",
+    "locale": "ml-IN",
+    "id": "denominator-group-whole",
+    "bytes": 352272,
+    "sha256": "82a7cfed4897157f64dfc4173eee6821886e610b8de2f66716890d76548bf54f",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "fa5747449bd7b5d30f2e90ff3e840a617489e3fa021b80b00ecfebc83beb3b32",
+      "wavSha256": "82a7cfed4897157f64dfc4173eee6821886e610b8de2f66716890d76548bf54f"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ml-IN/denominator-group-contrast.wav",
+    "locale": "ml-IN",
+    "id": "denominator-group-contrast",
+    "bytes": 350682,
+    "sha256": "4f7aa46cca553a8daddee3d5fd33658a76f72e8a73534a8e7a2e733d3e7f732e",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "eaffaebacf48188aa71e086ef36fe84f738aade53ad6c321d65e48a2c2ea1a4c",
+      "wavSha256": "4f7aa46cca553a8daddee3d5fd33658a76f72e8a73534a8e7a2e733d3e7f732e"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ml-IN/denominator-group-part-0.wav",
+    "locale": "ml-IN",
+    "id": "denominator-group-part-0",
+    "bytes": 14478,
+    "sha256": "23a9decc68aba30539333c82a413ed810c7e2d30a81c3bbd026c8746608d1913",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "60f23f74bc96604920ae6bc872fc5982f4e60ffee1626a55a9934e73e4185940",
+      "wavSha256": "23a9decc68aba30539333c82a413ed810c7e2d30a81c3bbd026c8746608d1913"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ml-IN/denominator-group-part-1.wav",
+    "locale": "ml-IN",
+    "id": "denominator-group-part-1",
+    "bytes": 167492,
+    "sha256": "5e7c56bcb07d8f94eba8a8a4f199fd8f1d1491945ecd695e1406e49b98a9cbe3",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "e1ba6c285471b4a4c7f2ef21f83d25c13243e432d6da44573df49ba54d759152",
+      "wavSha256": "5e7c56bcb07d8f94eba8a8a4f199fd8f1d1491945ecd695e1406e49b98a9cbe3"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ml-IN/denominator-group-feedback.wav",
+    "locale": "ml-IN",
+    "id": "denominator-group-feedback",
+    "bytes": 662532,
+    "sha256": "2aa2ddddb86eddb83f4e545aaa33397bec32226fd9ba3d8ef99d582094d76ce1",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "60a35aa6b286df376162af981c9c27a6c7da90c27fad6de6780bee0dffb46ca5",
+      "wavSha256": "2aa2ddddb86eddb83f4e545aaa33397bec32226fd9ba3d8ef99d582094d76ce1"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ml-IN/nested-fraction-whole.wav",
+    "locale": "ml-IN",
+    "id": "nested-fraction-whole",
+    "bytes": 389352,
+    "sha256": "d0cc0bd13784bcf99adf4261e9fc1bb9176df29e6b40447d40f9e7af21921d39",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "3aa253210f34825c031759112c2938f3a775f8c4cdf183d62cdb7f50a49594b7",
+      "wavSha256": "d0cc0bd13784bcf99adf4261e9fc1bb9176df29e6b40447d40f9e7af21921d39"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ml-IN/nested-fraction-contrast.wav",
+    "locale": "ml-IN",
+    "id": "nested-fraction-contrast",
+    "bytes": 389344,
+    "sha256": "ef00599d4506135e85a67c4500862e73ef126dcfaa1ed651558da8138dd16df3",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "a7f140959d54d9a57efbd4ca684f9d8a59561022ce08b1a38401815d52e28e03",
+      "wavSha256": "ef00599d4506135e85a67c4500862e73ef126dcfaa1ed651558da8138dd16df3"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ml-IN/nested-fraction-part-0.wav",
+    "locale": "ml-IN",
+    "id": "nested-fraction-part-0",
+    "bytes": 196274,
+    "sha256": "2474f93be527eaad6946374ecb3a90418e41e641bc8801ee36f01c5b6c9ed90a",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "3a5f0817ed0e986d57ee4220f2473038a6586f0669fa6f213ca90fdb6a29a887",
+      "wavSha256": "2474f93be527eaad6946374ecb3a90418e41e641bc8801ee36f01c5b6c9ed90a"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ml-IN/nested-fraction-part-1.wav",
+    "locale": "ml-IN",
+    "id": "nested-fraction-part-1",
+    "bytes": 22820,
+    "sha256": "cfa61dfc61ad931404b5d5f6dc26870d92ac366c226efe6089a2676454891644",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "c3e7258177d30349cc46fbf1244efc3cf2f755a12f8066e2f038447666fb2448",
+      "wavSha256": "cfa61dfc61ad931404b5d5f6dc26870d92ac366c226efe6089a2676454891644"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ml-IN/nested-fraction-feedback.wav",
+    "locale": "ml-IN",
+    "id": "nested-fraction-feedback",
+    "bytes": 638894,
+    "sha256": "9d98a17969ed1524a5822d7ad9772ffd42bd0dfbc6190c9f0d6f21c327e5f284",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "c2791deab5a64ef1b4aa598b49c075160fb18ce0ad4b84a9638a4f80ac61b6d6",
+      "wavSha256": "9d98a17969ed1524a5822d7ad9772ffd42bd0dfbc6190c9f0d6f21c327e5f284"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ml-IN/subtract-sum-whole.wav",
+    "locale": "ml-IN",
+    "id": "subtract-sum-whole",
+    "bytes": 365968,
+    "sha256": "6cd3390d097e8366589f28b77fa9cc2cf574032a1fb5c143d76ed608ac0abdea",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "8efbe9c3f970f5dae6d0aa5fd54d022afe6c9d7bfb000649e9e59a105708c188",
+      "wavSha256": "6cd3390d097e8366589f28b77fa9cc2cf574032a1fb5c143d76ed608ac0abdea"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ml-IN/subtract-sum-contrast.wav",
+    "locale": "ml-IN",
+    "id": "subtract-sum-contrast",
+    "bytes": 365702,
+    "sha256": "b0ac021ccc7aaddc80636987ac7e11cf8b1572a40d4f45914b1bcda4ed5a23c4",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "64819681cc40adda67a069b4723b2d5e439ef7a576ba20e44e156014a78781aa",
+      "wavSha256": "b0ac021ccc7aaddc80636987ac7e11cf8b1572a40d4f45914b1bcda4ed5a23c4"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ml-IN/subtract-sum-part-0.wav",
+    "locale": "ml-IN",
+    "id": "subtract-sum-part-0",
+    "bytes": 13628,
+    "sha256": "0baf1f6d080f03ef064e86b87eb71c7e8bbf0baa8f1fa5c3b8dc364ca55741f8",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881",
+      "wavSha256": "0baf1f6d080f03ef064e86b87eb71c7e8bbf0baa8f1fa5c3b8dc364ca55741f8"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ml-IN/subtract-sum-part-1.wav",
+    "locale": "ml-IN",
+    "id": "subtract-sum-part-1",
+    "bytes": 167766,
+    "sha256": "8d8522ec3d4ec004a6e717658274c1251716ae50fd9086463738936593a152e8",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "4c0b177ded190f2ed5a731c6f07a9d087a6d0ea64a73f4ce3c0356c42feaff84",
+      "wavSha256": "8d8522ec3d4ec004a6e717658274c1251716ae50fd9086463738936593a152e8"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ml-IN/subtract-sum-feedback.wav",
+    "locale": "ml-IN",
+    "id": "subtract-sum-feedback",
+    "bytes": 646292,
+    "sha256": "240f6562c0afaf71b1a1d7e7dc533991ca91b6b7970cd8d41eeedc46a9d23955",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "4de5bedd2e7b437b30dd95bbd6b533aadf2df9edb52a462b67308ea3981bf264",
+      "wavSha256": "240f6562c0afaf71b1a1d7e7dc533991ca91b6b7970cd8d41eeedc46a9d23955"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ml-IN/subtract-difference-whole.wav",
+    "locale": "ml-IN",
+    "id": "subtract-difference-whole",
+    "bytes": 409064,
+    "sha256": "88953ea1f5a586c5b98b2cebc3927357a4161cf0039f544b6a1ae4603b2d8fc9",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "59f9192855638ca009ef4e2a972e30064e18abf965d70fafa66740b2db7ec847",
+      "wavSha256": "88953ea1f5a586c5b98b2cebc3927357a4161cf0039f544b6a1ae4603b2d8fc9"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ml-IN/subtract-difference-contrast.wav",
+    "locale": "ml-IN",
+    "id": "subtract-difference-contrast",
+    "bytes": 409830,
+    "sha256": "b23b580fc81cc29ae0a0b57f83e2649bfdc45dcb0643f50a06e3235d754f25d8",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "6616a38f58364117154b45cbd25e494bd8156050bca788b19a34f0255c3e76cb",
+      "wavSha256": "b23b580fc81cc29ae0a0b57f83e2649bfdc45dcb0643f50a06e3235d754f25d8"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ml-IN/subtract-difference-part-1.wav",
+    "locale": "ml-IN",
+    "id": "subtract-difference-part-1",
+    "bytes": 211902,
+    "sha256": "b82cfe38dda3113e64a9e29af4e917bfffaab5dd12c8ff016cd94b20c1531e3a",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "c4c1ee5f9f59e9c624a38f50e0f58a8cd6c7b89b9c428d233f6719ebe88c2fd5",
+      "wavSha256": "b82cfe38dda3113e64a9e29af4e917bfffaab5dd12c8ff016cd94b20c1531e3a"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ml-IN/subtract-difference-feedback.wav",
+    "locale": "ml-IN",
+    "id": "subtract-difference-feedback",
+    "bytes": 646470,
+    "sha256": "0cd7188a94b59566245c0fd5ae9588795fa143c963350138516e19b7129f9f7c",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "69d3a6af5606a0d59bb1b35f36955d24e83e804eb5b59ba3b3405e46e5ab48a3",
+      "wavSha256": "0cd7188a94b59566245c0fd5ae9588795fa143c963350138516e19b7129f9f7c"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ml-IN/sum-power-whole.wav",
+    "locale": "ml-IN",
+    "id": "sum-power-whole",
+    "bytes": 381146,
+    "sha256": "a23ecfcf5aa7b724e0abcd10246e0fef425283d67286528f6c5f59f145f2880b",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "1a791e53af3615566093c54306d02daf3fe2e757cfa39694ce0e7d33a1744937",
+      "wavSha256": "a23ecfcf5aa7b724e0abcd10246e0fef425283d67286528f6c5f59f145f2880b"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ml-IN/sum-power-contrast.wav",
+    "locale": "ml-IN",
+    "id": "sum-power-contrast",
+    "bytes": 379218,
+    "sha256": "165f1540b8c8ee4a404ab6814a5224382065d353aeb15867063933a6a376c26c",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "438da96a58457d1ce754c3f149f5d2e6b187b7077eaaefba59799657be4feb43",
+      "wavSha256": "165f1540b8c8ee4a404ab6814a5224382065d353aeb15867063933a6a376c26c"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ml-IN/sum-power-feedback.wav",
+    "locale": "ml-IN",
+    "id": "sum-power-feedback",
+    "bytes": 613316,
+    "sha256": "ab73cbb55078226d65eae9ea620cdb317b9eeddbdd8df034213b60132afba28e",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "3c9390558f93d5725ace9a358a9e42eda60a2c52428d0631312185d7e684ab64",
+      "wavSha256": "ab73cbb55078226d65eae9ea620cdb317b9eeddbdd8df034213b60132afba28e"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ml-IN/power-then-add-whole.wav",
+    "locale": "ml-IN",
+    "id": "power-then-add-whole",
+    "bytes": 379624,
+    "sha256": "9eedfc724254a0d3dcfa6c505b619056953ead41f8c128f1f0ed7a371f152c22",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "57b8e9d5aa6fb15ebf8e63bb4d0d0383d9f7b8aa02e0bd8fe095bbe509f8b026",
+      "wavSha256": "9eedfc724254a0d3dcfa6c505b619056953ead41f8c128f1f0ed7a371f152c22"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ml-IN/power-then-add-part-0.wav",
+    "locale": "ml-IN",
+    "id": "power-then-add-part-0",
+    "bytes": 225616,
+    "sha256": "dadc793d59298c48b354f3be9bd602962f944ba8332076a1ef4d1e0f5e5632b2",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "767cf657ab7ea297463bd846b66b0196e147e5bbe87bc433e524a18fe9e3a070",
+      "wavSha256": "dadc793d59298c48b354f3be9bd602962f944ba8332076a1ef4d1e0f5e5632b2"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ml-IN/power-then-add-feedback.wav",
+    "locale": "ml-IN",
+    "id": "power-then-add-feedback",
+    "bytes": 615158,
+    "sha256": "73d3425a80801194587a38e8b007eedf1cf6ad530d165a8b29c312304bf0f382",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "d8912b3027b091d6331bd0ce06ed52c5d1bbdac9300ed0c5df0859a98dd1000b",
+      "wavSha256": "73d3425a80801194587a38e8b007eedf1cf6ad530d165a8b29c312304bf0f382"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ml-IN/fraction-power-whole.wav",
+    "locale": "ml-IN",
+    "id": "fraction-power-whole",
+    "bytes": 409732,
+    "sha256": "e6dd81ca7e7a402b880958e4db1528f303b981a2401877db841054a0b4391d63",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "e97c88561a43cbd3fcce093e3f6e2bf9d144ee376a71bd77414d50e81b7499ec",
+      "wavSha256": "e6dd81ca7e7a402b880958e4db1528f303b981a2401877db841054a0b4391d63"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ml-IN/fraction-power-contrast.wav",
+    "locale": "ml-IN",
+    "id": "fraction-power-contrast",
+    "bytes": 409728,
+    "sha256": "bfc697fe52a0d98576f864cbd3ebc0c6a8b811fba150da50c3ab07ce67279eec",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "574f85d81cf770683245d32771f192f53e18082b5bfeae13c3b92b55ea749272",
+      "wavSha256": "bfc697fe52a0d98576f864cbd3ebc0c6a8b811fba150da50c3ab07ce67279eec"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ml-IN/fraction-power-feedback.wav",
+    "locale": "ml-IN",
+    "id": "fraction-power-feedback",
+    "bytes": 643332,
+    "sha256": "a40805b315adaa44553587036c1bf3727492ea70fdeb06c8ec6a654e93a61d67",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "e087fca9ae4577f15d8102fef11d78bb7c14fcf2e5509a5841118a83c566eef5",
+      "wavSha256": "a40805b315adaa44553587036c1bf3727492ea70fdeb06c8ec6a654e93a61d67"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ml-IN/denominator-power-whole.wav",
+    "locale": "ml-IN",
+    "id": "denominator-power-whole",
+    "bytes": 564392,
+    "sha256": "8b3fcf065703d0c9f6845c788ea02d19ab45193a2b5cf36b4c735443e8653cbd",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "8035ebfd990dbc0e558f93d1c4c3d1b951eb5cfa0982e73831948326fa845ef6",
+      "wavSha256": "8b3fcf065703d0c9f6845c788ea02d19ab45193a2b5cf36b4c735443e8653cbd"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ml-IN/denominator-power-contrast.wav",
+    "locale": "ml-IN",
+    "id": "denominator-power-contrast",
+    "bytes": 565452,
+    "sha256": "7182487b98e3324aeae6973bf829ba6cb7c6fc5a29fded926697e5b9c9e60ba7",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "ea2095176a7fc727d5bf84100867ea9ac845821616f0b282172678b2f440d53b",
+      "wavSha256": "7182487b98e3324aeae6973bf829ba6cb7c6fc5a29fded926697e5b9c9e60ba7"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  },
+  {
+    "file": "public/audio/ml-IN/denominator-power-feedback.wav",
+    "locale": "ml-IN",
+    "id": "denominator-power-feedback",
+    "bytes": 707546,
+    "sha256": "8fa0e84ae5faa45826d84c3b3c0700492c4706f981b71dc4e5aca7c142988e64",
+    "provider": "eSpeak NG / Echogarden",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ml",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "da3dadfcd5e01b16bba9241c2da4e399855da36e74d73168fd7d050a132ab465",
+      "wavSha256": "8fa0e84ae5faa45826d84c3b3c0700492c4706f981b71dc4e5aca7c142988e64"
+    },
+    "distributionClearance": "unresolved-owner-hold",
+    "mitLicensed": false
+  }
+]

@@ -1,0 +1,13 @@
+# Optional Saathi adapter
+
+Core local help works without this service, credentials or a network connection. Compose runs this service internally and proxies `/api/saathi` through the same localhost origin. It has no published port and no access to targets, drafts or recordings. Help is English only.
+
+Default: `GET /api/saathi` reports `mode: local`, `adapterConfigured: false`. No provider call occurs. The panel displays the active mode and requires opt-in before trying the optional adapter.
+
+To configure an existing **server-side adapter**, supply `SAATHI_ADAPTER_URL` (HTTPS) and `SAATHI_ADAPTER_KEY` as server environment variables, then recreate the help service. Never use `VITE_` variables or put credentials in source/build arguments. Keep any local environment files ignored. These values are runtime-only; Compose's help container environment is visible to local Docker administrators.
+
+The adapter contract is intentionally constrained: POST JSON `{ "topic": "fraction", "allowedReplyIds": ["fraction"] }` with a server-only bearer key. The adapter must return `{ "replyId": "fraction" }`. Valid topics are `start`, `fraction`, `audio`, `clarification`, `retry`, `privacy`, `general`. Raw user questions, exercise identifiers, session stages, target descriptions and conversation history are never forwarded. Privacy requests are always handled locally. Raw AI text is discarded; only the matching approved catalog reply can be displayed. This is an optional AI adapter hook for approved guidance, not open-ended generated chat or a bundled provider integration.
+
+The endpoint rejects extra request fields, bounds incoming requests, rate limits calls, uses a six-second upstream timeout, rejects redirects and invalid reply IDs, and returns sanitized failures. The browser retains local help after failed requests. No assistant action mutates session state; retry, end and comparison remain user-operated existing controls. Spoken replies are opt-in local English device speech through the app controller; no cloud speech or voice recording/transcription is added.
+
+Checks: `node --test server/saathi.test.mjs`; app and browser checks are under `tests/saathi.test.ts` and `tests/e2e/saathi.spec.ts`.

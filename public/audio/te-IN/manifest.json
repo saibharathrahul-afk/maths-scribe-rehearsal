@@ -1,0 +1,690 @@
+[
+  {
+    "id": "preview",
+    "text": "వ్యక్తిగతంగా పరిశీలించి, గణిత వ్యక్తీకరణను వివరించి, పరికరాన్ని లేఖకుడికి ఇవ్వండి.",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "3d89b495ffeb050c2c0a8533650ea5be0b48008f05fb47152e40b02e16214c48",
+      "wavSha256": "b1b37a801cf7ca5069f0a204241189f4d033618bba51a8f3c3481831e67081ac"
+    }
+  },
+  {
+    "id": "match",
+    "text": "మీ నమోదు లక్ష్యంతో సరిపోలింది. వ్యక్తీకరణలు ఒకే నిర్వచిత పరిధిలో ఒకే గణిత విలువ కలిగి ఉన్నాయి.",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "b01c9c54d26872518b20c674a5599dbbaca9b91de656282e7d75835436629d3e",
+      "wavSha256": "5dac2b406603e4192fefb94154f0b6d3e3f4af435517586e6ac094c6aa30008a"
+    }
+  },
+  {
+    "id": "sum-fraction-whole",
+    "text": "భిన్నం: లవం కూడిక: x; కూడండి ఒకటి; కూడిక ముగింపు; హారం రెండు; భిన్నం ముగింపు",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "b2599391473cbe416db2e51e970523c9d8689a8a2853f7e1d6488f0b466d0eb7",
+      "wavSha256": "40fdf0470c4adfa8766a9c53c763120392ac3165272fe720e7cbef5582aa708b"
+    }
+  },
+  {
+    "id": "sum-fraction-contrast",
+    "text": "కూడిక: x; కూడండి భిన్నం: లవం ఒకటి; హారం రెండు; భిన్నం ముగింపు; కూడిక ముగింపు",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "f3301125e0603b4690d3f674a9e48f22a5953468e3f371d264a34a67d6498659",
+      "wavSha256": "5fc8d368d5c9a63b60e8ab6900d132ef665d3a3ccf4f30eda55f5d838f845bff"
+    }
+  },
+  {
+    "id": "sum-fraction-part-0",
+    "text": "కూడిక: x; కూడండి ఒకటి; కూడిక ముగింపు",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "c769475d7cdb0d7ab915a0dec58a9df3cc7a372d80d05a025a10152d58472243",
+      "wavSha256": "e7cf3d2637791c676858ddda7824a1346704c986f21218c7b9e44836634d29b0"
+    }
+  },
+  {
+    "id": "sum-fraction-part-1",
+    "text": "రెండు",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "0bc11d822f24b9a06bfe423598721cf9d97549b4c8f717acdf3b88391b5099c6",
+      "wavSha256": "b2e402049a3edb19989ad4e87bbad173ee827cb740e4ab0648498c97843332d9"
+    }
+  },
+  {
+    "id": "sum-fraction-feedback",
+    "text": "లక్ష్యం మొత్తం కూడికను రెండుతో భాగిస్తుంది. మీ నమోదు ఒకటిని మాత్రమే రెండుతో భాగిస్తుంది. కొన్ని x విలువల వద్ద వ్యక్తీకరణల విలువ లేదా నిర్వచిత పరిధి వేరు.",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "dd36aa28c2f6444bd4069c4912a7430876291ffcab985918689de24222807494",
+      "wavSha256": "d29546552cd94c2242907b57158a3499c5081e88593e0e70809805c776641e4a"
+    }
+  },
+  {
+    "id": "difference-fraction-whole",
+    "text": "భిన్నం: లవం భేదం: x; తీసివేయండి మూడు; భేదం ముగింపు; హారం నాలుగు; భిన్నం ముగింపు",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "039c08f18e6a2efa29d729b9172f9062b2cdb52195de288df3e1a2767a035682",
+      "wavSha256": "ed7a02a076fc895503e4776a278c2267233abaead7115e09bebcc6b88b99ea5a"
+    }
+  },
+  {
+    "id": "difference-fraction-contrast",
+    "text": "భేదం: x; తీసివేయండి భిన్నం: లవం మూడు; హారం నాలుగు; భిన్నం ముగింపు; భేదం ముగింపు",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "0e2fd3e7a733cdbf974d60eb9ce350ab3f99c511826cd089dee241095d231199",
+      "wavSha256": "ceaf61e0909cf664c6c6819f34f92b2d46280dad3cb453c63ef82fc0a7c7ef9f"
+    }
+  },
+  {
+    "id": "difference-fraction-part-0",
+    "text": "భేదం: x; తీసివేయండి మూడు; భేదం ముగింపు",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "3f3c25ccc2b89b3928afa06c01be620e6a4263ca94c6a98a53530b50d756ea52",
+      "wavSha256": "9c83dd9c51d525282aed746f9fc4f6a82d9fe3d0a03bead813c0feb5457a3829"
+    }
+  },
+  {
+    "id": "difference-fraction-part-1",
+    "text": "నాలుగు",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "01872ae182a5123c870ecf22ec5f0c6650b9befc9a42aacefb024f75fe18c026",
+      "wavSha256": "c43305baf7280dcc81ef9507071f4a86af799506ac66fc4c2d2374887a748636"
+    }
+  },
+  {
+    "id": "difference-fraction-feedback",
+    "text": "లక్ష్యం మొత్తం భేదాన్ని నాలుగుతో భాగిస్తుంది. మీ నమోదు మూడును మాత్రమే నాలుగుతో భాగిస్తుంది. కొన్ని x విలువల వద్ద వ్యక్తీకరణల విలువ లేదా నిర్వచిత పరిధి వేరు.",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "2d4e8c8853abcd28052f51db25c5fa3444fcd3320f8f8e1732dc3b06206804f6",
+      "wavSha256": "320bc78d61e2d323691cd39f4802a4083c842aea83f4ff2813424b6617912f4a"
+    }
+  },
+  {
+    "id": "denominator-group-whole",
+    "text": "భిన్నం: లవం ఒకటి; హారం కూడిక: x; కూడండి రెండు; కూడిక ముగింపు; భిన్నం ముగింపు",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "616f6df3d5562467a93fc238cb191db6a7405bf91e0a64d1c225526612abc55a",
+      "wavSha256": "7ee8dda7a9c401d32bca4062ecfacdd07db3cd9c9ad4f279d41f8a9265002c84"
+    }
+  },
+  {
+    "id": "denominator-group-contrast",
+    "text": "కూడిక: భిన్నం: లవం ఒకటి; హారం x; భిన్నం ముగింపు; కూడండి రెండు; కూడిక ముగింపు",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "3e2f0c4bdb1295efccd4e1b99baf460ea5cb533087cc0ba9cfbcc67ecfa8f883",
+      "wavSha256": "3ec3acfc43c7487aa2ee456d550d3763f9a499705efa137cf2761f20a3ad884e"
+    }
+  },
+  {
+    "id": "denominator-group-part-0",
+    "text": "ఒకటి",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "bd2f5c667cf80255965d3b8b83977a542d933e42c598e01c31e34b85112560b5",
+      "wavSha256": "6d32cc1cb045b73be9a7240cba4a7ef6e7297a9aba9e65c77f935b880f61e24f"
+    }
+  },
+  {
+    "id": "denominator-group-part-1",
+    "text": "కూడిక: x; కూడండి రెండు; కూడిక ముగింపు",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "6a6631c327a68360a7ccd8fac3838df77422ddeab9259fdbf372d1fdcc59440c",
+      "wavSha256": "596209537e2ed895dad872684282ffc61a9654fe650e1000564bce0a411596e6"
+    }
+  },
+  {
+    "id": "denominator-group-feedback",
+    "text": "లక్ష్యంలో xకు రెండు కలిపినది మొత్తం హారంలో ఉంది. మీ నమోదు ఒకటిని xతో భాగించి, భిన్నం బయట రెండు కలుపుతుంది. కొన్ని x విలువల వద్ద వ్యక్తీకరణల విలువ లేదా నిర్వచిత పరిధి వేరు.",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "21bb0bad6e84a4e658bcfa1f67593d9439deb158cb96277271cbe50e2be674fc",
+      "wavSha256": "2b90d605ac0d6d912f4fe8e03ff8d00547028a3b6fcdf175b1c790ef59bc22cb"
+    }
+  },
+  {
+    "id": "nested-fraction-whole",
+    "text": "భిన్నం: లవం భిన్నం: లవం x; హారం రెండు; భిన్నం ముగింపు; హారం మూడు; భిన్నం ముగింపు",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "306e5ce4895f85a3e764f22737284f65341aa719cb3504846002f83546fb1e42",
+      "wavSha256": "8f88a525df98026be1b59d03a486bf9cc88e28402750abb88f5e377466cbae0c"
+    }
+  },
+  {
+    "id": "nested-fraction-contrast",
+    "text": "భిన్నం: లవం x; హారం భిన్నం: లవం రెండు; హారం మూడు; భిన్నం ముగింపు; భిన్నం ముగింపు",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "4cd7433294598c7bb38111e49b217138431db3be8ffa5c7bff19ffe992137ad6",
+      "wavSha256": "a55897f7ef433c5aa3879808df689854cab1755bbefb43facc1dfdbee2cad83d"
+    }
+  },
+  {
+    "id": "nested-fraction-part-0",
+    "text": "భిన్నం: లవం x; హారం రెండు; భిన్నం ముగింపు",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "f79f676e61a0cc7946de129ae18ff59ca2e6f61e82bbf14b3f7c0870f54d0590",
+      "wavSha256": "39a6051514b7fc6fae9a591fdbdacf7d1d84359075ec973ee5f632911dcc4a6c"
+    }
+  },
+  {
+    "id": "nested-fraction-part-1",
+    "text": "మూడు",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "14a13f17b892b21581fff4494f06569f2a3d3ee700b9c059536d11f40af010ca",
+      "wavSha256": "a340d69e3d23c2f5493f684cd2612979756c0f413d96e5d8e840960df63ff282"
+    }
+  },
+  {
+    "id": "nested-fraction-feedback",
+    "text": "లక్ష్యం xను రెండుతో భాగించి, ఫలితాన్ని మూడుతో భాగిస్తుంది. మీ నమోదు xను రెండు బై మూడు అనే భిన్నంతో భాగిస్తుంది. కొన్ని x విలువల వద్ద వ్యక్తీకరణల విలువ లేదా నిర్వచిత పరిధి వేరు.",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "dc9a5d7391cacb3928c04dd8e7d64ab72a01b87e2be1d16d98e631842e5a3c60",
+      "wavSha256": "abe233369ea8c89647214fbe066c0a5e16e62d8d2072ae4fa4f3556f47d139f7"
+    }
+  },
+  {
+    "id": "subtract-sum-whole",
+    "text": "భేదం: x; తీసివేయండి కూడిక: రెండు; కూడండి ఒకటి; కూడిక ముగింపు; భేదం ముగింపు",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "b0ce2b89bb3d3b1eb2365955039304e4a3760aa582335149b3a4a53136cec0ce",
+      "wavSha256": "99ea38cdeaf995e48b42b07b2a638bac60e34266d4ea4e0ee941f961a7654370"
+    }
+  },
+  {
+    "id": "subtract-sum-contrast",
+    "text": "కూడిక: భేదం: x; తీసివేయండి రెండు; భేదం ముగింపు; కూడండి ఒకటి; కూడిక ముగింపు",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "b7ef8cbecd048d7f41060d06f584f44b89d4c00356d9299767eddaeb81a0b8fc",
+      "wavSha256": "0a973a7d065377ce223ca27bd3fe23959193ac36fad9e542df5fa1deeec6f0d2"
+    }
+  },
+  {
+    "id": "subtract-sum-part-0",
+    "text": "x",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881",
+      "wavSha256": "cea871ee5bb301d49f02ccc33e2488d2e398919debaadec4d16c37c60992c2ad"
+    }
+  },
+  {
+    "id": "subtract-sum-part-1",
+    "text": "కూడిక: రెండు; కూడండి ఒకటి; కూడిక ముగింపు",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "132126b95399a8743d340b11eda932c873d01c14c7fef7a1373dc1d53fe3897b",
+      "wavSha256": "6bbf7960494961e0ad9b28cc831a067128e18448dcb9d087472afa0098d004ce"
+    }
+  },
+  {
+    "id": "subtract-sum-feedback",
+    "text": "లక్ష్యం x నుంచి రెండు, ఒకటి మొత్తం కూడికను తీసివేస్తుంది. మీ నమోదు x నుంచి రెండు తీసివేసి, తర్వాత ఒకటి కలుపుతుంది. కొన్ని x విలువల వద్ద వ్యక్తీకరణల విలువ లేదా నిర్వచిత పరిధి వేరు.",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "a150eec52b40c96fe396b36731bede26079af067b225bdc21dabfea97c14498b",
+      "wavSha256": "1a9e8491f311c2ae806b6ebaf07b1c16411aa55b5af80eef6b691b19110b6176"
+    }
+  },
+  {
+    "id": "subtract-difference-whole",
+    "text": "భేదం: x; తీసివేయండి భేదం: రెండు; తీసివేయండి ఒకటి; భేదం ముగింపు; భేదం ముగింపు",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "e444bc11b8b5d0ed6d722101af55b432f344b2db8c70cf75f143e8e78c2560ca",
+      "wavSha256": "87ac4ec5ec6f896837f62e314f3ad9bbde9eb56c606a842a4df9cc60d7ffc102"
+    }
+  },
+  {
+    "id": "subtract-difference-contrast",
+    "text": "భేదం: భేదం: x; తీసివేయండి రెండు; భేదం ముగింపు; తీసివేయండి ఒకటి; భేదం ముగింపు",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "5bb13ecd95b3e356295fb5c99ccb4f3500230e574095b821885783ffc6a15b31",
+      "wavSha256": "ccc1368175979868c1bceb836d7639449c553310931514fa83a38f463c16f18b"
+    }
+  },
+  {
+    "id": "subtract-difference-part-1",
+    "text": "భేదం: రెండు; తీసివేయండి ఒకటి; భేదం ముగింపు",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "1327ae3f30ba8d1937d25214a747ac2b3c81cd598854ee9d5e175d3a257dd4d0",
+      "wavSha256": "9e612e791291ddb4fda4a57cf7295aad330b38b1404ffb948947d328f20fa72d"
+    }
+  },
+  {
+    "id": "subtract-difference-feedback",
+    "text": "లక్ష్యం x నుంచి రెండు, ఒకటి భేదాన్ని తీసివేస్తుంది. మీ నమోదు x నుంచి రెండు తీసివేసి, మళ్లీ ఒకటి తీసివేస్తుంది. కొన్ని x విలువల వద్ద వ్యక్తీకరణల విలువ లేదా నిర్వచిత పరిధి వేరు.",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "85a619e3986062d680b34e42303ab66b5d1a36a62dd279eb9c22cb0256c5c62c",
+      "wavSha256": "d3ff8fe9cf28a09baf7bcdbedbab5bab67afd2bdcd05b03a4e68c19d5121d77a"
+    }
+  },
+  {
+    "id": "sum-power-whole",
+    "text": "ఘాతం: ఆధారం కూడిక: x; కూడండి ఒకటి; కూడిక ముగింపు; ఘాతాంకం రెండు; ఘాతం ముగింపు",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "858c07a6f93929a17623d5a01c804226a44e71b39ae2b1d080013fac903f5d44",
+      "wavSha256": "00b7129cab8b3bf1ffa4fe17874d36e40b95562ce41e239146a41a8a57b64cc2"
+    }
+  },
+  {
+    "id": "sum-power-contrast",
+    "text": "కూడిక: x; కూడండి ఘాతం: ఆధారం ఒకటి; ఘాతాంకం రెండు; ఘాతం ముగింపు; కూడిక ముగింపు",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "78ce06321ef19ca42a8f7f5ee71b8874f278fa1e70e02fc3d0e6b8016ebc8b06",
+      "wavSha256": "7af0df769ff8dbee7652868beb7b2ae35fae33e4a06f1d9e16955f32ca17dd13"
+    }
+  },
+  {
+    "id": "sum-power-feedback",
+    "text": "లక్ష్యం x, ఒకటి మొత్తం కూడికను వర్గం చేస్తుంది. మీ నమోదు ఒకటిని మాత్రమే వర్గం చేసి x కలుపుతుంది. కొన్ని x విలువల వద్ద వ్యక్తీకరణల విలువ లేదా నిర్వచిత పరిధి వేరు.",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "2ef78c8e57919c55f6f0275a3a38a6beb46a9dfc54c85ce2fc04c1bcc0812dba",
+      "wavSha256": "eb385201b00a62a2d84ed35b32cb3c7e8727e52600ed5bea8d93da2203f479e3"
+    }
+  },
+  {
+    "id": "power-then-add-whole",
+    "text": "కూడిక: ఘాతం: ఆధారం x; ఘాతాంకం రెండు; ఘాతం ముగింపు; కూడండి ఒకటి; కూడిక ముగింపు",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "6c3d4be2e1fd41c7075484da8e6b2650165b850f7b02581eab82be1a38de0f67",
+      "wavSha256": "abc587e84ff2513c28c99db59e5f14b80b6cdff84caed4562b4efdf4f38c209a"
+    }
+  },
+  {
+    "id": "power-then-add-part-0",
+    "text": "ఘాతం: ఆధారం x; ఘాతాంకం రెండు; ఘాతం ముగింపు",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "cbc45d000f78089ba0a7ced2923fc25caf380ff24159e490caeb13b4e0f8de80",
+      "wavSha256": "1337747a8d43dd59da45805370b86eeb664850167f8c1668a9b7a66496790996"
+    }
+  },
+  {
+    "id": "power-then-add-feedback",
+    "text": "లక్ష్యం xను మాత్రమే వర్గం చేసి తర్వాత ఒకటి కలుపుతుంది. మీ నమోదు x, ఒకటి మొత్తం కూడికను వర్గం చేస్తుంది. కొన్ని x విలువల వద్ద వ్యక్తీకరణల విలువ లేదా నిర్వచిత పరిధి వేరు.",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "48b8391b6e38e58e763e944b7cc5b6e4cff7657356488fb2435a71d7678c8c03",
+      "wavSha256": "eaa32b5d48c7502bbdf31f2e734016e251dfb5044c8e541716a772e48982f13a"
+    }
+  },
+  {
+    "id": "fraction-power-whole",
+    "text": "ఘాతం: ఆధారం భిన్నం: లవం x; హారం రెండు; భిన్నం ముగింపు; ఘాతాంకం రెండు; ఘాతం ముగింపు",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "427465acadf340ca4031c42e2fcd7c17bf71b0de146ee3031bc38aaa6d558efb",
+      "wavSha256": "c393431b408c544c6de4ca73a42200cac8322ac15747d76fa16dffd0103d6e9a"
+    }
+  },
+  {
+    "id": "fraction-power-contrast",
+    "text": "భిన్నం: లవం x; హారం ఘాతం: ఆధారం రెండు; ఘాతాంకం రెండు; ఘాతం ముగింపు; భిన్నం ముగింపు",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "73a53b0dae6d33b362db05316f22de8750093aa00927db9c671f0c6f480f2298",
+      "wavSha256": "a9c5d1b19574b5d400b07d4312c4cd393503070f1d9f56ec6eb6521b5e98323f"
+    }
+  },
+  {
+    "id": "fraction-power-feedback",
+    "text": "లక్ష్యం x బై రెండు అనే మొత్తం భిన్నాన్ని వర్గం చేస్తుంది. మీ నమోదు హారంలోని రెండును మాత్రమే వర్గం చేస్తుంది. కొన్ని x విలువల వద్ద వ్యక్తీకరణల విలువ లేదా నిర్వచిత పరిధి వేరు.",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "caea5c50c4e85e342ff2c5c39d9dcb4a70ae2d16aaf9c127c4c8b1d79a571292",
+      "wavSha256": "c88da11f8c4c8071a5743c6e3db20f6df856d2f7903166b612388773ee465a2c"
+    }
+  },
+  {
+    "id": "denominator-power-whole",
+    "text": "భిన్నం: లవం ఒకటి; హారం కూడిక: ఘాతం: ఆధారం x; ఘాతాంకం రెండు; ఘాతం ముగింపు; కూడండి ఒకటి; కూడిక ముగింపు; భిన్నం ముగింపు",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "e01625af2a3c78e5aa70022cb6e6b9a7d9a7b96a221f0c6bf98a13ad86edeca0",
+      "wavSha256": "8c906df247cfabb61c388ed9262079419788b2bf0f4143d3184d8e1c9c277fd2"
+    }
+  },
+  {
+    "id": "denominator-power-contrast",
+    "text": "భిన్నం: లవం ఒకటి; హారం ఘాతం: ఆధారం కూడిక: x; కూడండి ఒకటి; కూడిక ముగింపు; ఘాతాంకం రెండు; ఘాతం ముగింపు; భిన్నం ముగింపు",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "a936bbb9f8d6ac0cb8694893c6bc708a9b9598dd51f1f56767cb61e8c9b5fa41",
+      "wavSha256": "de78c60901a0ce25e6dcf4c5322f5594abf4339d554d9c730080f015fe5be144"
+    }
+  },
+  {
+    "id": "denominator-power-feedback",
+    "text": "లక్ష్యం హారంలో x మాత్రమే వర్గం చేసి ఒకటి కలిపారు. మీ నమోదు హారంలో x, ఒకటి మొత్తం కూడికను వర్గం చేశారు. కొన్ని x విలువల వద్ద వ్యక్తీకరణల విలువ లేదా నిర్వచిత పరిధి వేరు.",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/te",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "bd3797db47bae96e399a7d230b48041118d4035286295a1aacc46567489944fe",
+      "wavSha256": "27244ca4895c36a4029716d8b45d5134989dd7c66d0ad009e0d7fd2277ae494e"
+    }
+  }
+]

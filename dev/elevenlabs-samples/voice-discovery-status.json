@@ -1,0 +1,7 @@
+{
+  "status": "blocked",
+  "checkedAt": "2026-11-27T11:40:30.206Z",
+  "httpStatus": 401,
+  "requiredPermission": "voices_read",
+  "note": "No verified female voice IDs selected; no generation performed."
+}

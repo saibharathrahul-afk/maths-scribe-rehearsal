@@ -1,0 +1,560 @@
+{
+  "locale": "kn-IN",
+  "model": "eleven_v3",
+  "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+  "outputFormat": "mp3_44100_128",
+  "dynamicCoverage": [
+    {
+      "callSite": "App: Listen(session.question)",
+      "content": "Free-form clarification question, up to 300 characters; no fixed questions exist",
+      "playback": "Exact cached text if present; otherwise existing on-device Kannada voice or visible unavailable status; no runtime API"
+    },
+    {
+      "callSite": "ScribeScreen/App: Listen(describe(entry))",
+      "content": "Arbitrary valid typed expression preview and confirmed entry",
+      "playback": "Bundled target/contrast/part exact matches; other expressions retain on-device Kannada voice/text fallback"
+    },
+    {
+      "callSite": "FeedbackScreen: feedbackText + mathematics",
+      "content": "Computed first-difference feedback for arbitrary entries, including equivalent/unknown results",
+      "playback": "Complete canonical mismatch and success bundled; arbitrary combined messages retain on-device Kannada voice/text fallback; no stitching"
+    },
+    {
+      "callSite": "AudioPlayer/Recorder",
+      "content": "Original student recording and up to three clarification replies",
+      "playback": "Private blob recordings; never sent for generation"
+    },
+    {
+      "callSite": "Other UI and errors",
+      "content": "Screen-reader announcements, labels, validation errors, handoff/instruction paragraphs without Listen controls",
+      "playback": "Existing screen-reader/text behavior; no new narration controls"
+    }
+  ],
+  "rows": [
+    {
+      "id": "preview",
+      "text": "ಖಾಸಗಿಯಾಗಿ ಅನ್ವೇಷಿಸಿ, ಗಣಿತ ಅಭಿವ್ಯಕ್ತಿಯನ್ನು ವಿವರಿಸಿ, ನಂತರ ಸಾಧನವನ್ನು ಬರಹ ಸಹಾಯಕರಿಗೆ ನೀಡಿ.",
+      "uses": [
+        "App: instruction preview"
+      ],
+      "locale": "kn-IN",
+      "model": "eleven_v3",
+      "speaker": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "source": "App: instruction preview"
+    },
+    {
+      "id": "match",
+      "text": "ನಿಮ್ಮ ನಮೂದು ಗುರಿಗೆ ಹೊಂದುತ್ತದೆ. ಅಭಿವ್ಯಕ್ತಿಗಳು ಒಂದೇ ವ್ಯಾಖ್ಯಾನ ಕ್ಷೇತ್ರದಲ್ಲಿ ಒಂದೇ ಗಣಿತ ಮೌಲ್ಯ ಹೊಂದಿವೆ.",
+      "uses": [
+        "FeedbackScreen: complete success feedback"
+      ],
+      "locale": "kn-IN",
+      "model": "eleven_v3",
+      "speaker": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "source": "FeedbackScreen: complete success feedback"
+    },
+    {
+      "id": "sum-fraction-whole",
+      "text": "ಭಿನ್ನರಾಶಿ: ಅಂಶ ಮೊತ್ತ: x; ಕೂಡಿಸಿ ಒಂದು; ಮೊತ್ತ ಮುಗಿಯಿತು; ಛೇದ ಎರಡು; ಭಿನ್ನರಾಶಿ ಮುಗಿಯಿತು",
+      "uses": [
+        "PrivateExplorer: sum-fraction whole question; matching entry/confirmed readback"
+      ],
+      "locale": "kn-IN",
+      "model": "eleven_v3",
+      "speaker": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "source": "PrivateExplorer: sum-fraction whole question; matching entry/confirmed readback"
+    },
+    {
+      "id": "sum-fraction-contrast",
+      "text": "ಮೊತ್ತ: x; ಕೂಡಿಸಿ ಭಿನ್ನರಾಶಿ: ಅಂಶ ಒಂದು; ಛೇದ ಎರಡು; ಭಿನ್ನರಾಶಿ ಮುಗಿಯಿತು; ಮೊತ್ತ ಮುಗಿಯಿತು",
+      "uses": [
+        "ScribeScreen/App: sum-fraction canonical contrast entry/confirmed readback"
+      ],
+      "locale": "kn-IN",
+      "model": "eleven_v3",
+      "speaker": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "source": "ScribeScreen/App: sum-fraction canonical contrast entry/confirmed readback"
+    },
+    {
+      "id": "sum-fraction-part-0",
+      "text": "ಮೊತ್ತ: x; ಕೂಡಿಸಿ ಒಂದು; ಮೊತ್ತ ಮುಗಿಯಿತು",
+      "uses": [
+        "PrivateExplorer: sum-fraction part 1",
+        "PrivateExplorer: sum-power part 1"
+      ],
+      "locale": "kn-IN",
+      "model": "eleven_v3",
+      "speaker": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "source": "PrivateExplorer: sum-fraction part 1; PrivateExplorer: sum-power part 1"
+    },
+    {
+      "id": "sum-fraction-part-1",
+      "text": "ಎರಡು",
+      "uses": [
+        "PrivateExplorer: sum-fraction part 2",
+        "PrivateExplorer: sum-power part 2",
+        "PrivateExplorer: fraction-power part 2"
+      ],
+      "locale": "kn-IN",
+      "model": "eleven_v3",
+      "speaker": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "source": "PrivateExplorer: sum-fraction part 2; PrivateExplorer: sum-power part 2; PrivateExplorer: fraction-power part 2"
+    },
+    {
+      "id": "sum-fraction-feedback",
+      "text": "ಗುರಿ ಸಂಪೂರ್ಣ ಮೊತ್ತವನ್ನು ಎರಡರಿಂದ ಭಾಗಿಸುತ್ತದೆ. ನಿಮ್ಮ ನಮೂದು ಒಂದನ್ನು ಮಾತ್ರ ಎರಡರಿಂದ ಭಾಗಿಸುತ್ತದೆ. ಕೆಲವು x ಮೌಲ್ಯಗಳಲ್ಲಿ ಅಭಿವ್ಯಕ್ತಿಗಳ ಮೌಲ್ಯ ಅಥವಾ ವ್ಯಾಖ್ಯಾನ ಕ್ಷೇತ್ರ ಬೇರೆ.",
+      "uses": [
+        "FeedbackScreen: sum-fraction complete canonical mismatch and mathematical result"
+      ],
+      "locale": "kn-IN",
+      "model": "eleven_v3",
+      "speaker": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "source": "FeedbackScreen: sum-fraction complete canonical mismatch and mathematical result"
+    },
+    {
+      "id": "difference-fraction-whole",
+      "text": "ಭಿನ್ನರಾಶಿ: ಅಂಶ ವ್ಯತ್ಯಾಸ: x; ಕಳೆಯಿರಿ ಮೂರು; ವ್ಯತ್ಯಾಸ ಮುಗಿಯಿತು; ಛೇದ ನಾಲ್ಕು; ಭಿನ್ನರಾಶಿ ಮುಗಿಯಿತು",
+      "uses": [
+        "PrivateExplorer: difference-fraction whole question; matching entry/confirmed readback"
+      ],
+      "locale": "kn-IN",
+      "model": "eleven_v3",
+      "speaker": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "source": "PrivateExplorer: difference-fraction whole question; matching entry/confirmed readback"
+    },
+    {
+      "id": "difference-fraction-contrast",
+      "text": "ವ್ಯತ್ಯಾಸ: x; ಕಳೆಯಿರಿ ಭಿನ್ನರಾಶಿ: ಅಂಶ ಮೂರು; ಛೇದ ನಾಲ್ಕು; ಭಿನ್ನರಾಶಿ ಮುಗಿಯಿತು; ವ್ಯತ್ಯಾಸ ಮುಗಿಯಿತು",
+      "uses": [
+        "ScribeScreen/App: difference-fraction canonical contrast entry/confirmed readback"
+      ],
+      "locale": "kn-IN",
+      "model": "eleven_v3",
+      "speaker": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "source": "ScribeScreen/App: difference-fraction canonical contrast entry/confirmed readback"
+    },
+    {
+      "id": "difference-fraction-part-0",
+      "text": "ವ್ಯತ್ಯಾಸ: x; ಕಳೆಯಿರಿ ಮೂರು; ವ್ಯತ್ಯಾಸ ಮುಗಿಯಿತು",
+      "uses": [
+        "PrivateExplorer: difference-fraction part 1"
+      ],
+      "locale": "kn-IN",
+      "model": "eleven_v3",
+      "speaker": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "source": "PrivateExplorer: difference-fraction part 1"
+    },
+    {
+      "id": "difference-fraction-part-1",
+      "text": "ನಾಲ್ಕು",
+      "uses": [
+        "PrivateExplorer: difference-fraction part 2"
+      ],
+      "locale": "kn-IN",
+      "model": "eleven_v3",
+      "speaker": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "source": "PrivateExplorer: difference-fraction part 2"
+    },
+    {
+      "id": "difference-fraction-feedback",
+      "text": "ಗುರಿ ಸಂಪೂರ್ಣ ವ್ಯತ್ಯಾಸವನ್ನು ನಾಲ್ಕರಿಂದ ಭಾಗಿಸುತ್ತದೆ. ನಿಮ್ಮ ನಮೂದು ಮೂರನ್ನು ಮಾತ್ರ ನಾಲ್ಕರಿಂದ ಭಾಗಿಸುತ್ತದೆ. ಕೆಲವು x ಮೌಲ್ಯಗಳಲ್ಲಿ ಅಭಿವ್ಯಕ್ತಿಗಳ ಮೌಲ್ಯ ಅಥವಾ ವ್ಯಾಖ್ಯಾನ ಕ್ಷೇತ್ರ ಬೇರೆ.",
+      "uses": [
+        "FeedbackScreen: difference-fraction complete canonical mismatch and mathematical result"
+      ],
+      "locale": "kn-IN",
+      "model": "eleven_v3",
+      "speaker": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "source": "FeedbackScreen: difference-fraction complete canonical mismatch and mathematical result"
+    },
+    {
+      "id": "denominator-group-whole",
+      "text": "ಭಿನ್ನರಾಶಿ: ಅಂಶ ಒಂದು; ಛೇದ ಮೊತ್ತ: x; ಕೂಡಿಸಿ ಎರಡು; ಮೊತ್ತ ಮುಗಿಯಿತು; ಭಿನ್ನರಾಶಿ ಮುಗಿಯಿತು",
+      "uses": [
+        "PrivateExplorer: denominator-group whole question; matching entry/confirmed readback"
+      ],
+      "locale": "kn-IN",
+      "model": "eleven_v3",
+      "speaker": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "source": "PrivateExplorer: denominator-group whole question; matching entry/confirmed readback"
+    },
+    {
+      "id": "denominator-group-contrast",
+      "text": "ಮೊತ್ತ: ಭಿನ್ನರಾಶಿ: ಅಂಶ ಒಂದು; ಛೇದ x; ಭಿನ್ನರಾಶಿ ಮುಗಿಯಿತು; ಕೂಡಿಸಿ ಎರಡು; ಮೊತ್ತ ಮುಗಿಯಿತು",
+      "uses": [
+        "ScribeScreen/App: denominator-group canonical contrast entry/confirmed readback"
+      ],
+      "locale": "kn-IN",
+      "model": "eleven_v3",
+      "speaker": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "source": "ScribeScreen/App: denominator-group canonical contrast entry/confirmed readback"
+    },
+    {
+      "id": "denominator-group-part-0",
+      "text": "ಒಂದು",
+      "uses": [
+        "PrivateExplorer: denominator-group part 1",
+        "PrivateExplorer: power-then-add part 2",
+        "PrivateExplorer: denominator-power part 1"
+      ],
+      "locale": "kn-IN",
+      "model": "eleven_v3",
+      "speaker": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "source": "PrivateExplorer: denominator-group part 1; PrivateExplorer: power-then-add part 2; PrivateExplorer: denominator-power part 1"
+    },
+    {
+      "id": "denominator-group-part-1",
+      "text": "ಮೊತ್ತ: x; ಕೂಡಿಸಿ ಎರಡು; ಮೊತ್ತ ಮುಗಿಯಿತು",
+      "uses": [
+        "PrivateExplorer: denominator-group part 2"
+      ],
+      "locale": "kn-IN",
+      "model": "eleven_v3",
+      "speaker": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "source": "PrivateExplorer: denominator-group part 2"
+    },
+    {
+      "id": "denominator-group-feedback",
+      "text": "ಗುರಿಯಲ್ಲಿ x ಮತ್ತು ಎರಡರ ಮೊತ್ತ ಒಟ್ಟಾಗಿ ಛೇದದಲ್ಲಿದೆ. ನಿಮ್ಮ ನಮೂದು ಒಂದನ್ನು x ಇಂದ ಭಾಗಿಸಿ, ಭಿನ್ನರಾಶಿಯ ಹೊರಗೆ ಎರಡು ಕೂಡಿಸುತ್ತದೆ. ಕೆಲವು x ಮೌಲ್ಯಗಳಲ್ಲಿ ಅಭಿವ್ಯಕ್ತಿಗಳ ಮೌಲ್ಯ ಅಥವಾ ವ್ಯಾಖ್ಯಾನ ಕ್ಷೇತ್ರ ಬೇರೆ.",
+      "uses": [
+        "FeedbackScreen: denominator-group complete canonical mismatch and mathematical result"
+      ],
+      "locale": "kn-IN",
+      "model": "eleven_v3",
+      "speaker": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "source": "FeedbackScreen: denominator-group complete canonical mismatch and mathematical result"
+    },
+    {
+      "id": "nested-fraction-whole",
+      "text": "ಭಿನ್ನರಾಶಿ: ಅಂಶ ಭಿನ್ನರಾಶಿ: ಅಂಶ x; ಛೇದ ಎರಡು; ಭಿನ್ನರಾಶಿ ಮುಗಿಯಿತು; ಛೇದ ಮೂರು; ಭಿನ್ನರಾಶಿ ಮುಗಿಯಿತು",
+      "uses": [
+        "PrivateExplorer: nested-fraction whole question; matching entry/confirmed readback"
+      ],
+      "locale": "kn-IN",
+      "model": "eleven_v3",
+      "speaker": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "source": "PrivateExplorer: nested-fraction whole question; matching entry/confirmed readback"
+    },
+    {
+      "id": "nested-fraction-contrast",
+      "text": "ಭಿನ್ನರಾಶಿ: ಅಂಶ x; ಛೇದ ಭಿನ್ನರಾಶಿ: ಅಂಶ ಎರಡು; ಛೇದ ಮೂರು; ಭಿನ್ನರಾಶಿ ಮುಗಿಯಿತು; ಭಿನ್ನರಾಶಿ ಮುಗಿಯಿತು",
+      "uses": [
+        "ScribeScreen/App: nested-fraction canonical contrast entry/confirmed readback"
+      ],
+      "locale": "kn-IN",
+      "model": "eleven_v3",
+      "speaker": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "source": "ScribeScreen/App: nested-fraction canonical contrast entry/confirmed readback"
+    },
+    {
+      "id": "nested-fraction-part-0",
+      "text": "ಭಿನ್ನರಾಶಿ: ಅಂಶ x; ಛೇದ ಎರಡು; ಭಿನ್ನರಾಶಿ ಮುಗಿಯಿತು",
+      "uses": [
+        "PrivateExplorer: nested-fraction part 1",
+        "PrivateExplorer: fraction-power part 1"
+      ],
+      "locale": "kn-IN",
+      "model": "eleven_v3",
+      "speaker": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "source": "PrivateExplorer: nested-fraction part 1; PrivateExplorer: fraction-power part 1"
+    },
+    {
+      "id": "nested-fraction-part-1",
+      "text": "ಮೂರು",
+      "uses": [
+        "PrivateExplorer: nested-fraction part 2"
+      ],
+      "locale": "kn-IN",
+      "model": "eleven_v3",
+      "speaker": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "source": "PrivateExplorer: nested-fraction part 2"
+    },
+    {
+      "id": "nested-fraction-feedback",
+      "text": "ಗುರಿ x ಅನ್ನು ಎರಡರಿಂದ ಭಾಗಿಸಿ, ಆ ಫಲಿತಾಂಶವನ್ನು ಮೂರರಿಂದ ಭಾಗಿಸುತ್ತದೆ. ನಿಮ್ಮ ನಮೂದು x ಅನ್ನು ಎರಡು ಮೂರಾಂಶದ ಭಿನ್ನರಾಶಿಯಿಂದ ಭಾಗಿಸುತ್ತದೆ. ಕೆಲವು x ಮೌಲ್ಯಗಳಲ್ಲಿ ಅಭಿವ್ಯಕ್ತಿಗಳ ಮೌಲ್ಯ ಅಥವಾ ವ್ಯಾಖ್ಯಾನ ಕ್ಷೇತ್ರ ಬೇರೆ.",
+      "uses": [
+        "FeedbackScreen: nested-fraction complete canonical mismatch and mathematical result"
+      ],
+      "locale": "kn-IN",
+      "model": "eleven_v3",
+      "speaker": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "source": "FeedbackScreen: nested-fraction complete canonical mismatch and mathematical result"
+    },
+    {
+      "id": "subtract-sum-whole",
+      "text": "ವ್ಯತ್ಯಾಸ: x; ಕಳೆಯಿರಿ ಮೊತ್ತ: ಎರಡು; ಕೂಡಿಸಿ ಒಂದು; ಮೊತ್ತ ಮುಗಿಯಿತು; ವ್ಯತ್ಯಾಸ ಮುಗಿಯಿತು",
+      "uses": [
+        "PrivateExplorer: subtract-sum whole question; matching entry/confirmed readback"
+      ],
+      "locale": "kn-IN",
+      "model": "eleven_v3",
+      "speaker": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "source": "PrivateExplorer: subtract-sum whole question; matching entry/confirmed readback"
+    },
+    {
+      "id": "subtract-sum-contrast",
+      "text": "ಮೊತ್ತ: ವ್ಯತ್ಯಾಸ: x; ಕಳೆಯಿರಿ ಎರಡು; ವ್ಯತ್ಯಾಸ ಮುಗಿಯಿತು; ಕೂಡಿಸಿ ಒಂದು; ಮೊತ್ತ ಮುಗಿಯಿತು",
+      "uses": [
+        "ScribeScreen/App: subtract-sum canonical contrast entry/confirmed readback"
+      ],
+      "locale": "kn-IN",
+      "model": "eleven_v3",
+      "speaker": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "source": "ScribeScreen/App: subtract-sum canonical contrast entry/confirmed readback"
+    },
+    {
+      "id": "subtract-sum-part-0",
+      "text": "x",
+      "uses": [
+        "PrivateExplorer: subtract-sum part 1",
+        "PrivateExplorer: subtract-difference part 1"
+      ],
+      "locale": "kn-IN",
+      "model": "eleven_v3",
+      "speaker": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "source": "PrivateExplorer: subtract-sum part 1; PrivateExplorer: subtract-difference part 1"
+    },
+    {
+      "id": "subtract-sum-part-1",
+      "text": "ಮೊತ್ತ: ಎರಡು; ಕೂಡಿಸಿ ಒಂದು; ಮೊತ್ತ ಮುಗಿಯಿತು",
+      "uses": [
+        "PrivateExplorer: subtract-sum part 2"
+      ],
+      "locale": "kn-IN",
+      "model": "eleven_v3",
+      "speaker": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "source": "PrivateExplorer: subtract-sum part 2"
+    },
+    {
+      "id": "subtract-sum-feedback",
+      "text": "ಗುರಿ x ಇಂದ ಎರಡು ಮತ್ತು ಒಂದರ ಸಂಪೂರ್ಣ ಮೊತ್ತ ಕಳೆಯುತ್ತದೆ. ನಿಮ್ಮ ನಮೂದು x ಇಂದ ಎರಡು ಕಳೆದು, ನಂತರ ಒಂದು ಕೂಡಿಸುತ್ತದೆ. ಕೆಲವು x ಮೌಲ್ಯಗಳಲ್ಲಿ ಅಭಿವ್ಯಕ್ತಿಗಳ ಮೌಲ್ಯ ಅಥವಾ ವ್ಯಾಖ್ಯಾನ ಕ್ಷೇತ್ರ ಬೇರೆ.",
+      "uses": [
+        "FeedbackScreen: subtract-sum complete canonical mismatch and mathematical result"
+      ],
+      "locale": "kn-IN",
+      "model": "eleven_v3",
+      "speaker": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "source": "FeedbackScreen: subtract-sum complete canonical mismatch and mathematical result"
+    },
+    {
+      "id": "subtract-difference-whole",
+      "text": "ವ್ಯತ್ಯಾಸ: x; ಕಳೆಯಿರಿ ವ್ಯತ್ಯಾಸ: ಎರಡು; ಕಳೆಯಿರಿ ಒಂದು; ವ್ಯತ್ಯಾಸ ಮುಗಿಯಿತು; ವ್ಯತ್ಯಾಸ ಮುಗಿಯಿತು",
+      "uses": [
+        "PrivateExplorer: subtract-difference whole question; matching entry/confirmed readback"
+      ],
+      "locale": "kn-IN",
+      "model": "eleven_v3",
+      "speaker": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "source": "PrivateExplorer: subtract-difference whole question; matching entry/confirmed readback"
+    },
+    {
+      "id": "subtract-difference-contrast",
+      "text": "ವ್ಯತ್ಯಾಸ: ವ್ಯತ್ಯಾಸ: x; ಕಳೆಯಿರಿ ಎರಡು; ವ್ಯತ್ಯಾಸ ಮುಗಿಯಿತು; ಕಳೆಯಿರಿ ಒಂದು; ವ್ಯತ್ಯಾಸ ಮುಗಿಯಿತು",
+      "uses": [
+        "ScribeScreen/App: subtract-difference canonical contrast entry/confirmed readback"
+      ],
+      "locale": "kn-IN",
+      "model": "eleven_v3",
+      "speaker": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "source": "ScribeScreen/App: subtract-difference canonical contrast entry/confirmed readback"
+    },
+    {
+      "id": "subtract-difference-part-1",
+      "text": "ವ್ಯತ್ಯಾಸ: ಎರಡು; ಕಳೆಯಿರಿ ಒಂದು; ವ್ಯತ್ಯಾಸ ಮುಗಿಯಿತು",
+      "uses": [
+        "PrivateExplorer: subtract-difference part 2"
+      ],
+      "locale": "kn-IN",
+      "model": "eleven_v3",
+      "speaker": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "source": "PrivateExplorer: subtract-difference part 2"
+    },
+    {
+      "id": "subtract-difference-feedback",
+      "text": "ಗುರಿ x ಇಂದ ಎರಡು ಮತ್ತು ಒಂದರ ವ್ಯತ್ಯಾಸ ಕಳೆಯುತ್ತದೆ. ನಿಮ್ಮ ನಮೂದು x ಇಂದ ಎರಡು ಕಳೆದು, ಮತ್ತೆ ಒಂದು ಕಳೆಯುತ್ತದೆ. ಕೆಲವು x ಮೌಲ್ಯಗಳಲ್ಲಿ ಅಭಿವ್ಯಕ್ತಿಗಳ ಮೌಲ್ಯ ಅಥವಾ ವ್ಯಾಖ್ಯಾನ ಕ್ಷೇತ್ರ ಬೇರೆ.",
+      "uses": [
+        "FeedbackScreen: subtract-difference complete canonical mismatch and mathematical result"
+      ],
+      "locale": "kn-IN",
+      "model": "eleven_v3",
+      "speaker": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "source": "FeedbackScreen: subtract-difference complete canonical mismatch and mathematical result"
+    },
+    {
+      "id": "sum-power-whole",
+      "text": "ಘಾತ: ಆಧಾರ ಮೊತ್ತ: x; ಕೂಡಿಸಿ ಒಂದು; ಮೊತ್ತ ಮುಗಿಯಿತು; ಘಾತಾಂಕ ಎರಡು; ಘಾತ ಮುಗಿಯಿತು",
+      "uses": [
+        "PrivateExplorer: sum-power whole question; matching entry/confirmed readback",
+        "ScribeScreen/App: power-then-add canonical contrast entry/confirmed readback"
+      ],
+      "locale": "kn-IN",
+      "model": "eleven_v3",
+      "speaker": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "source": "PrivateExplorer: sum-power whole question; matching entry/confirmed readback; ScribeScreen/App: power-then-add canonical contrast entry/confirmed readback"
+    },
+    {
+      "id": "sum-power-contrast",
+      "text": "ಮೊತ್ತ: x; ಕೂಡಿಸಿ ಘಾತ: ಆಧಾರ ಒಂದು; ಘಾತಾಂಕ ಎರಡು; ಘಾತ ಮುಗಿಯಿತು; ಮೊತ್ತ ಮುಗಿಯಿತು",
+      "uses": [
+        "ScribeScreen/App: sum-power canonical contrast entry/confirmed readback"
+      ],
+      "locale": "kn-IN",
+      "model": "eleven_v3",
+      "speaker": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "source": "ScribeScreen/App: sum-power canonical contrast entry/confirmed readback"
+    },
+    {
+      "id": "sum-power-feedback",
+      "text": "ಗುರಿ x ಮತ್ತು ಒಂದರ ಸಂಪೂರ್ಣ ಮೊತ್ತದ ವರ್ಗ ತೆಗೆದುಕೊಳ್ಳುತ್ತದೆ. ನಿಮ್ಮ ನಮೂದು ಒಂದರ ವರ್ಗ ಮಾತ್ರ ತೆಗೆದುಕೊಂಡು x ಕೂಡಿಸುತ್ತದೆ. ಕೆಲವು x ಮೌಲ್ಯಗಳಲ್ಲಿ ಅಭಿವ್ಯಕ್ತಿಗಳ ಮೌಲ್ಯ ಅಥವಾ ವ್ಯಾಖ್ಯಾನ ಕ್ಷೇತ್ರ ಬೇರೆ.",
+      "uses": [
+        "FeedbackScreen: sum-power complete canonical mismatch and mathematical result"
+      ],
+      "locale": "kn-IN",
+      "model": "eleven_v3",
+      "speaker": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "source": "FeedbackScreen: sum-power complete canonical mismatch and mathematical result"
+    },
+    {
+      "id": "power-then-add-whole",
+      "text": "ಮೊತ್ತ: ಘಾತ: ಆಧಾರ x; ಘಾತಾಂಕ ಎರಡು; ಘಾತ ಮುಗಿಯಿತು; ಕೂಡಿಸಿ ಒಂದು; ಮೊತ್ತ ಮುಗಿಯಿತು",
+      "uses": [
+        "PrivateExplorer: power-then-add whole question; matching entry/confirmed readback",
+        "PrivateExplorer: denominator-power part 2"
+      ],
+      "locale": "kn-IN",
+      "model": "eleven_v3",
+      "speaker": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "source": "PrivateExplorer: power-then-add whole question; matching entry/confirmed readback; PrivateExplorer: denominator-power part 2"
+    },
+    {
+      "id": "power-then-add-part-0",
+      "text": "ಘಾತ: ಆಧಾರ x; ಘಾತಾಂಕ ಎರಡು; ಘಾತ ಮುಗಿಯಿತು",
+      "uses": [
+        "PrivateExplorer: power-then-add part 1"
+      ],
+      "locale": "kn-IN",
+      "model": "eleven_v3",
+      "speaker": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "source": "PrivateExplorer: power-then-add part 1"
+    },
+    {
+      "id": "power-then-add-feedback",
+      "text": "ಗುರಿ x ನ ವರ್ಗ ಮಾತ್ರ ತೆಗೆದುಕೊಂಡು ಒಂದು ಕೂಡಿಸುತ್ತದೆ. ನಿಮ್ಮ ನಮೂದು x ಮತ್ತು ಒಂದರ ಸಂಪೂರ್ಣ ಮೊತ್ತದ ವರ್ಗ ತೆಗೆದುಕೊಳ್ಳುತ್ತದೆ. ಕೆಲವು x ಮೌಲ್ಯಗಳಲ್ಲಿ ಅಭಿವ್ಯಕ್ತಿಗಳ ಮೌಲ್ಯ ಅಥವಾ ವ್ಯಾಖ್ಯಾನ ಕ್ಷೇತ್ರ ಬೇರೆ.",
+      "uses": [
+        "FeedbackScreen: power-then-add complete canonical mismatch and mathematical result"
+      ],
+      "locale": "kn-IN",
+      "model": "eleven_v3",
+      "speaker": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "source": "FeedbackScreen: power-then-add complete canonical mismatch and mathematical result"
+    },
+    {
+      "id": "fraction-power-whole",
+      "text": "ಘಾತ: ಆಧಾರ ಭಿನ್ನರಾಶಿ: ಅಂಶ x; ಛೇದ ಎರಡು; ಭಿನ್ನರಾಶಿ ಮುಗಿಯಿತು; ಘಾತಾಂಕ ಎರಡು; ಘಾತ ಮುಗಿಯಿತು",
+      "uses": [
+        "PrivateExplorer: fraction-power whole question; matching entry/confirmed readback"
+      ],
+      "locale": "kn-IN",
+      "model": "eleven_v3",
+      "speaker": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "source": "PrivateExplorer: fraction-power whole question; matching entry/confirmed readback"
+    },
+    {
+      "id": "fraction-power-contrast",
+      "text": "ಭಿನ್ನರಾಶಿ: ಅಂಶ x; ಛೇದ ಘಾತ: ಆಧಾರ ಎರಡು; ಘಾತಾಂಕ ಎರಡು; ಘಾತ ಮುಗಿಯಿತು; ಭಿನ್ನರಾಶಿ ಮುಗಿಯಿತು",
+      "uses": [
+        "ScribeScreen/App: fraction-power canonical contrast entry/confirmed readback"
+      ],
+      "locale": "kn-IN",
+      "model": "eleven_v3",
+      "speaker": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "source": "ScribeScreen/App: fraction-power canonical contrast entry/confirmed readback"
+    },
+    {
+      "id": "fraction-power-feedback",
+      "text": "ಗುರಿ x ಭಾಗಿಸು ಎರಡು ಎಂಬ ಸಂಪೂರ್ಣ ಭಿನ್ನರಾಶಿಯ ವರ್ಗ ತೆಗೆದುಕೊಳ್ಳುತ್ತದೆ. ನಿಮ್ಮ ನಮೂದು ಛೇದ ಎರಡರ ವರ್ಗ ಮಾತ್ರ ತೆಗೆದುಕೊಳ್ಳುತ್ತದೆ. ಕೆಲವು x ಮೌಲ್ಯಗಳಲ್ಲಿ ಅಭಿವ್ಯಕ್ತಿಗಳ ಮೌಲ್ಯ ಅಥವಾ ವ್ಯಾಖ್ಯಾನ ಕ್ಷೇತ್ರ ಬೇರೆ.",
+      "uses": [
+        "FeedbackScreen: fraction-power complete canonical mismatch and mathematical result"
+      ],
+      "locale": "kn-IN",
+      "model": "eleven_v3",
+      "speaker": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "source": "FeedbackScreen: fraction-power complete canonical mismatch and mathematical result"
+    },
+    {
+      "id": "denominator-power-whole",
+      "text": "ಭಿನ್ನರಾಶಿ: ಅಂಶ ಒಂದು; ಛೇದ ಮೊತ್ತ: ಘಾತ: ಆಧಾರ x; ಘಾತಾಂಕ ಎರಡು; ಘಾತ ಮುಗಿಯಿತು; ಕೂಡಿಸಿ ಒಂದು; ಮೊತ್ತ ಮುಗಿಯಿತು; ಭಿನ್ನರಾಶಿ ಮುಗಿಯಿತು",
+      "uses": [
+        "PrivateExplorer: denominator-power whole question; matching entry/confirmed readback"
+      ],
+      "locale": "kn-IN",
+      "model": "eleven_v3",
+      "speaker": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "source": "PrivateExplorer: denominator-power whole question; matching entry/confirmed readback"
+    },
+    {
+      "id": "denominator-power-contrast",
+      "text": "ಭಿನ್ನರಾಶಿ: ಅಂಶ ಒಂದು; ಛೇದ ಘಾತ: ಆಧಾರ ಮೊತ್ತ: x; ಕೂಡಿಸಿ ಒಂದು; ಮೊತ್ತ ಮುಗಿಯಿತು; ಘಾತಾಂಕ ಎರಡು; ಘಾತ ಮುಗಿಯಿತು; ಭಿನ್ನರಾಶಿ ಮುಗಿಯಿತು",
+      "uses": [
+        "ScribeScreen/App: denominator-power canonical contrast entry/confirmed readback"
+      ],
+      "locale": "kn-IN",
+      "model": "eleven_v3",
+      "speaker": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "source": "ScribeScreen/App: denominator-power canonical contrast entry/confirmed readback"
+    },
+    {
+      "id": "denominator-power-feedback",
+      "text": "ಗುರಿಯ ಛೇದದಲ್ಲಿ x ನ ವರ್ಗ ಮಾತ್ರ ತೆಗೆದು ಒಂದು ಕೂಡಿಸಲಾಗಿದೆ. ನಿಮ್ಮ ನಮೂದಿನ ಛೇದದಲ್ಲಿ x ಮತ್ತು ಒಂದರ ಸಂಪೂರ್ಣ ಮೊತ್ತದ ವರ್ಗ ತೆಗೆದುಕೊಳ್ಳಲಾಗಿದೆ. ಕೆಲವು x ಮೌಲ್ಯಗಳಲ್ಲಿ ಅಭಿವ್ಯಕ್ತಿಗಳ ಮೌಲ್ಯ ಅಥವಾ ವ್ಯಾಖ್ಯಾನ ಕ್ಷೇತ್ರ ಬೇರೆ.",
+      "uses": [
+        "FeedbackScreen: denominator-power complete canonical mismatch and mathematical result"
+      ],
+      "locale": "kn-IN",
+      "model": "eleven_v3",
+      "speaker": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "source": "FeedbackScreen: denominator-power complete canonical mismatch and mathematical result"
+    }
+  ]
+}

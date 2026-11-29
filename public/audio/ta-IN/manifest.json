@@ -1,0 +1,690 @@
+[
+  {
+    "id": "preview",
+    "text": "தனியாக ஆராய்ந்து, கணிதக் கோவையை விவரித்து, சாதனத்தை எழுத்து உதவியாளரிடம் கொடுங்கள்.",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "b7d2016f312fd56bfe1a792afbc15667a52588b420725e51d48b25dddab4ea8d",
+      "wavSha256": "60ab8104f253b379d1aa506854b022a125ef30a93360dadbf7de8250580cb307"
+    }
+  },
+  {
+    "id": "match",
+    "text": "உங்கள் உள்ளீடு இலக்குடன் பொருந்துகிறது. கோவைகள் ஒரே வரையறைக் களத்தில் ஒரே கணித மதிப்பைக் கொண்டுள்ளன.",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "1a02e96b6feac88ad8c81b061c9b5f65276ec6c8f69c392da0b2caf587d85ee6",
+      "wavSha256": "49b3af7ab640cbe15c3c8f656a7a8ff1433aa54ec12c3a90912d0e6c82886747"
+    }
+  },
+  {
+    "id": "sum-fraction-whole",
+    "text": "பின்னம்: தொகுதி கூட்டுத்தொகை: x; கூட்டல் ஒன்று; கூட்டுத்தொகை முடிவு; பகுதி இரண்டு; பின்னம் முடிவு",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "80467669a629e0a4892ce1a4a48390a18a972e3e0c7af3dd27e6758615600188",
+      "wavSha256": "9363c03467482b314872bcfe677abd708e00cafe6f6478a561840beb00e507e4"
+    }
+  },
+  {
+    "id": "sum-fraction-contrast",
+    "text": "கூட்டுத்தொகை: x; கூட்டல் பின்னம்: தொகுதி ஒன்று; பகுதி இரண்டு; பின்னம் முடிவு; கூட்டுத்தொகை முடிவு",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "96ffcca1af6bc8a330e74442e01bc54f35bb241d525a278910208058c701541c",
+      "wavSha256": "440707de9f4c3b6a1e38be2c689a96c53f129f0b5247943352c5bde6e8ecd56c"
+    }
+  },
+  {
+    "id": "sum-fraction-part-0",
+    "text": "கூட்டுத்தொகை: x; கூட்டல் ஒன்று; கூட்டுத்தொகை முடிவு",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "20701a40884f1c03adb27925a3fa9c9b9bc74ddae7c97e062377d6d2ad2cde09",
+      "wavSha256": "62c3e7ffc4e6732c09a588ebb85bc0a732b49b7143cb63f5c9ca103fbe610acc"
+    }
+  },
+  {
+    "id": "sum-fraction-part-1",
+    "text": "இரண்டு",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "9a8b17b7005dc0c97fac63df10378b44437af8fd4c7bfaa1a1e51d63e4894377",
+      "wavSha256": "fe65b9ababcbd1b2f868670f86145c8025d17a5fc631b9a49f89d4d1ef5a1c3e"
+    }
+  },
+  {
+    "id": "sum-fraction-feedback",
+    "text": "இலக்கு முழுக் கூட்டுத்தொகையை இரண்டால் வகுக்கிறது. உங்கள் உள்ளீடு ஒன்றை மட்டும் இரண்டால் வகுக்கிறது. சில x மதிப்புகளில் கோவைகளின் மதிப்பு அல்லது வரையறைக் களம் வேறுபடுகிறது.",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "76e30ac494cec05348779d1973e914c3fb011aac0223a1cf56ad92222ccaaba7",
+      "wavSha256": "d50fdc128cb155bcdcf1c850edd4069a035b86d4efc6415495038564072a6280"
+    }
+  },
+  {
+    "id": "difference-fraction-whole",
+    "text": "பின்னம்: தொகுதி வேறுபாடு: x; கழித்தல் மூன்று; வேறுபாடு முடிவு; பகுதி நான்கு; பின்னம் முடிவு",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "f795e7fe1d273e1c59a9f854377ecdab793bc41e6e8e1186ae656e09b337d395",
+      "wavSha256": "1c899534ed82a9c5dada44514320042d3d20d2742395bf19affee4ca21191986"
+    }
+  },
+  {
+    "id": "difference-fraction-contrast",
+    "text": "வேறுபாடு: x; கழித்தல் பின்னம்: தொகுதி மூன்று; பகுதி நான்கு; பின்னம் முடிவு; வேறுபாடு முடிவு",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "df7911ff72a0afc4d5861781c4b91eea4d4b7450975cc6867e0d180fab208532",
+      "wavSha256": "69ae805fd48148e8639cb5910e78ec15a6edf133ac79c5f59c830d657bb4411b"
+    }
+  },
+  {
+    "id": "difference-fraction-part-0",
+    "text": "வேறுபாடு: x; கழித்தல் மூன்று; வேறுபாடு முடிவு",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "b6f702df7a41ff4adaab4b9885249e73eeb6f145ea4116c03d1a835051cf21ee",
+      "wavSha256": "a87536b4bc99f5fc23f77d8e852a463a724b38ef0b75a89abe358874af7e2cfe"
+    }
+  },
+  {
+    "id": "difference-fraction-part-1",
+    "text": "நான்கு",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "87d04524e56dbe6e15474771069fcf045c1178d2da300def9871900c08406603",
+      "wavSha256": "97e6cd2d0ee25fa651254f0cb2ef93a702049292125ddfb2ad5fdbab10f15152"
+    }
+  },
+  {
+    "id": "difference-fraction-feedback",
+    "text": "இலக்கு முழு வேறுபாட்டை நான்கால் வகுக்கிறது. உங்கள் உள்ளீடு மூன்றை மட்டும் நான்கால் வகுக்கிறது. சில x மதிப்புகளில் கோவைகளின் மதிப்பு அல்லது வரையறைக் களம் வேறுபடுகிறது.",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "3a01cc2e06168fb8273373960de5c30af23ee190e0e4882beffade3925543cca",
+      "wavSha256": "de42b218e1571486a039d9ea96a2e5cffc5032e0c35a800297e475e29c169ebc"
+    }
+  },
+  {
+    "id": "denominator-group-whole",
+    "text": "பின்னம்: தொகுதி ஒன்று; பகுதி கூட்டுத்தொகை: x; கூட்டல் இரண்டு; கூட்டுத்தொகை முடிவு; பின்னம் முடிவு",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "07812a6493b57cc61b5a1753c940fd60e29261a49efca419aaf1b3a50d3c585c",
+      "wavSha256": "f5e3cfc5c3af15c706f469756e42b346885b68aef3f11303d30f7aab2381d4de"
+    }
+  },
+  {
+    "id": "denominator-group-contrast",
+    "text": "கூட்டுத்தொகை: பின்னம்: தொகுதி ஒன்று; பகுதி x; பின்னம் முடிவு; கூட்டல் இரண்டு; கூட்டுத்தொகை முடிவு",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "5214d5d487df72c82f2ef8379c490537e58f16cdd1e8d49632e96b43062dcbeb",
+      "wavSha256": "3fb305e5b899147703472d63903df55d558c64c7bf5ca4b507bdcbb4c1526d26"
+    }
+  },
+  {
+    "id": "denominator-group-part-0",
+    "text": "ஒன்று",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "958162d89e6f85f40b6bff05f4f123fa7975004a95c612aaf2aadd2f73509d3e",
+      "wavSha256": "d522082676707e476fb09d0a2644154cff149d4988b26b5990fa166e69cbe71a"
+    }
+  },
+  {
+    "id": "denominator-group-part-1",
+    "text": "கூட்டுத்தொகை: x; கூட்டல் இரண்டு; கூட்டுத்தொகை முடிவு",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "c22d2004508db38759b7bcf041571683071337f2fed21a802ca2cecbedb66a61",
+      "wavSha256": "b1a84cf2438426c46ff8aff3cf5c2cf754c4c0bb00c5cbb096ca9f8d6a3e2fcf"
+    }
+  },
+  {
+    "id": "denominator-group-feedback",
+    "text": "இலக்கில் x கூட்டல் இரண்டு சேர்ந்து பகுதியில் உள்ளது. உங்கள் உள்ளீடு ஒன்றை x-ஆல் வகுத்து, பின்னத்துக்கு வெளியே இரண்டைக் கூட்டுகிறது. சில x மதிப்புகளில் கோவைகளின் மதிப்பு அல்லது வரையறைக் களம் வேறுபடுகிறது.",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "814b7c86bf81e9a6ca2aa30aadccffc060b486a3d83b649a88211e64b73312d9",
+      "wavSha256": "5012fd5991adcd6127b62aac6fcb3c62cb0e5ffd8cb9e3ce5188aa2a5b2200ac"
+    }
+  },
+  {
+    "id": "nested-fraction-whole",
+    "text": "பின்னம்: தொகுதி பின்னம்: தொகுதி x; பகுதி இரண்டு; பின்னம் முடிவு; பகுதி மூன்று; பின்னம் முடிவு",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "f0b6c5c3ef3243d5dc95b5993dbf70c1b04515330014bf2a02f15d6cc6562482",
+      "wavSha256": "9e383764913643b1deed9535f909f6ab3f5e10d2707cc08a141363435ce77f88"
+    }
+  },
+  {
+    "id": "nested-fraction-contrast",
+    "text": "பின்னம்: தொகுதி x; பகுதி பின்னம்: தொகுதி இரண்டு; பகுதி மூன்று; பின்னம் முடிவு; பின்னம் முடிவு",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "fd33aae9f47dbb10825441a600b63a08c196e054a14069453dd9e0b14c6c1809",
+      "wavSha256": "08e0104e67c81c9500427f7ca5297cc37a7e048855856d1b3843bd7a92351846"
+    }
+  },
+  {
+    "id": "nested-fraction-part-0",
+    "text": "பின்னம்: தொகுதி x; பகுதி இரண்டு; பின்னம் முடிவு",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "f93c2baf103b32d7faad1f51721a2f5841c6bc5f748f5471867f040b4b4a57e2",
+      "wavSha256": "2f7082a26b1b5c6dc87c90f90113654c205abf26519f61cf7306078d454e9175"
+    }
+  },
+  {
+    "id": "nested-fraction-part-1",
+    "text": "மூன்று",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "052c25b366fb4eaedfa4f6f7411e11abf6b54d9ee4504bad4045eac736417de4",
+      "wavSha256": "ca90466162bb43a6cafcc5f54b79b979d18973e37b21ea3acfe981e056236f2f"
+    }
+  },
+  {
+    "id": "nested-fraction-feedback",
+    "text": "இலக்கு x-ஐ இரண்டால் வகுத்து, முடிவை மூன்றால் வகுக்கிறது. உங்கள் உள்ளீடு x-ஐ மூன்றில் இரண்டு என்ற பின்னத்தால் வகுக்கிறது. சில x மதிப்புகளில் கோவைகளின் மதிப்பு அல்லது வரையறைக் களம் வேறுபடுகிறது.",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "3dab86a8c1d9de89d6ac9fa70ce5b04619b067d04cdf149fe507570ea4107cbd",
+      "wavSha256": "398d11b51bedb9e1da12cb34f39d23473362e2c9def266c48fb12510ceb90524"
+    }
+  },
+  {
+    "id": "subtract-sum-whole",
+    "text": "வேறுபாடு: x; கழித்தல் கூட்டுத்தொகை: இரண்டு; கூட்டல் ஒன்று; கூட்டுத்தொகை முடிவு; வேறுபாடு முடிவு",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "207a1d5e9dfbab51ee889a78c748e495ddeedf6e5b2015ff04ef86f515e13d64",
+      "wavSha256": "be6505b3277941f6ecbb6ce393fe57021f4bc2be77c8da3b2935539d05c4c793"
+    }
+  },
+  {
+    "id": "subtract-sum-contrast",
+    "text": "கூட்டுத்தொகை: வேறுபாடு: x; கழித்தல் இரண்டு; வேறுபாடு முடிவு; கூட்டல் ஒன்று; கூட்டுத்தொகை முடிவு",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "31118ad9c036e165cd2feab21c5dff967235def7bd9ce0088188dcee6b6a3288",
+      "wavSha256": "109f82f0e3c7ac3c96e533efd3762622cd50ef1825f29b3d924d0c1302766cbd"
+    }
+  },
+  {
+    "id": "subtract-sum-part-0",
+    "text": "x",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881",
+      "wavSha256": "133809592544c886b24355ef97d75475e6ac3620c69aa5c7ebbe4a7611967ffa"
+    }
+  },
+  {
+    "id": "subtract-sum-part-1",
+    "text": "கூட்டுத்தொகை: இரண்டு; கூட்டல் ஒன்று; கூட்டுத்தொகை முடிவு",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "e5a6a394c6219e89b5d7fefc2f462387f86f7892cc45dc5b6165444d281dac05",
+      "wavSha256": "26f852cf06bf72777e731a504fdc0bc0a170a7f38af19101d4504dcadd2078c2"
+    }
+  },
+  {
+    "id": "subtract-sum-feedback",
+    "text": "இலக்கு x-இலிருந்து இரண்டு மற்றும் ஒன்றின் முழுக் கூட்டுத்தொகையைக் கழிக்கிறது. உங்கள் உள்ளீடு x-இலிருந்து இரண்டைக் கழித்து, பிறகு ஒன்றைக் கூட்டுகிறது. சில x மதிப்புகளில் கோவைகளின் மதிப்பு அல்லது வரையறைக் களம் வேறுபடுகிறது.",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "c3731f9e75851e98396900c61200c680d4d45511a97689e7a1ab3b9887366f38",
+      "wavSha256": "b836d399f0a00d3aa610d75759a945a4ccea3505e80efb30876fbedcf53cd219"
+    }
+  },
+  {
+    "id": "subtract-difference-whole",
+    "text": "வேறுபாடு: x; கழித்தல் வேறுபாடு: இரண்டு; கழித்தல் ஒன்று; வேறுபாடு முடிவு; வேறுபாடு முடிவு",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "15d78f1b0a3a1d20ddde56acbcc108b6a85ce57f826998e3078a59d7616722c4",
+      "wavSha256": "086fd57fc975864829c400f689b5dd04b5a0ac1266a91b7e56d744f7ef868496"
+    }
+  },
+  {
+    "id": "subtract-difference-contrast",
+    "text": "வேறுபாடு: வேறுபாடு: x; கழித்தல் இரண்டு; வேறுபாடு முடிவு; கழித்தல் ஒன்று; வேறுபாடு முடிவு",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "d97258da82101c0483eb7c1750e46067066cf43e4bbc235cb3fbe9d44f419eea",
+      "wavSha256": "885437db2f97b4429834d5af7cdc07d2545cb8cb3123a23ad8a56b9e356bc9ee"
+    }
+  },
+  {
+    "id": "subtract-difference-part-1",
+    "text": "வேறுபாடு: இரண்டு; கழித்தல் ஒன்று; வேறுபாடு முடிவு",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "57aead83666d06a92960eaa8f491abcd076e93891b41088d9d4450d90c7030d0",
+      "wavSha256": "8545ad62f1559a2f09d4f384c6f6a786fae03d14605c3ba4dfa386f3406a917f"
+    }
+  },
+  {
+    "id": "subtract-difference-feedback",
+    "text": "இலக்கு x-இலிருந்து இரண்டுக்கும் ஒன்றுக்கும் உள்ள வேறுபாட்டைக் கழிக்கிறது. உங்கள் உள்ளீடு x-இலிருந்து இரண்டைக் கழித்து, மீண்டும் ஒன்றைக் கழிக்கிறது. சில x மதிப்புகளில் கோவைகளின் மதிப்பு அல்லது வரையறைக் களம் வேறுபடுகிறது.",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "5aa9d93a7549144762973a39b743fde1ecef2863e656ea5a0d38b5f71c844283",
+      "wavSha256": "b137d4710056c1480ef3b366000836508e731d8ec51cdcb6f6f4e4bfced9974f"
+    }
+  },
+  {
+    "id": "sum-power-whole",
+    "text": "அடுக்கு: அடிமானம் கூட்டுத்தொகை: x; கூட்டல் ஒன்று; கூட்டுத்தொகை முடிவு; அடுக்கெண் இரண்டு; அடுக்கு முடிவு",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "d2817bb71705a8177a27c978cf8d488fbef5b075779c5e1e971a9662238efe22",
+      "wavSha256": "e6ca58c5a3592ebc78e7d6d2987b9af7af6ba9c78c0ed7457adf71fd361feba3"
+    }
+  },
+  {
+    "id": "sum-power-contrast",
+    "text": "கூட்டுத்தொகை: x; கூட்டல் அடுக்கு: அடிமானம் ஒன்று; அடுக்கெண் இரண்டு; அடுக்கு முடிவு; கூட்டுத்தொகை முடிவு",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "ef0616392129aeae69516ef62de8ec547f85efc743646d1f3e329fec80af8244",
+      "wavSha256": "caa55a75c8b8822b9e85a2144febcfa35c55180b43008ede46f0a4a0616b2d91"
+    }
+  },
+  {
+    "id": "sum-power-feedback",
+    "text": "இலக்கு x மற்றும் ஒன்றின் முழுக் கூட்டுத்தொகையை வர்க்கமாக்குகிறது. உங்கள் உள்ளீடு ஒன்றை மட்டும் வர்க்கமாக்கி x-ஐக் கூட்டுகிறது. சில x மதிப்புகளில் கோவைகளின் மதிப்பு அல்லது வரையறைக் களம் வேறுபடுகிறது.",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "8fff1866c85d28b9fddd9394950efa4736a14bf3e85a86eece431f301493f248",
+      "wavSha256": "9d9b9d6651bd94ce2ba29f78b07d34fad7f76c9f561cb14332c03775c62deb44"
+    }
+  },
+  {
+    "id": "power-then-add-whole",
+    "text": "கூட்டுத்தொகை: அடுக்கு: அடிமானம் x; அடுக்கெண் இரண்டு; அடுக்கு முடிவு; கூட்டல் ஒன்று; கூட்டுத்தொகை முடிவு",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "17c78744ac358866d882dd6be2775bded9a85e00d68a75061d361c4dcdd6bf21",
+      "wavSha256": "907d602007b19d01331ace5c9864fb3ef214c7b5315c5b22ffdc0cfdaa336661"
+    }
+  },
+  {
+    "id": "power-then-add-part-0",
+    "text": "அடுக்கு: அடிமானம் x; அடுக்கெண் இரண்டு; அடுக்கு முடிவு",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "049ba388fcdece25f1415c4528743645339ba70f287affb23cde1e3853cd441a",
+      "wavSha256": "cc14ab1130a6665ef55e40098531cbbc6c63891b91ae820a2bbab4fae4080795"
+    }
+  },
+  {
+    "id": "power-then-add-feedback",
+    "text": "இலக்கு x-ஐ மட்டும் வர்க்கமாக்கிப் பிறகு ஒன்றைக் கூட்டுகிறது. உங்கள் உள்ளீடு x மற்றும் ஒன்றின் முழுக் கூட்டுத்தொகையை வர்க்கமாக்குகிறது. சில x மதிப்புகளில் கோவைகளின் மதிப்பு அல்லது வரையறைக் களம் வேறுபடுகிறது.",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "4d9a5fa504fffca66ab69f8ee0b1c58f12b1ea05253310f5366e8d8eada0b245",
+      "wavSha256": "ec594ed1c79813af245c2c545e248dda272d4701e127191ba9a6b209ba75170e"
+    }
+  },
+  {
+    "id": "fraction-power-whole",
+    "text": "அடுக்கு: அடிமானம் பின்னம்: தொகுதி x; பகுதி இரண்டு; பின்னம் முடிவு; அடுக்கெண் இரண்டு; அடுக்கு முடிவு",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "88c86a4696db0db6ce7f5173d6fc7b01eb772cd6dbacf24324dfb4678b214b95",
+      "wavSha256": "a656d0e7d9add89d64a772b484313de63e41ad5155448bb9320063a23c06e7d6"
+    }
+  },
+  {
+    "id": "fraction-power-contrast",
+    "text": "பின்னம்: தொகுதி x; பகுதி அடுக்கு: அடிமானம் இரண்டு; அடுக்கெண் இரண்டு; அடுக்கு முடிவு; பின்னம் முடிவு",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "c4905ef181ce306d01103a0e1af8bc7ae2338f95cceedc743830d946abd74793",
+      "wavSha256": "dba29ba7dbca16af5914c1801a51af3dac0d93c6707b6334ea3702f7b67fcc12"
+    }
+  },
+  {
+    "id": "fraction-power-feedback",
+    "text": "இலக்கு x வகுத்தல் இரண்டு என்ற முழுப் பின்னத்தை வர்க்கமாக்குகிறது. உங்கள் உள்ளீடு பகுதியான இரண்டை மட்டும் வர்க்கமாக்குகிறது. சில x மதிப்புகளில் கோவைகளின் மதிப்பு அல்லது வரையறைக் களம் வேறுபடுகிறது.",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "1db4a3c94c2c4038581a2aac20372ed72c02a57a8f765996b8faac382d1cc2a5",
+      "wavSha256": "cc9d378cdc7e4e01f68591e032259ca48fec608b167dd34b672f7a82f3198c53"
+    }
+  },
+  {
+    "id": "denominator-power-whole",
+    "text": "பின்னம்: தொகுதி ஒன்று; பகுதி கூட்டுத்தொகை: அடுக்கு: அடிமானம் x; அடுக்கெண் இரண்டு; அடுக்கு முடிவு; கூட்டல் ஒன்று; கூட்டுத்தொகை முடிவு; பின்னம் முடிவு",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "a4054081ff9531a0c41713e1f9bc610421784617b5c0423293aa34faf62f9911",
+      "wavSha256": "5ed0a88c2b7903b32f64d215a4afc3c4bfd8ece4c2550cac746a11d027593686"
+    }
+  },
+  {
+    "id": "denominator-power-contrast",
+    "text": "பின்னம்: தொகுதி ஒன்று; பகுதி அடுக்கு: அடிமானம் கூட்டுத்தொகை: x; கூட்டல் ஒன்று; கூட்டுத்தொகை முடிவு; அடுக்கெண் இரண்டு; அடுக்கு முடிவு; பின்னம் முடிவு",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "9e882f8b01897a236c7efd865475d5cbc137b348012fa04b73a0a715bfe16a41",
+      "wavSha256": "2c035f7c46f6b1a998187193eb58de3af73eab4a83e9b27ee0ae25eac58ce580"
+    }
+  },
+  {
+    "id": "denominator-power-feedback",
+    "text": "இலக்கின் பகுதியில் x மட்டும் வர்க்கமாக்கப்பட்டு ஒன்று கூட்டப்படுகிறது. உங்கள் உள்ளீட்டின் பகுதியில் x மற்றும் ஒன்றின் முழுக் கூட்டுத்தொகை வர்க்கமாக்கப்படுகிறது. சில x மதிப்புகளில் கோவைகளின் மதிப்பு அல்லது வரையறைக் களம் வேறுபடுகிறது.",
+    "textReview": "pending",
+    "audioAvailability": "bundled-synthesized",
+    "pronunciationReview": "pending",
+    "generator": {
+      "package": "@echogarden/espeak-ng-emscripten",
+      "version": "0.3.5",
+      "voice": "dra/ta",
+      "rate": 145,
+      "sampleRate": 22050,
+      "sourceTextSha256": "873ea160f49fb2b0f0e8ac0f8e23d62051d089ef8268f322b691ed25c8c3a431",
+      "wavSha256": "03d1dc8275149aeeab31987e04628025d7e3240694e1c8ed3189af1ec7968cff"
+    }
+  }
+]

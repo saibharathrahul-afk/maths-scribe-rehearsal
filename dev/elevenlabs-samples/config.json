@@ -1,0 +1,17 @@
+{
+  "model": "eleven_v3",
+  "outputFormat": "mp3_44100_128",
+  "femaleVoiceIds": {
+    "en-IN": null,
+    "kn-IN": null,
+    "ta-IN": null,
+    "te-IN": null,
+    "ml-IN": null
+  },
+  "voiceIds": {
+    "kn-IN": "JBFqnCBsd6RMkjVDRZzb",
+    "ta-IN": "JBFqnCBsd6RMkjVDRZzb",
+    "te-IN": "JBFqnCBsd6RMkjVDRZzb",
+    "ml-IN": "JBFqnCBsd6RMkjVDRZzb"
+  }
+}

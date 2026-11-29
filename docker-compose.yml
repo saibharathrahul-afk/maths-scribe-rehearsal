@@ -1,0 +1,29 @@
+services:
+  help:
+    build:
+      context: .
+      dockerfile: server/Dockerfile
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    environment:
+      SAATHI_ADAPTER_URL: ${SAATHI_ADAPTER_URL:-}
+      SAATHI_ADAPTER_KEY: ${SAATHI_ADAPTER_KEY:-}
+  web:
+    build: .
+    depends_on: [help]
+    ports:
+      - "127.0.0.1:8080:8080"
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:8080/"]
+      interval: 30s
+      timeout: 3s
+      retries: 3
+      start_period: 5s

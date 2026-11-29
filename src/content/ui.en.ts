@@ -1,0 +1,220 @@
+// English presentation content. Planned languages must supply an equivalent pack.
+export const copy = {
+  languageLabel: "Language",
+  voiceLabel: "Voice",
+  currentVoice: "Current voice (default)",
+  maleVoice: "Male",
+  femaleVoice: "Female",
+  femalePending: "Female recordings are pending generation and approval. Choose Current voice to keep practising.",
+  maleUnavailable: "No male recording is available for English. Current voice uses the existing Zira recordings.",
+  voicePartial: "Only approved recordings for the selected voice can play. Some messages may be unavailable.",
+  femaleMissing: "No approved female recording matches this message and language. Choose Current voice or read the text. Female recordings remain pending.",
+  maleMissing: "No male recording matches this message and language. Choose Current voice or read the text.",
+  play: "Play",
+  readerAudioHint: "App audio is off in Screen reader first mode. Choose App audio to use Play controls.",
+  exerciseChoice: "Practice exercise",
+  nextExercise: "Next exercise",
+  base: "Base",
+  exponent: "Exponent",
+  leftTerm: "Left term",
+  rightTerm: "Right term",
+  textStatus: "Text: draft complete; language review pending.",
+  audioStatus:
+    "Audio: bundled English practice clips; other readbacks need a local voice.",
+  regionalAudioStatus:
+    "Audio: bundled synthetic practice clips; other readbacks need a local voice.",
+  pronunciationStatus: "Pronunciation review: pending.",
+  reviewAcknowledgement: "I understand this is unreviewed draft content.",
+  draftWarning:
+    "All five text packs are drafts. Review wording and pronunciation with a native speaker before relying on them.",
+  blockedRecording: "Finish or cancel recording before playing audio.",
+  voiceAvailable: "A matching local voice is available on this device.",
+  voiceUnavailable:
+    "Bundled practice audio is available. No matching local voice is installed for other readbacks; text remains available.",
+  exerciseOption: (number: number) => `Exercise ${number} of 10`,
+  welcome: "Welcome",
+  together: "Together",
+  scribe: "Scribe",
+  handoff: "Handoff",
+  student: "Student",
+  skipToPractice: "Skip to practice",
+  m: "m",
+  mathsScribe: "Maths Scribe",
+  rEHEARSAL: "REHEARSAL",
+  english: "English ",
+  available: "· draft",
+  stopAudio: "Stop audio",
+  endSession: "End session",
+  audioMode: "Audio mode",
+  appAudio: "App audio",
+  screenReaderFirst: "Screen reader first",
+  practiceProgress: "Practice progress",
+  explore: "Explore",
+  record: "Record",
+  feedback: "Feedback",
+  builtForASharedUnderstanding: "Built for a shared understanding",
+  makeYourselfComfortable: "Make yourself comfortable",
+  oneStudentOneHumanScribeAQuietMomentTo:
+    "One student. One human scribe. A quiet moment to practise together.",
+  practiceLanguage: "Practice language",
+  available2: "Draft text",
+  planned: "Planned",
+  englishTextAndOnDeviceAudioForThisMilestone:
+    "Choose a practice language. Text, audio availability and pronunciation review are tracked separately.",
+  beginPrivatePractice: "Begin private practice",
+  explorePrivatelyDescribeYourExpressionThenPassTheDevice:
+    "Explore privately, describe your expression, then pass the device to your human scribe.",
+  previewAudio: "Preview audio",
+  noKeysNoAccountYourRecordingsStayInThis:
+    "No keys. No account. Your recordings stay in this tab.",
+  yourRecordingIsReady: "Your recording is ready",
+  passTheDeviceToYourScribeThePrivateExpression:
+    "Pass the device to your scribe. The private expression is now hidden.",
+  iAmTheScribe: "I am the scribe",
+  passBackToTheStudent: "Pass back to the student",
+  yourEntryAndOriginalRecordingAreKeptLetThe:
+    "Your entry and original recording are kept. Let the student answer your question.",
+  iAmTheStudent: "I am the student",
+  aMomentToClarify: "A moment to clarify",
+  yourScribeHasAQuestion: "Your scribe has a question",
+  listenToTheQuestion: "Listen to the question",
+  explorePrivatelyAgain: "Explore privately again",
+  returnWithoutAReply: "Return without a reply",
+  passBackToYourScribe: "Pass back to your scribe",
+  yourOriginalRecordingAndTheScribesEntryAreReady:
+    "Your original recording and the scribe’s entry are ready to continue.",
+  oneLastListen: "One last listen",
+  isThisTheExpressionYouIntended: "Is this the expression you intended?",
+  reviewTheMeaningOfYourEntryBeforeComparing:
+    "Review the meaning of your entry before comparing.",
+  yourConfirmedPreview: "Your confirmed preview",
+  listenToMyEntry: "Listen to my entry",
+  confirmingWillRevealTheTargetAndFeedbackToBoth:
+    "Confirming will reveal the target and feedback to both of you.",
+  weCouldntFinishTheCheckTryAgainOrEdit:
+    "We couldn’t finish the check. Try again or edit your entry.",
+  checkingTheExpression: "Checking the expression…",
+  confirmAndCompare: "Confirm and compare",
+  editEntry: "Edit entry",
+  aFreshStartTogether: "A fresh start, together",
+  passBackToTheStudentThePreviousEntryAnd:
+    "Pass back to the student. The previous entry and recordings have been cleared.",
+  imReadyToExplorePrivately: "I’m ready to explore privately",
+  mathsScribeRehearsal: "Maths Scribe Rehearsal ",
+  madeForPracticeAtYourPace: "Made for practice, at your pace.",
+  endThisPracticeSession: "End this practice session?",
+  yourRecordingRepliesAndEntryWillBeCleared:
+    "Your recording, replies and entry will be cleared.",
+  keepPractising: "Keep practising",
+  clearAndEndSession: "Clear and end session",
+  aMomentToSwitch: "A moment to switch",
+  wholeExpression: "Whole expression",
+  numerator: "Numerator",
+  denominator: "Denominator",
+  privateExpressionExplorer: "Private expression explorer",
+  explorePrivately: "Explore privately",
+  studentOnly: "Student only",
+  useHeadphonesBeforeListeningToYourPracticeExpressionThe:
+    "Use headphones before listening to your practice expression. The target will be hidden before you hand over the device.",
+  imReadyForPrivateListening: "I’m ready for private listening",
+  listenToTheWholeExpressionOrTakeItOne:
+    "Listen to the whole expression, or take it one part at a time.",
+  expressionParts: "Expression parts",
+  listenTo: "Listen to ",
+  hideVisualExpression: "Hide visual expression",
+  showExpressionVisually: "Show expression visually",
+  aMomentForYou: "A moment for you",
+  privatePracticeAudioStaysInThisTabNoAccount:
+    "Private practice · Audio stays in this tab · No account needed",
+  aMomentToUnderstand: "A moment to understand",
+  listenToYourStudent: "Listen to your student",
+  studentsOriginalRecording: "Student’s original recording",
+  askForClarification: "Ask for clarification",
+  youveUsedThreeRepliesKeepEditingOrStartA:
+    "You’ve used three replies. Keep editing, or start a fresh attempt. A fresh attempt clears the recordings and entry.",
+  startAFreshAttempt: "Start a fresh attempt",
+  whatWouldYouLikeTheStudentToClarify:
+    "What would you like the student to clarify?",
+  yourEntryWillBeKeptWhileTheStudentRecords:
+    "Your entry will be kept while the student records a reply.",
+  passToStudent: "Pass to student",
+  listenForTheBoundaries: "Listen for the boundaries.",
+  whichTermsBelongTogetherWhatIsAboveAndBelow:
+    "Which terms belong together? What is above and below the fraction bar?",
+  yourEntry: "Your entry",
+  enterOnlyWhatYouUnderstoodFromTheRecording:
+    "Enter only what you understood from the recording.",
+  checkYourEntry: "Check your entry",
+  returnToExpression: "Return to expression",
+  expression: "Expression",
+  useNumbersXAndParenthesesPowersMustBeWhole:
+    "Use numbers, x, +, -, /, ^ and parentheses. Powers must be whole numbers from 0 to 9.",
+  whatYourEntryMeans: "What your entry means",
+  finishYourEntryToSeeItsMeaningReviewWill:
+    "Finish your entry to see its meaning. Review will explain any syntax errors.",
+  yourEntryIsEmptyListenThenEnterWhatYou:
+    "Your entry is empty. Listen, then enter what you understood.",
+  reviewMyEntry: "Review my entry",
+  aMomentToLearnTogether: "A moment to learn together",
+  youCapturedTheExpression: "You captured the expression.",
+  theExpressionsDifferInGrouping: "The expressions differ in grouping",
+  theWrittenStructureChanged: "The written structure changed",
+  aClearDescriptionASharedUnderstanding:
+    "A clear description. A shared understanding.",
+  listenToTheExplanationThenTryAgainTogether:
+    "Listen to the explanation, then try again together.",
+  structureMatches: "Structure matches",
+  whatChanged: "What changed",
+  listenToFeedback: "Listen to feedback",
+  target: "Target",
+  confirmedScribeEntry: "Confirmed scribe entry",
+  mathematicalRelationship: "Mathematical relationship",
+  theValueIsTheSameButThisPracticeAsks:
+    "The value is the same, but this practice asks you to capture the original written structure.",
+  exploreANumericalExample: "Explore a numerical example",
+  tryTheSameExpressionAgain: "Try the same expression again",
+  aDifferenceIsAChanceToClarifyItDoesnt:
+    "A difference is a chance to clarify. It doesn’t tell us who caused it.",
+  clarificationRecording: "Clarification recording",
+  yourRecording: "Your recording",
+  recordYourReply: "Record your reply",
+  noRecordingYet: "No recording yet. ",
+  answerYourScribesQuestionWhenYoureReady:
+    "Answer your scribe’s question when you’re ready.",
+  describeTheExpressionWhenYouFeelReady:
+    "Describe the expression when you feel ready.",
+  record2: "Record ",
+  myReply: "my reply",
+  myDescription: "my description",
+  allowMicrophoneAccessInYourBrowserToStart:
+    "Allow microphone access in your browser to start.",
+  cancelMicrophoneRequest: "Cancel microphone request",
+  recording: "Recording",
+  yourRecordingWillFinishAtTwoMinutesYouCan:
+    "Your recording will finish at two minutes. You can stop when you’re ready.",
+  stopRecording: "Stop recording",
+  cancelRecording: "Cancel recording",
+  preparingYourRecording: "Preparing your recording…",
+  recordingReady: "Recording ready",
+  recordingWasInterruptedReviewItOrRecordAgain:
+    "Recording was interrupted. Review it or record again.",
+  yourClarificationReply: "Your clarification reply",
+  yourOriginalRecording: "Your original recording",
+  sendReplyBackToScribe: "Send reply back to scribe",
+  readyForMyScribe: "Ready for my scribe",
+  deleteAndRecordAgain: "Delete and record again",
+  tryMicrophoneAgain: "Try microphone again",
+  secondsStaysOnThisDevice: " seconds · stays on this device",
+  thisRecordingCouldNotPlayTryReplayingItOr:
+    "This recording could not play. Try replaying it or ask for clarification.",
+  loadingEnglishAudio: "Loading English audio…",
+  playingEnglishAudioUseStopAudioAtAnyTime:
+    "Playing English audio. Use Stop audio at any time.",
+  audioCouldNotPlayReadTheTextOrTry:
+    "Audio could not play. Read the text or try Listen again.",
+  noLocalEnglishVoiceIsAvailableYetYouCan:
+    "No local English voice is available yet. You can use the text with your screen reader, enable an on-device English voice, then try Listen again.",
+  round: (attempt: number) => ` · Round ${attempt}`,
+  replyLabel: (index: number) => `Clarification reply ${index}`,
+  recordedSeconds: (elapsed: number) => `${elapsed} seconds recorded`,
+};

@@ -1,0 +1,41 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import { pathToFileURL } from 'node:url';
+import { findCached, fingerprint, planKannada, cacheRoots } from '../scripts/lib/elevenlabs-cache.mjs';
+import { hash } from '../scripts/lib/audio-generation.mjs';
+import { generate } from '../scripts/generate-elevenlabs-samples.mjs';
+
+test('cache binds complete text/model/language/voice/format and audio hashes', async t => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'kannada-cache-'));
+  t.after(() => fs.rmSync(dir, { recursive: true, force: true }));
+  const output = pathToFileURL(`${dir}${path.sep}`);
+  const row = { id: 'sample', text: 'ಪರೀಕ್ಷೆ', model: 'eleven_v3', locale: 'kn-IN', speaker: 'JBFqnCBsd6RMkjVDRZzb', outputFormat: 'mp3_44100_128' };
+  const audio = Buffer.concat([Buffer.from('ID3'), Buffer.alloc(200)]);
+  await generate({ rows: [row], output, key: 'fake-key', log() {}, fetchImpl: async () => new Response(audio, { headers: { 'content-type': 'audio/mpeg' } }) });
+  assert.equal(findCached(row, [output]).id, row.id);
+  const nested = new URL('nested/', output);
+  fs.mkdirSync(nested);
+  fs.copyFileSync(new URL('sample.mp3', output), new URL('sample.mp3', nested));
+  fs.copyFileSync(new URL('provenance.json', output), new URL('provenance.json', nested));
+  assert.equal(cacheRoots(output).length, 2);
+  assert.equal(findCached(row, cacheRoots(nested)).id, row.id);
+  for (const [field, value] of Object.entries({ text: `${row.text}.`, model: 'other', locale: 'ta-IN', speaker: 'different', outputFormat: 'other' })) assert.equal(findCached({ ...row, [field]: value }, [output]), null);
+  assert.equal(findCached({ ...row, id: 'different-id' }, [output]).id, row.id);
+  assert.equal(planKannada([row, { ...row, text: 'other' }], [output]).filter(item => !item.cached).length, 1);
+  fs.writeFileSync(new URL('sample.mp3', output), 'corrupt');
+  assert.equal(findCached(row, [output]), null);
+  assert.notEqual(fingerprint(row), fingerprint({ ...row, text: `${row.text} More complete feedback.` }));
+});
+test('approved sample mismatch cannot satisfy longer complete feedback', () => {
+  const root = new URL('../dev/elevenlabs-samples/generated/', import.meta.url);
+  const file = new URL('provenance.json', root);
+  if (!fs.existsSync(file)) return;
+  const entry = JSON.parse(fs.readFileSync(file, 'utf8'))['elevenlabs-kn-IN-mismatch'];
+  const row = { text: entry.request.text, model: entry.request.model_id, locale: 'kn-IN', speaker: entry.voiceId, outputFormat: entry.outputFormat };
+  assert.ok(findCached(row, [root]));
+  assert.equal(findCached({ ...row, text: `${row.text} Additional mathematical result.` }, [root]), null);
+  assert.equal(hash(row.text), entry.sourceTextSha256);
+});

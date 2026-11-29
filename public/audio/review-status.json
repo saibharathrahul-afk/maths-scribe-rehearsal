@@ -1,0 +1,42 @@
+{
+  "en-IN": {
+    "text": "draft-complete",
+    "textReview": "pending",
+    "audio": "bundled-synthetic-core; local-voice-for-other-text",
+    "audioReview": "pending",
+    "pronunciationReview": "pending",
+    "reviewer": null
+  },
+  "kn-IN": {
+    "text": "draft-complete",
+    "textReview": "pending",
+    "audio": "bundled-synthetic-core; local-voice-for-other-text",
+    "audioReview": "pending",
+    "pronunciationReview": "pending",
+    "reviewer": null
+  },
+  "ta-IN": {
+    "text": "draft-complete",
+    "textReview": "pending",
+    "audio": "bundled-synthetic-core; local-voice-for-other-text",
+    "audioReview": "pending",
+    "pronunciationReview": "pending",
+    "reviewer": null
+  },
+  "te-IN": {
+    "text": "draft-complete",
+    "textReview": "pending",
+    "audio": "bundled-synthetic-core; local-voice-for-other-text",
+    "audioReview": "pending",
+    "pronunciationReview": "pending",
+    "reviewer": null
+  },
+  "ml-IN": {
+    "text": "draft-complete",
+    "textReview": "pending",
+    "audio": "bundled-synthetic-core; local-voice-for-other-text",
+    "audioReview": "pending",
+    "pronunciationReview": "pending",
+    "reviewer": null
+  }
+}

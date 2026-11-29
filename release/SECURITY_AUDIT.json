@@ -1,0 +1,11 @@
+{
+  "scannedFiles": 221,
+  "localSecretFilesExcluded": true,
+  "findings": [],
+  "audioFiles": 0,
+  "excludedBundledAudio": 258,
+  "unexpectedMedia": [],
+  "historyCommitsAtScan": 0,
+  "limits": "Pattern/exact-known-value scan, not a guarantee. Before the initial commit there is no history to inspect. Local bundled audio is inventoried separately and excluded from the code-only commit under the owner rights hold.",
+  "audio": []
+}

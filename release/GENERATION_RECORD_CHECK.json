@@ -1,0 +1,22 @@
+{
+  "caches": [
+    {
+      "file": "dev/elevenlabs-samples/generated/provenance.json",
+      "recordCount": 12,
+      "planOrEntitlementFields": [],
+      "models": [
+        "eleven_v3"
+      ]
+    },
+    {
+      "file": "dev/elevenlabs-samples/generated/kannada/provenance.json",
+      "recordCount": 43,
+      "planOrEntitlementFields": [],
+      "models": [
+        "eleven_v3"
+      ]
+    }
+  ],
+  "runtime": 43,
+  "planEvidenceFound": false
+}

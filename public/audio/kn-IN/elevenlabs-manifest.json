@@ -1,0 +1,1395 @@
+[
+  {
+    "id": "preview",
+    "text": "ಖಾಸಗಿಯಾಗಿ ಅನ್ವೇಷಿಸಿ, ಗಣಿತ ಅಭಿವ್ಯಕ್ತಿಯನ್ನು ವಿವರಿಸಿ, ನಂತರ ಸಾಧನವನ್ನು ಬರಹ ಸಹಾಯಕರಿಗೆ ನೀಡಿ.",
+    "file": "elevenlabs/preview.mp3",
+    "audioAvailability": "bundled-synthesized",
+    "textReview": "pending",
+    "pronunciationReview": "pending",
+    "listeningReview": "pending",
+    "voiceQualityReview": "approved-by-user-for-this-sample",
+    "sampleApproval": {
+      "reviewedOn": "2026-11-27",
+      "scope": "Voice quality of these three exact recordings only; no blanket text, pronunciation, mathematical meaning or remaining-clip listening approval.",
+      "reviewer": "user"
+    },
+    "redistributionReview": "pending-account-terms",
+    "uses": [
+      "App: instruction preview"
+    ],
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T10:50:48.299Z",
+      "sourceTextSha256": "3a8a752bde11a02863b1de4dc4f307ef701e422e4df253b5159aa6435e4abfaf",
+      "audioSha256": "a2d994ed41b1a6388552bdc4e537cef686c83219f4b6c73135b50940b0b08cd9",
+      "reusedFrom": "elevenlabs-kn-IN-instruction"
+    },
+    "validation": {
+      "seconds": 7.52,
+      "sampleRate": 44100,
+      "rms": 0.11785390186345514,
+      "decoded": true,
+      "completeHttpResponse": true
+    }
+  },
+  {
+    "id": "match",
+    "text": "ನಿಮ್ಮ ನಮೂದು ಗುರಿಗೆ ಹೊಂದುತ್ತದೆ. ಅಭಿವ್ಯಕ್ತಿಗಳು ಒಂದೇ ವ್ಯಾಖ್ಯಾನ ಕ್ಷೇತ್ರದಲ್ಲಿ ಒಂದೇ ಗಣಿತ ಮೌಲ್ಯ ಹೊಂದಿವೆ.",
+    "file": "elevenlabs/match.mp3",
+    "audioAvailability": "bundled-synthesized",
+    "textReview": "pending",
+    "pronunciationReview": "pending",
+    "listeningReview": "pending",
+    "voiceQualityReview": "pending",
+    "sampleApproval": null,
+    "redistributionReview": "pending-account-terms",
+    "uses": [
+      "FeedbackScreen: complete success feedback"
+    ],
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:01:42.004Z",
+      "sourceTextSha256": "30cd7c1687c190a041b0ce0c0e0bc43c4781b655fe15ef10d455614dc015e7d3",
+      "audioSha256": "bf4699dbd5f5ada333fc858b8fcf4dbb63da2abdc2325bdd79a718b87a83010e",
+      "reusedFrom": null
+    },
+    "validation": {
+      "seconds": 6.72,
+      "sampleRate": 44100,
+      "rms": 0.12276835549047714,
+      "decoded": true,
+      "completeHttpResponse": true
+    }
+  },
+  {
+    "id": "sum-fraction-whole",
+    "text": "ಭಿನ್ನರಾಶಿ: ಅಂಶ ಮೊತ್ತ: x; ಕೂಡಿಸಿ ಒಂದು; ಮೊತ್ತ ಮುಗಿಯಿತು; ಛೇದ ಎರಡು; ಭಿನ್ನರಾಶಿ ಮುಗಿಯಿತು",
+    "file": "elevenlabs/sum-fraction-whole.mp3",
+    "audioAvailability": "bundled-synthesized",
+    "textReview": "pending",
+    "pronunciationReview": "pending",
+    "listeningReview": "pending",
+    "voiceQualityReview": "approved-by-user-for-this-sample",
+    "sampleApproval": {
+      "reviewedOn": "2026-11-27",
+      "scope": "Voice quality of these three exact recordings only; no blanket text, pronunciation, mathematical meaning or remaining-clip listening approval.",
+      "reviewer": "user"
+    },
+    "redistributionReview": "pending-account-terms",
+    "uses": [
+      "PrivateExplorer: sum-fraction whole question; matching entry/confirmed readback"
+    ],
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T10:50:51.510Z",
+      "sourceTextSha256": "07befc75c856ce50232d0a93723a6c2e9480b5ce29c3e5886c06020ac3ddb654",
+      "audioSha256": "f61562f4de25bcb5f7324d3149b4082270bd3ce4eac917d8f489efe0d778a58b",
+      "reusedFrom": "elevenlabs-kn-IN-question"
+    },
+    "validation": {
+      "seconds": 8.72,
+      "sampleRate": 44100,
+      "rms": 0.10088626083321406,
+      "decoded": true,
+      "completeHttpResponse": true
+    }
+  },
+  {
+    "id": "sum-fraction-contrast",
+    "text": "ಮೊತ್ತ: x; ಕೂಡಿಸಿ ಭಿನ್ನರಾಶಿ: ಅಂಶ ಒಂದು; ಛೇದ ಎರಡು; ಭಿನ್ನರಾಶಿ ಮುಗಿಯಿತು; ಮೊತ್ತ ಮುಗಿಯಿತು",
+    "file": "elevenlabs/sum-fraction-contrast.mp3",
+    "audioAvailability": "bundled-synthesized",
+    "textReview": "pending",
+    "pronunciationReview": "pending",
+    "listeningReview": "pending",
+    "voiceQualityReview": "pending",
+    "sampleApproval": null,
+    "redistributionReview": "pending-account-terms",
+    "uses": [
+      "ScribeScreen/App: sum-fraction canonical contrast entry/confirmed readback"
+    ],
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:01:46.246Z",
+      "sourceTextSha256": "97c791aa0a7d1d04125e5e8d0b0f09ae4d0fd32ffa5c0c09ffc180cdb8b62c6e",
+      "audioSha256": "2825d2fbc5bcc11c643e1ca9c4d2e4856649af6cc7b56ed887e8d8d6d99c7a0b",
+      "reusedFrom": null
+    },
+    "validation": {
+      "seconds": 9.36,
+      "sampleRate": 44100,
+      "rms": 0.10557644314287908,
+      "decoded": true,
+      "completeHttpResponse": true
+    }
+  },
+  {
+    "id": "sum-fraction-part-0",
+    "text": "ಮೊತ್ತ: x; ಕೂಡಿಸಿ ಒಂದು; ಮೊತ್ತ ಮುಗಿಯಿತು",
+    "file": "elevenlabs/sum-fraction-part-0.mp3",
+    "audioAvailability": "bundled-synthesized",
+    "textReview": "pending",
+    "pronunciationReview": "pending",
+    "listeningReview": "pending",
+    "voiceQualityReview": "pending",
+    "sampleApproval": null,
+    "redistributionReview": "pending-account-terms",
+    "uses": [
+      "PrivateExplorer: sum-fraction part 1",
+      "PrivateExplorer: sum-power part 1"
+    ],
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:01:48.589Z",
+      "sourceTextSha256": "b580680d8f69b1a6dfc44d6d0c58c12762b4d80a3a1435bb170d00000f73a9c5",
+      "audioSha256": "2fda8107f602077af80101cfe509dbde329fe4e6041d1cf585a6db7f434ded18",
+      "reusedFrom": null
+    },
+    "validation": {
+      "seconds": 4.4,
+      "sampleRate": 44100,
+      "rms": 0.09015303162579531,
+      "decoded": true,
+      "completeHttpResponse": true
+    }
+  },
+  {
+    "id": "sum-fraction-part-1",
+    "text": "ಎರಡು",
+    "file": "elevenlabs/sum-fraction-part-1.mp3",
+    "audioAvailability": "bundled-synthesized",
+    "textReview": "pending",
+    "pronunciationReview": "pending",
+    "listeningReview": "pending",
+    "voiceQualityReview": "pending",
+    "sampleApproval": null,
+    "redistributionReview": "pending-account-terms",
+    "uses": [
+      "PrivateExplorer: sum-fraction part 2",
+      "PrivateExplorer: sum-power part 2",
+      "PrivateExplorer: fraction-power part 2"
+    ],
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:01:49.481Z",
+      "sourceTextSha256": "06990f4c72a6a0318edb2452fa00eec6069fbd85fe33d69b0b61cd61c7063364",
+      "audioSha256": "75384a8301cad17f2bd7024413352ccdff829574a690e859ff23037fdfbd97c7",
+      "reusedFrom": null
+    },
+    "validation": {
+      "seconds": 0.64,
+      "sampleRate": 44100,
+      "rms": 0.10927359031172909,
+      "decoded": true,
+      "completeHttpResponse": true
+    }
+  },
+  {
+    "id": "sum-fraction-feedback",
+    "text": "ಗುರಿ ಸಂಪೂರ್ಣ ಮೊತ್ತವನ್ನು ಎರಡರಿಂದ ಭಾಗಿಸುತ್ತದೆ. ನಿಮ್ಮ ನಮೂದು ಒಂದನ್ನು ಮಾತ್ರ ಎರಡರಿಂದ ಭಾಗಿಸುತ್ತದೆ. ಕೆಲವು x ಮೌಲ್ಯಗಳಲ್ಲಿ ಅಭಿವ್ಯಕ್ತಿಗಳ ಮೌಲ್ಯ ಅಥವಾ ವ್ಯಾಖ್ಯಾನ ಕ್ಷೇತ್ರ ಬೇರೆ.",
+    "file": "elevenlabs/sum-fraction-feedback.mp3",
+    "audioAvailability": "bundled-synthesized",
+    "textReview": "pending",
+    "pronunciationReview": "pending",
+    "listeningReview": "pending",
+    "voiceQualityReview": "pending",
+    "sampleApproval": null,
+    "redistributionReview": "pending-account-terms",
+    "uses": [
+      "FeedbackScreen: sum-fraction complete canonical mismatch and mathematical result"
+    ],
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:01:54.659Z",
+      "sourceTextSha256": "d2d21f7848653d18b87bb55682d4d755d28eacce4cb03f9c067a691e92bf0a40",
+      "audioSha256": "0651dd5add13206903477a25b23e97cdd3959d665fca4fd1158f2072c0d1e78d",
+      "reusedFrom": null
+    },
+    "validation": {
+      "seconds": 12.72,
+      "sampleRate": 44100,
+      "rms": 0.11794025230069957,
+      "decoded": true,
+      "completeHttpResponse": true
+    }
+  },
+  {
+    "id": "difference-fraction-whole",
+    "text": "ಭಿನ್ನರಾಶಿ: ಅಂಶ ವ್ಯತ್ಯಾಸ: x; ಕಳೆಯಿರಿ ಮೂರು; ವ್ಯತ್ಯಾಸ ಮುಗಿಯಿತು; ಛೇದ ನಾಲ್ಕು; ಭಿನ್ನರಾಶಿ ಮುಗಿಯಿತು",
+    "file": "elevenlabs/difference-fraction-whole.mp3",
+    "audioAvailability": "bundled-synthesized",
+    "textReview": "pending",
+    "pronunciationReview": "pending",
+    "listeningReview": "pending",
+    "voiceQualityReview": "pending",
+    "sampleApproval": null,
+    "redistributionReview": "pending-account-terms",
+    "uses": [
+      "PrivateExplorer: difference-fraction whole question; matching entry/confirmed readback"
+    ],
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:01:59.215Z",
+      "sourceTextSha256": "3057de83c4b1c91796cbde313f9840aadf503a4bc2037cb63f74ab9d0eee7512",
+      "audioSha256": "e28634ee11060a545480746c0792768f4f3435f75658d192ede34b1db8014f6c",
+      "reusedFrom": null
+    },
+    "validation": {
+      "seconds": 9.92,
+      "sampleRate": 44100,
+      "rms": 0.09856023906365745,
+      "decoded": true,
+      "completeHttpResponse": true
+    }
+  },
+  {
+    "id": "difference-fraction-contrast",
+    "text": "ವ್ಯತ್ಯಾಸ: x; ಕಳೆಯಿರಿ ಭಿನ್ನರಾಶಿ: ಅಂಶ ಮೂರು; ಛೇದ ನಾಲ್ಕು; ಭಿನ್ನರಾಶಿ ಮುಗಿಯಿತು; ವ್ಯತ್ಯಾಸ ಮುಗಿಯಿತು",
+    "file": "elevenlabs/difference-fraction-contrast.mp3",
+    "audioAvailability": "bundled-synthesized",
+    "textReview": "pending",
+    "pronunciationReview": "pending",
+    "listeningReview": "pending",
+    "voiceQualityReview": "pending",
+    "sampleApproval": null,
+    "redistributionReview": "pending-account-terms",
+    "uses": [
+      "ScribeScreen/App: difference-fraction canonical contrast entry/confirmed readback"
+    ],
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:02:03.513Z",
+      "sourceTextSha256": "1343e45f2efef32cf547b11d91cd0c91c7048d989fb237e492d080fbbcdcf5a0",
+      "audioSha256": "beeadd5cc51e67c1c6e353d877aad592f6f1f3d9be251bb4856bc67e0629f20e",
+      "reusedFrom": null
+    },
+    "validation": {
+      "seconds": 10.4,
+      "sampleRate": 44100,
+      "rms": 0.10040604984978596,
+      "decoded": true,
+      "completeHttpResponse": true
+    }
+  },
+  {
+    "id": "difference-fraction-part-0",
+    "text": "ವ್ಯತ್ಯಾಸ: x; ಕಳೆಯಿರಿ ಮೂರು; ವ್ಯತ್ಯಾಸ ಮುಗಿಯಿತು",
+    "file": "elevenlabs/difference-fraction-part-0.mp3",
+    "audioAvailability": "bundled-synthesized",
+    "textReview": "pending",
+    "pronunciationReview": "pending",
+    "listeningReview": "pending",
+    "voiceQualityReview": "pending",
+    "sampleApproval": null,
+    "redistributionReview": "pending-account-terms",
+    "uses": [
+      "PrivateExplorer: difference-fraction part 1"
+    ],
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:02:05.905Z",
+      "sourceTextSha256": "0e219899c44656349ddec70414f904ab88cba685c68724c22c36ad628a9847f6",
+      "audioSha256": "296d5cc75846e60fa338ccc9aa74db263621440bcda842b5e5b095fcd3a27bd7",
+      "reusedFrom": null
+    },
+    "validation": {
+      "seconds": 4.8,
+      "sampleRate": 44100,
+      "rms": 0.116723978374939,
+      "decoded": true,
+      "completeHttpResponse": true
+    }
+  },
+  {
+    "id": "difference-fraction-part-1",
+    "text": "ನಾಲ್ಕು",
+    "file": "elevenlabs/difference-fraction-part-1.mp3",
+    "audioAvailability": "bundled-synthesized",
+    "textReview": "pending",
+    "pronunciationReview": "pending",
+    "listeningReview": "pending",
+    "voiceQualityReview": "pending",
+    "sampleApproval": null,
+    "redistributionReview": "pending-account-terms",
+    "uses": [
+      "PrivateExplorer: difference-fraction part 2"
+    ],
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:02:07.123Z",
+      "sourceTextSha256": "539b6adba4174d4f744d1a353e6cf75690b07bc6fd41a32f53f1734cf8af94ac",
+      "audioSha256": "fd6d2bda69deb8ab79823769159df8c6ef2e2950659a0d80bef25ae020a45852",
+      "reusedFrom": null
+    },
+    "validation": {
+      "seconds": 1.12,
+      "sampleRate": 44100,
+      "rms": 0.09005703186569518,
+      "decoded": true,
+      "completeHttpResponse": true
+    }
+  },
+  {
+    "id": "difference-fraction-feedback",
+    "text": "ಗುರಿ ಸಂಪೂರ್ಣ ವ್ಯತ್ಯಾಸವನ್ನು ನಾಲ್ಕರಿಂದ ಭಾಗಿಸುತ್ತದೆ. ನಿಮ್ಮ ನಮೂದು ಮೂರನ್ನು ಮಾತ್ರ ನಾಲ್ಕರಿಂದ ಭಾಗಿಸುತ್ತದೆ. ಕೆಲವು x ಮೌಲ್ಯಗಳಲ್ಲಿ ಅಭಿವ್ಯಕ್ತಿಗಳ ಮೌಲ್ಯ ಅಥವಾ ವ್ಯಾಖ್ಯಾನ ಕ್ಷೇತ್ರ ಬೇರೆ.",
+    "file": "elevenlabs/difference-fraction-feedback.mp3",
+    "audioAvailability": "bundled-synthesized",
+    "textReview": "pending",
+    "pronunciationReview": "pending",
+    "listeningReview": "pending",
+    "voiceQualityReview": "pending",
+    "sampleApproval": null,
+    "redistributionReview": "pending-account-terms",
+    "uses": [
+      "FeedbackScreen: difference-fraction complete canonical mismatch and mathematical result"
+    ],
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:02:15.303Z",
+      "sourceTextSha256": "ff565cfaa8a3aa19a86e2016dc5b645511287f2953c409f277b86ca96642b4b5",
+      "audioSha256": "ae7f58538ae65e2476abe8732d544018773ab1e51ec594b63efe3e6696101809",
+      "reusedFrom": null
+    },
+    "validation": {
+      "seconds": 13.12,
+      "sampleRate": 44100,
+      "rms": 0.10669326208526732,
+      "decoded": true,
+      "completeHttpResponse": true
+    }
+  },
+  {
+    "id": "denominator-group-whole",
+    "text": "ಭಿನ್ನರಾಶಿ: ಅಂಶ ಒಂದು; ಛೇದ ಮೊತ್ತ: x; ಕೂಡಿಸಿ ಎರಡು; ಮೊತ್ತ ಮುಗಿಯಿತು; ಭಿನ್ನರಾಶಿ ಮುಗಿಯಿತು",
+    "file": "elevenlabs/denominator-group-whole.mp3",
+    "audioAvailability": "bundled-synthesized",
+    "textReview": "pending",
+    "pronunciationReview": "pending",
+    "listeningReview": "pending",
+    "voiceQualityReview": "pending",
+    "sampleApproval": null,
+    "redistributionReview": "pending-account-terms",
+    "uses": [
+      "PrivateExplorer: denominator-group whole question; matching entry/confirmed readback"
+    ],
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:02:19.572Z",
+      "sourceTextSha256": "fc1d3cbc3cb0dc08a9bd178e97697b2361e1c46761dda58492dc067b63a8a1f8",
+      "audioSha256": "a4252088c8ab4252170e562113d531d72bd8ac25fc71f2a3f324b7b3cb0903c9",
+      "reusedFrom": null
+    },
+    "validation": {
+      "seconds": 8.88,
+      "sampleRate": 44100,
+      "rms": 0.09981190431852359,
+      "decoded": true,
+      "completeHttpResponse": true
+    }
+  },
+  {
+    "id": "denominator-group-contrast",
+    "text": "ಮೊತ್ತ: ಭಿನ್ನರಾಶಿ: ಅಂಶ ಒಂದು; ಛೇದ x; ಭಿನ್ನರಾಶಿ ಮುಗಿಯಿತು; ಕೂಡಿಸಿ ಎರಡು; ಮೊತ್ತ ಮುಗಿಯಿತು",
+    "file": "elevenlabs/denominator-group-contrast.mp3",
+    "audioAvailability": "bundled-synthesized",
+    "textReview": "pending",
+    "pronunciationReview": "pending",
+    "listeningReview": "pending",
+    "voiceQualityReview": "pending",
+    "sampleApproval": null,
+    "redistributionReview": "pending-account-terms",
+    "uses": [
+      "ScribeScreen/App: denominator-group canonical contrast entry/confirmed readback"
+    ],
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:02:24.369Z",
+      "sourceTextSha256": "dd0a15eee2de4bce3cf59da5e018cba24e05cb5a1dd4bc408c6c3a207bac3074",
+      "audioSha256": "3a80b7702cd156055b6ae2abc3cf4caae8822c3c1ce4fb63e9d9007763b46979",
+      "reusedFrom": null
+    },
+    "validation": {
+      "seconds": 9.52,
+      "sampleRate": 44100,
+      "rms": 0.0907174315584759,
+      "decoded": true,
+      "completeHttpResponse": true
+    }
+  },
+  {
+    "id": "denominator-group-part-0",
+    "text": "ಒಂದು",
+    "file": "elevenlabs/denominator-group-part-0.mp3",
+    "audioAvailability": "bundled-synthesized",
+    "textReview": "pending",
+    "pronunciationReview": "pending",
+    "listeningReview": "pending",
+    "voiceQualityReview": "pending",
+    "sampleApproval": null,
+    "redistributionReview": "pending-account-terms",
+    "uses": [
+      "PrivateExplorer: denominator-group part 1",
+      "PrivateExplorer: power-then-add part 2",
+      "PrivateExplorer: denominator-power part 1"
+    ],
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:02:25.453Z",
+      "sourceTextSha256": "1378caee5f216cb5d344c0dc01ca52f1d54cb280fe7374feaf6ae8844675b7c3",
+      "audioSha256": "7eaf7a9a154cbbc7da118512e0084ec82590c281877d0e3eb58bb03dd29a3867",
+      "reusedFrom": null
+    },
+    "validation": {
+      "seconds": 0.88,
+      "sampleRate": 44100,
+      "rms": 0.10314575172283205,
+      "decoded": true,
+      "completeHttpResponse": true
+    }
+  },
+  {
+    "id": "denominator-group-part-1",
+    "text": "ಮೊತ್ತ: x; ಕೂಡಿಸಿ ಎರಡು; ಮೊತ್ತ ಮುಗಿಯಿತು",
+    "file": "elevenlabs/denominator-group-part-1.mp3",
+    "audioAvailability": "bundled-synthesized",
+    "textReview": "pending",
+    "pronunciationReview": "pending",
+    "listeningReview": "pending",
+    "voiceQualityReview": "pending",
+    "sampleApproval": null,
+    "redistributionReview": "pending-account-terms",
+    "uses": [
+      "PrivateExplorer: denominator-group part 2"
+    ],
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:02:27.460Z",
+      "sourceTextSha256": "cb0d41dc0453ce271243c40313e0f9e5941e5600b882a3b0f340fb3f4f33a955",
+      "audioSha256": "4f0d5472c7fbfa9e39c7441f84b49ac9c38bce5f45776dd76f695bd59034d6c8",
+      "reusedFrom": null
+    },
+    "validation": {
+      "seconds": 4.64,
+      "sampleRate": 44100,
+      "rms": 0.09407976499403993,
+      "decoded": true,
+      "completeHttpResponse": true
+    }
+  },
+  {
+    "id": "denominator-group-feedback",
+    "text": "ಗುರಿಯಲ್ಲಿ x ಮತ್ತು ಎರಡರ ಮೊತ್ತ ಒಟ್ಟಾಗಿ ಛೇದದಲ್ಲಿದೆ. ನಿಮ್ಮ ನಮೂದು ಒಂದನ್ನು x ಇಂದ ಭಾಗಿಸಿ, ಭಿನ್ನರಾಶಿಯ ಹೊರಗೆ ಎರಡು ಕೂಡಿಸುತ್ತದೆ. ಕೆಲವು x ಮೌಲ್ಯಗಳಲ್ಲಿ ಅಭಿವ್ಯಕ್ತಿಗಳ ಮೌಲ್ಯ ಅಥವಾ ವ್ಯಾಖ್ಯಾನ ಕ್ಷೇತ್ರ ಬೇರೆ.",
+    "file": "elevenlabs/denominator-group-feedback.mp3",
+    "audioAvailability": "bundled-synthesized",
+    "textReview": "pending",
+    "pronunciationReview": "pending",
+    "listeningReview": "pending",
+    "voiceQualityReview": "pending",
+    "sampleApproval": null,
+    "redistributionReview": "pending-account-terms",
+    "uses": [
+      "FeedbackScreen: denominator-group complete canonical mismatch and mathematical result"
+    ],
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:02:35.728Z",
+      "sourceTextSha256": "9c21a7ec4345b16f56b24a95f8abffac62074eb8ce4f71a37448dc48d4f94a22",
+      "audioSha256": "1790ce9cba1448f391eb95bcff6165b5f01fb93a9c216b2df1e34534d67d9ab1",
+      "reusedFrom": null
+    },
+    "validation": {
+      "seconds": 15.04,
+      "sampleRate": 44100,
+      "rms": 0.10989888067467608,
+      "decoded": true,
+      "completeHttpResponse": true
+    }
+  },
+  {
+    "id": "nested-fraction-whole",
+    "text": "ಭಿನ್ನರಾಶಿ: ಅಂಶ ಭಿನ್ನರಾಶಿ: ಅಂಶ x; ಛೇದ ಎರಡು; ಭಿನ್ನರಾಶಿ ಮುಗಿಯಿತು; ಛೇದ ಮೂರು; ಭಿನ್ನರಾಶಿ ಮುಗಿಯಿತು",
+    "file": "elevenlabs/nested-fraction-whole.mp3",
+    "audioAvailability": "bundled-synthesized",
+    "textReview": "pending",
+    "pronunciationReview": "pending",
+    "listeningReview": "pending",
+    "voiceQualityReview": "pending",
+    "sampleApproval": null,
+    "redistributionReview": "pending-account-terms",
+    "uses": [
+      "PrivateExplorer: nested-fraction whole question; matching entry/confirmed readback"
+    ],
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:02:40.617Z",
+      "sourceTextSha256": "50af3a87692e53cfb6f89438004c19aad74eb098a3f6c1a36947645efb437d36",
+      "audioSha256": "f4144cda7573f5717f4cff570d4a1cf6ea4e4395ed42e227e0f3658e490378d5",
+      "reusedFrom": null
+    },
+    "validation": {
+      "seconds": 9.92,
+      "sampleRate": 44100,
+      "rms": 0.1081123988096107,
+      "decoded": true,
+      "completeHttpResponse": true
+    }
+  },
+  {
+    "id": "nested-fraction-contrast",
+    "text": "ಭಿನ್ನರಾಶಿ: ಅಂಶ x; ಛೇದ ಭಿನ್ನರಾಶಿ: ಅಂಶ ಎರಡು; ಛೇದ ಮೂರು; ಭಿನ್ನರಾಶಿ ಮುಗಿಯಿತು; ಭಿನ್ನರಾಶಿ ಮುಗಿಯಿತು",
+    "file": "elevenlabs/nested-fraction-contrast.mp3",
+    "audioAvailability": "bundled-synthesized",
+    "textReview": "pending",
+    "pronunciationReview": "pending",
+    "listeningReview": "pending",
+    "voiceQualityReview": "pending",
+    "sampleApproval": null,
+    "redistributionReview": "pending-account-terms",
+    "uses": [
+      "ScribeScreen/App: nested-fraction canonical contrast entry/confirmed readback"
+    ],
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:02:47.708Z",
+      "sourceTextSha256": "9553a28e8cb2d016139f36ca92456090f8e56342f999b20b716ee98f2b5d19bd",
+      "audioSha256": "099f447c7dfebd37c7fc3621dfffbfadb06e56cd410556cf3d652617684344c5",
+      "reusedFrom": null
+    },
+    "validation": {
+      "seconds": 10.56,
+      "sampleRate": 44100,
+      "rms": 0.10284388623375432,
+      "decoded": true,
+      "completeHttpResponse": true
+    }
+  },
+  {
+    "id": "nested-fraction-part-0",
+    "text": "ಭಿನ್ನರಾಶಿ: ಅಂಶ x; ಛೇದ ಎರಡು; ಭಿನ್ನರಾಶಿ ಮುಗಿಯಿತು",
+    "file": "elevenlabs/nested-fraction-part-0.mp3",
+    "audioAvailability": "bundled-synthesized",
+    "textReview": "pending",
+    "pronunciationReview": "pending",
+    "listeningReview": "pending",
+    "voiceQualityReview": "pending",
+    "sampleApproval": null,
+    "redistributionReview": "pending-account-terms",
+    "uses": [
+      "PrivateExplorer: nested-fraction part 1",
+      "PrivateExplorer: fraction-power part 1"
+    ],
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:02:50.929Z",
+      "sourceTextSha256": "2290724f459d1b144507833b75a9d93fb3424ed4ea84c76d87dadc5e30df64e1",
+      "audioSha256": "f2d0cb86478d7af576ed5da8898f7d0068adc35b682dcf3dfede827706f20c0d",
+      "reusedFrom": null
+    },
+    "validation": {
+      "seconds": 5.12,
+      "sampleRate": 44100,
+      "rms": 0.10849660225381462,
+      "decoded": true,
+      "completeHttpResponse": true
+    }
+  },
+  {
+    "id": "nested-fraction-part-1",
+    "text": "ಮೂರು",
+    "file": "elevenlabs/nested-fraction-part-1.mp3",
+    "audioAvailability": "bundled-synthesized",
+    "textReview": "pending",
+    "pronunciationReview": "pending",
+    "listeningReview": "pending",
+    "voiceQualityReview": "pending",
+    "sampleApproval": null,
+    "redistributionReview": "pending-account-terms",
+    "uses": [
+      "PrivateExplorer: nested-fraction part 2"
+    ],
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:02:51.911Z",
+      "sourceTextSha256": "1474e80fc3772c6044e23a8bb96d0f59c96f9e18e1110fbc195dff41b4f99d00",
+      "audioSha256": "27617718e364adf9c850b32eb0a1542a9934c7e716c27efbf8f67d2cecc23c72",
+      "reusedFrom": null
+    },
+    "validation": {
+      "seconds": 0.96,
+      "sampleRate": 44100,
+      "rms": 0.0936157428594622,
+      "decoded": true,
+      "completeHttpResponse": true
+    }
+  },
+  {
+    "id": "nested-fraction-feedback",
+    "text": "ಗುರಿ x ಅನ್ನು ಎರಡರಿಂದ ಭಾಗಿಸಿ, ಆ ಫಲಿತಾಂಶವನ್ನು ಮೂರರಿಂದ ಭಾಗಿಸುತ್ತದೆ. ನಿಮ್ಮ ನಮೂದು x ಅನ್ನು ಎರಡು ಮೂರಾಂಶದ ಭಿನ್ನರಾಶಿಯಿಂದ ಭಾಗಿಸುತ್ತದೆ. ಕೆಲವು x ಮೌಲ್ಯಗಳಲ್ಲಿ ಅಭಿವ್ಯಕ್ತಿಗಳ ಮೌಲ್ಯ ಅಥವಾ ವ್ಯಾಖ್ಯಾನ ಕ್ಷೇತ್ರ ಬೇರೆ.",
+    "file": "elevenlabs/nested-fraction-feedback.mp3",
+    "audioAvailability": "bundled-synthesized",
+    "textReview": "pending",
+    "pronunciationReview": "pending",
+    "listeningReview": "pending",
+    "voiceQualityReview": "pending",
+    "sampleApproval": null,
+    "redistributionReview": "pending-account-terms",
+    "uses": [
+      "FeedbackScreen: nested-fraction complete canonical mismatch and mathematical result"
+    ],
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:02:59.022Z",
+      "sourceTextSha256": "913647e194e475326ffae509e00bbbc1034aae881dc45e2b2c1b4f99b3844189",
+      "audioSha256": "fd814311280c4a5080ec397efc36987dde00e72b2dd86729551146974fc7d384",
+      "reusedFrom": null
+    },
+    "validation": {
+      "seconds": 16.96,
+      "sampleRate": 44100,
+      "rms": 0.11700509343036228,
+      "decoded": true,
+      "completeHttpResponse": true
+    }
+  },
+  {
+    "id": "subtract-sum-whole",
+    "text": "ವ್ಯತ್ಯಾಸ: x; ಕಳೆಯಿರಿ ಮೊತ್ತ: ಎರಡು; ಕೂಡಿಸಿ ಒಂದು; ಮೊತ್ತ ಮುಗಿಯಿತು; ವ್ಯತ್ಯಾಸ ಮುಗಿಯಿತು",
+    "file": "elevenlabs/subtract-sum-whole.mp3",
+    "audioAvailability": "bundled-synthesized",
+    "textReview": "pending",
+    "pronunciationReview": "pending",
+    "listeningReview": "pending",
+    "voiceQualityReview": "pending",
+    "sampleApproval": null,
+    "redistributionReview": "pending-account-terms",
+    "uses": [
+      "PrivateExplorer: subtract-sum whole question; matching entry/confirmed readback"
+    ],
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:03:02.999Z",
+      "sourceTextSha256": "edab0f5da1c7d567cff2c6c0ad49a52c0084ace61105373f380dde400b664795",
+      "audioSha256": "57610fce3e70c4fb0355f92db381c6dff3c39d289da3cc5c2f3d59e2e739cfe2",
+      "reusedFrom": null
+    },
+    "validation": {
+      "seconds": 9.6,
+      "sampleRate": 44100,
+      "rms": 0.08841138893909486,
+      "decoded": true,
+      "completeHttpResponse": true
+    }
+  },
+  {
+    "id": "subtract-sum-contrast",
+    "text": "ಮೊತ್ತ: ವ್ಯತ್ಯಾಸ: x; ಕಳೆಯಿರಿ ಎರಡು; ವ್ಯತ್ಯಾಸ ಮುಗಿಯಿತು; ಕೂಡಿಸಿ ಒಂದು; ಮೊತ್ತ ಮುಗಿಯಿತು",
+    "file": "elevenlabs/subtract-sum-contrast.mp3",
+    "audioAvailability": "bundled-synthesized",
+    "textReview": "pending",
+    "pronunciationReview": "pending",
+    "listeningReview": "pending",
+    "voiceQualityReview": "pending",
+    "sampleApproval": null,
+    "redistributionReview": "pending-account-terms",
+    "uses": [
+      "ScribeScreen/App: subtract-sum canonical contrast entry/confirmed readback"
+    ],
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:03:06.248Z",
+      "sourceTextSha256": "95d1853f587429d96e5968e64ef0542f34b978ead82a179e1f51fa82e9ae47d5",
+      "audioSha256": "61f0a3bc48ec00b3fcff77d4983a382d268c2876851aed830c1d224790051023",
+      "reusedFrom": null
+    },
+    "validation": {
+      "seconds": 8.88,
+      "sampleRate": 44100,
+      "rms": 0.0934382782031776,
+      "decoded": true,
+      "completeHttpResponse": true
+    }
+  },
+  {
+    "id": "subtract-sum-part-0",
+    "text": "x",
+    "file": "elevenlabs/subtract-sum-part-0.mp3",
+    "audioAvailability": "bundled-synthesized",
+    "textReview": "pending",
+    "pronunciationReview": "pending",
+    "listeningReview": "pending",
+    "voiceQualityReview": "pending",
+    "sampleApproval": null,
+    "redistributionReview": "pending-account-terms",
+    "uses": [
+      "PrivateExplorer: subtract-sum part 1",
+      "PrivateExplorer: subtract-difference part 1"
+    ],
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:03:07.121Z",
+      "sourceTextSha256": "2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881",
+      "audioSha256": "f8a8f897c8102b3cf4837bd1a237c8157a1a6a4a94526f36cd4316ea66a4b7da",
+      "reusedFrom": null
+    },
+    "validation": {
+      "seconds": 1.6,
+      "sampleRate": 44100,
+      "rms": 0.046730285277178076,
+      "decoded": true,
+      "completeHttpResponse": true
+    }
+  },
+  {
+    "id": "subtract-sum-part-1",
+    "text": "ಮೊತ್ತ: ಎರಡು; ಕೂಡಿಸಿ ಒಂದು; ಮೊತ್ತ ಮುಗಿಯಿತು",
+    "file": "elevenlabs/subtract-sum-part-1.mp3",
+    "audioAvailability": "bundled-synthesized",
+    "textReview": "pending",
+    "pronunciationReview": "pending",
+    "listeningReview": "pending",
+    "voiceQualityReview": "pending",
+    "sampleApproval": null,
+    "redistributionReview": "pending-account-terms",
+    "uses": [
+      "PrivateExplorer: subtract-sum part 2"
+    ],
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:03:09.449Z",
+      "sourceTextSha256": "2f97825c101eaef4cadd3cc2e313f83fab36ab0d90cf4431f1b900c06ae3e665",
+      "audioSha256": "faffb52752c8297f7ac7e63ad4c6fe20842a4bb8da8349f35ecad7b01dca5834",
+      "reusedFrom": null
+    },
+    "validation": {
+      "seconds": 4.4,
+      "sampleRate": 44100,
+      "rms": 0.0955766957469563,
+      "decoded": true,
+      "completeHttpResponse": true
+    }
+  },
+  {
+    "id": "subtract-sum-feedback",
+    "text": "ಗುರಿ x ಇಂದ ಎರಡು ಮತ್ತು ಒಂದರ ಸಂಪೂರ್ಣ ಮೊತ್ತ ಕಳೆಯುತ್ತದೆ. ನಿಮ್ಮ ನಮೂದು x ಇಂದ ಎರಡು ಕಳೆದು, ನಂತರ ಒಂದು ಕೂಡಿಸುತ್ತದೆ. ಕೆಲವು x ಮೌಲ್ಯಗಳಲ್ಲಿ ಅಭಿವ್ಯಕ್ತಿಗಳ ಮೌಲ್ಯ ಅಥವಾ ವ್ಯಾಖ್ಯಾನ ಕ್ಷೇತ್ರ ಬೇರೆ.",
+    "file": "elevenlabs/subtract-sum-feedback.mp3",
+    "audioAvailability": "bundled-synthesized",
+    "textReview": "pending",
+    "pronunciationReview": "pending",
+    "listeningReview": "pending",
+    "voiceQualityReview": "pending",
+    "sampleApproval": null,
+    "redistributionReview": "pending-account-terms",
+    "uses": [
+      "FeedbackScreen: subtract-sum complete canonical mismatch and mathematical result"
+    ],
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:03:15.791Z",
+      "sourceTextSha256": "75822a4dc1ad0c12c7acbd8740db40865c04f33ea9c310c0191b1c1f5d706862",
+      "audioSha256": "8767d21b3df3d730e73cd00f2bfbc11fe16b14274e95009e5ceaa06e8f11c816",
+      "reusedFrom": null
+    },
+    "validation": {
+      "seconds": 14.72,
+      "sampleRate": 44100,
+      "rms": 0.11181401409993734,
+      "decoded": true,
+      "completeHttpResponse": true
+    }
+  },
+  {
+    "id": "subtract-difference-whole",
+    "text": "ವ್ಯತ್ಯಾಸ: x; ಕಳೆಯಿರಿ ವ್ಯತ್ಯಾಸ: ಎರಡು; ಕಳೆಯಿರಿ ಒಂದು; ವ್ಯತ್ಯಾಸ ಮುಗಿಯಿತು; ವ್ಯತ್ಯಾಸ ಮುಗಿಯಿತು",
+    "file": "elevenlabs/subtract-difference-whole.mp3",
+    "audioAvailability": "bundled-synthesized",
+    "textReview": "pending",
+    "pronunciationReview": "pending",
+    "listeningReview": "pending",
+    "voiceQualityReview": "pending",
+    "sampleApproval": null,
+    "redistributionReview": "pending-account-terms",
+    "uses": [
+      "PrivateExplorer: subtract-difference whole question; matching entry/confirmed readback"
+    ],
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:03:22.571Z",
+      "sourceTextSha256": "b947ff6c40925bd5a10ea8e7bc02c8594a9dac5dcadc6c2767e6f96cfbbdaed8",
+      "audioSha256": "d61fc00001a1fb500825c4d29344861056b6ee1add98b31a31790e07c2e9d1c5",
+      "reusedFrom": null
+    },
+    "validation": {
+      "seconds": 11.2,
+      "sampleRate": 44100,
+      "rms": 0.09470674952361303,
+      "decoded": true,
+      "completeHttpResponse": true
+    }
+  },
+  {
+    "id": "subtract-difference-contrast",
+    "text": "ವ್ಯತ್ಯಾಸ: ವ್ಯತ್ಯಾಸ: x; ಕಳೆಯಿರಿ ಎರಡು; ವ್ಯತ್ಯಾಸ ಮುಗಿಯಿತು; ಕಳೆಯಿರಿ ಒಂದು; ವ್ಯತ್ಯಾಸ ಮುಗಿಯಿತು",
+    "file": "elevenlabs/subtract-difference-contrast.mp3",
+    "audioAvailability": "bundled-synthesized",
+    "textReview": "pending",
+    "pronunciationReview": "pending",
+    "listeningReview": "pending",
+    "voiceQualityReview": "pending",
+    "sampleApproval": null,
+    "redistributionReview": "pending-account-terms",
+    "uses": [
+      "ScribeScreen/App: subtract-difference canonical contrast entry/confirmed readback"
+    ],
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:03:27.735Z",
+      "sourceTextSha256": "823fe52305147f7a03d893ddacde8b2c36c16c8ebb9e17fbcee2ef8dd01ce40a",
+      "audioSha256": "d17b54a96a3e4acfb79cb6b5904cf93af15c4cadcdf4e8cf56b28a3afcfd27d8",
+      "reusedFrom": null
+    },
+    "validation": {
+      "seconds": 9.2,
+      "sampleRate": 44100,
+      "rms": 0.10189103360513635,
+      "decoded": true,
+      "completeHttpResponse": true
+    }
+  },
+  {
+    "id": "subtract-difference-part-1",
+    "text": "ವ್ಯತ್ಯಾಸ: ಎರಡು; ಕಳೆಯಿರಿ ಒಂದು; ವ್ಯತ್ಯಾಸ ಮುಗಿಯಿತು",
+    "file": "elevenlabs/subtract-difference-part-1.mp3",
+    "audioAvailability": "bundled-synthesized",
+    "textReview": "pending",
+    "pronunciationReview": "pending",
+    "listeningReview": "pending",
+    "voiceQualityReview": "pending",
+    "sampleApproval": null,
+    "redistributionReview": "pending-account-terms",
+    "uses": [
+      "PrivateExplorer: subtract-difference part 2"
+    ],
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:03:30.344Z",
+      "sourceTextSha256": "4cbf1cb7dd204046cb11beb7cc0afa92d548d220215e182e63d8f8e1dd492689",
+      "audioSha256": "1c14d4f8a31252eba4c1d08082d2d4710b062b66e1f8811da5eedfda02cce662",
+      "reusedFrom": null
+    },
+    "validation": {
+      "seconds": 5.2,
+      "sampleRate": 44100,
+      "rms": 0.10640923426464569,
+      "decoded": true,
+      "completeHttpResponse": true
+    }
+  },
+  {
+    "id": "subtract-difference-feedback",
+    "text": "ಗುರಿ x ಇಂದ ಎರಡು ಮತ್ತು ಒಂದರ ವ್ಯತ್ಯಾಸ ಕಳೆಯುತ್ತದೆ. ನಿಮ್ಮ ನಮೂದು x ಇಂದ ಎರಡು ಕಳೆದು, ಮತ್ತೆ ಒಂದು ಕಳೆಯುತ್ತದೆ. ಕೆಲವು x ಮೌಲ್ಯಗಳಲ್ಲಿ ಅಭಿವ್ಯಕ್ತಿಗಳ ಮೌಲ್ಯ ಅಥವಾ ವ್ಯಾಖ್ಯಾನ ಕ್ಷೇತ್ರ ಬೇರೆ.",
+    "file": "elevenlabs/subtract-difference-feedback.mp3",
+    "audioAvailability": "bundled-synthesized",
+    "textReview": "pending",
+    "pronunciationReview": "pending",
+    "listeningReview": "pending",
+    "voiceQualityReview": "pending",
+    "sampleApproval": null,
+    "redistributionReview": "pending-account-terms",
+    "uses": [
+      "FeedbackScreen: subtract-difference complete canonical mismatch and mathematical result"
+    ],
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:03:36.468Z",
+      "sourceTextSha256": "26c88f2119af8797e7d61ef8588e33c4163c34063f3c3a7c9e758617f10a79c5",
+      "audioSha256": "edadc2f3ebde3f0976856d3e80af2fd82506f6067ae2c7bbb071c5811eb6aea6",
+      "reusedFrom": null
+    },
+    "validation": {
+      "seconds": 13.6,
+      "sampleRate": 44100,
+      "rms": 0.11820093806782674,
+      "decoded": true,
+      "completeHttpResponse": true
+    }
+  },
+  {
+    "id": "sum-power-whole",
+    "text": "ಘಾತ: ಆಧಾರ ಮೊತ್ತ: x; ಕೂಡಿಸಿ ಒಂದು; ಮೊತ್ತ ಮುಗಿಯಿತು; ಘಾತಾಂಕ ಎರಡು; ಘಾತ ಮುಗಿಯಿತು",
+    "file": "elevenlabs/sum-power-whole.mp3",
+    "audioAvailability": "bundled-synthesized",
+    "textReview": "pending",
+    "pronunciationReview": "pending",
+    "listeningReview": "pending",
+    "voiceQualityReview": "pending",
+    "sampleApproval": null,
+    "redistributionReview": "pending-account-terms",
+    "uses": [
+      "PrivateExplorer: sum-power whole question; matching entry/confirmed readback",
+      "ScribeScreen/App: power-then-add canonical contrast entry/confirmed readback"
+    ],
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:03:40.508Z",
+      "sourceTextSha256": "0192b7fb17867a64865705782128eb5f0b7aa343829581f1ba3c8a61364137e6",
+      "audioSha256": "074128aac297b0a6562f9e18bdc3670a10a1d909c7a7bcc9b3614d2057a2dd0b",
+      "reusedFrom": null
+    },
+    "validation": {
+      "seconds": 8.88,
+      "sampleRate": 44100,
+      "rms": 0.10272141496407594,
+      "decoded": true,
+      "completeHttpResponse": true
+    }
+  },
+  {
+    "id": "sum-power-contrast",
+    "text": "ಮೊತ್ತ: x; ಕೂಡಿಸಿ ಘಾತ: ಆಧಾರ ಒಂದು; ಘಾತಾಂಕ ಎರಡು; ಘಾತ ಮುಗಿಯಿತು; ಮೊತ್ತ ಮುಗಿಯಿತು",
+    "file": "elevenlabs/sum-power-contrast.mp3",
+    "audioAvailability": "bundled-synthesized",
+    "textReview": "pending",
+    "pronunciationReview": "pending",
+    "listeningReview": "pending",
+    "voiceQualityReview": "pending",
+    "sampleApproval": null,
+    "redistributionReview": "pending-account-terms",
+    "uses": [
+      "ScribeScreen/App: sum-power canonical contrast entry/confirmed readback"
+    ],
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:03:44.331Z",
+      "sourceTextSha256": "73e1aaf4a724eb448e0735717cbaae54235943c834f2b1fa61cac8ed85515b68",
+      "audioSha256": "44bd98e13ac7bfaa703ead041fa0b05145d462badc923e08ac709c70a19dd662",
+      "reusedFrom": null
+    },
+    "validation": {
+      "seconds": 9.6,
+      "sampleRate": 44100,
+      "rms": 0.09555897524722266,
+      "decoded": true,
+      "completeHttpResponse": true
+    }
+  },
+  {
+    "id": "sum-power-feedback",
+    "text": "ಗುರಿ x ಮತ್ತು ಒಂದರ ಸಂಪೂರ್ಣ ಮೊತ್ತದ ವರ್ಗ ತೆಗೆದುಕೊಳ್ಳುತ್ತದೆ. ನಿಮ್ಮ ನಮೂದು ಒಂದರ ವರ್ಗ ಮಾತ್ರ ತೆಗೆದುಕೊಂಡು x ಕೂಡಿಸುತ್ತದೆ. ಕೆಲವು x ಮೌಲ್ಯಗಳಲ್ಲಿ ಅಭಿವ್ಯಕ್ತಿಗಳ ಮೌಲ್ಯ ಅಥವಾ ವ್ಯಾಖ್ಯಾನ ಕ್ಷೇತ್ರ ಬೇರೆ.",
+    "file": "elevenlabs/sum-power-feedback.mp3",
+    "audioAvailability": "bundled-synthesized",
+    "textReview": "pending",
+    "pronunciationReview": "pending",
+    "listeningReview": "pending",
+    "voiceQualityReview": "pending",
+    "sampleApproval": null,
+    "redistributionReview": "pending-account-terms",
+    "uses": [
+      "FeedbackScreen: sum-power complete canonical mismatch and mathematical result"
+    ],
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:03:50.607Z",
+      "sourceTextSha256": "3c34e2d816df80078403cac42c31f5ded56bee134ffdd9de501cc1731d746013",
+      "audioSha256": "cce14ed0d4b1b7b523379534c9fc9d6c4d94acbb18da410c06de330b19a1aae7",
+      "reusedFrom": null
+    },
+    "validation": {
+      "seconds": 15.04,
+      "sampleRate": 44100,
+      "rms": 0.10686437354207096,
+      "decoded": true,
+      "completeHttpResponse": true
+    }
+  },
+  {
+    "id": "power-then-add-whole",
+    "text": "ಮೊತ್ತ: ಘಾತ: ಆಧಾರ x; ಘಾತಾಂಕ ಎರಡು; ಘಾತ ಮುಗಿಯಿತು; ಕೂಡಿಸಿ ಒಂದು; ಮೊತ್ತ ಮುಗಿಯಿತು",
+    "file": "elevenlabs/power-then-add-whole.mp3",
+    "audioAvailability": "bundled-synthesized",
+    "textReview": "pending",
+    "pronunciationReview": "pending",
+    "listeningReview": "pending",
+    "voiceQualityReview": "pending",
+    "sampleApproval": null,
+    "redistributionReview": "pending-account-terms",
+    "uses": [
+      "PrivateExplorer: power-then-add whole question; matching entry/confirmed readback",
+      "PrivateExplorer: denominator-power part 2"
+    ],
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:03:55.617Z",
+      "sourceTextSha256": "579f3721f2d1eab9fa217ff9e2786e6c69729e3baec0c510031cb5885f0757b4",
+      "audioSha256": "b63d6cdfaa66a65a6d4c7cd3f5cfcadac6c10c2fcc153f2b37881acfd8fc6c4f",
+      "reusedFrom": null
+    },
+    "validation": {
+      "seconds": 9.92,
+      "sampleRate": 44100,
+      "rms": 0.09937601021035054,
+      "decoded": true,
+      "completeHttpResponse": true
+    }
+  },
+  {
+    "id": "power-then-add-part-0",
+    "text": "ಘಾತ: ಆಧಾರ x; ಘಾತಾಂಕ ಎರಡು; ಘಾತ ಮುಗಿಯಿತು",
+    "file": "elevenlabs/power-then-add-part-0.mp3",
+    "audioAvailability": "bundled-synthesized",
+    "textReview": "pending",
+    "pronunciationReview": "pending",
+    "listeningReview": "pending",
+    "voiceQualityReview": "pending",
+    "sampleApproval": null,
+    "redistributionReview": "pending-account-terms",
+    "uses": [
+      "PrivateExplorer: power-then-add part 1"
+    ],
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:03:58.253Z",
+      "sourceTextSha256": "e347b253a1a88d7bd807ca1a2c6b1cdb252748f2973a879279d2f8d0e408d0b7",
+      "audioSha256": "fedc1368ec78b43eb16641125413d31c7d30b3b5b74d7505ca89051053276039",
+      "reusedFrom": null
+    },
+    "validation": {
+      "seconds": 5.2,
+      "sampleRate": 44100,
+      "rms": 0.11892760526303332,
+      "decoded": true,
+      "completeHttpResponse": true
+    }
+  },
+  {
+    "id": "power-then-add-feedback",
+    "text": "ಗುರಿ x ನ ವರ್ಗ ಮಾತ್ರ ತೆಗೆದುಕೊಂಡು ಒಂದು ಕೂಡಿಸುತ್ತದೆ. ನಿಮ್ಮ ನಮೂದು x ಮತ್ತು ಒಂದರ ಸಂಪೂರ್ಣ ಮೊತ್ತದ ವರ್ಗ ತೆಗೆದುಕೊಳ್ಳುತ್ತದೆ. ಕೆಲವು x ಮೌಲ್ಯಗಳಲ್ಲಿ ಅಭಿವ್ಯಕ್ತಿಗಳ ಮೌಲ್ಯ ಅಥವಾ ವ್ಯಾಖ್ಯಾನ ಕ್ಷೇತ್ರ ಬೇರೆ.",
+    "file": "elevenlabs/power-then-add-feedback.mp3",
+    "audioAvailability": "bundled-synthesized",
+    "textReview": "pending",
+    "pronunciationReview": "pending",
+    "listeningReview": "pending",
+    "voiceQualityReview": "pending",
+    "sampleApproval": null,
+    "redistributionReview": "pending-account-terms",
+    "uses": [
+      "FeedbackScreen: power-then-add complete canonical mismatch and mathematical result"
+    ],
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:04:05.812Z",
+      "sourceTextSha256": "152ba48d1f6a151afd4c5025647566546a6242fcb7de61cec2d5126c38d5561a",
+      "audioSha256": "76fc3906b0d2738fc40b7c8b7521f569cdf5e4e63391ac7c50e6520166b86ec1",
+      "reusedFrom": null
+    },
+    "validation": {
+      "seconds": 14.88,
+      "sampleRate": 44100,
+      "rms": 0.10730357596778871,
+      "decoded": true,
+      "completeHttpResponse": true
+    }
+  },
+  {
+    "id": "fraction-power-whole",
+    "text": "ಘಾತ: ಆಧಾರ ಭಿನ್ನರಾಶಿ: ಅಂಶ x; ಛೇದ ಎರಡು; ಭಿನ್ನರಾಶಿ ಮುಗಿಯಿತು; ಘಾತಾಂಕ ಎರಡು; ಘಾತ ಮುಗಿಯಿತು",
+    "file": "elevenlabs/fraction-power-whole.mp3",
+    "audioAvailability": "bundled-synthesized",
+    "textReview": "pending",
+    "pronunciationReview": "pending",
+    "listeningReview": "pending",
+    "voiceQualityReview": "pending",
+    "sampleApproval": null,
+    "redistributionReview": "pending-account-terms",
+    "uses": [
+      "PrivateExplorer: fraction-power whole question; matching entry/confirmed readback"
+    ],
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:04:13.512Z",
+      "sourceTextSha256": "d5871d7e1583109afb5de6b5237d012dd742e44a2ede5543ad3b9eae20508297",
+      "audioSha256": "7610a6232687ad915480596963b9c77a97af5140a24fa6b041a5e0b6cad12df9",
+      "reusedFrom": null
+    },
+    "validation": {
+      "seconds": 9.36,
+      "sampleRate": 44100,
+      "rms": 0.10291030229741181,
+      "decoded": true,
+      "completeHttpResponse": true
+    }
+  },
+  {
+    "id": "fraction-power-contrast",
+    "text": "ಭಿನ್ನರಾಶಿ: ಅಂಶ x; ಛೇದ ಘಾತ: ಆಧಾರ ಎರಡು; ಘಾತಾಂಕ ಎರಡು; ಘಾತ ಮುಗಿಯಿತು; ಭಿನ್ನರಾಶಿ ಮುಗಿಯಿತು",
+    "file": "elevenlabs/fraction-power-contrast.mp3",
+    "audioAvailability": "bundled-synthesized",
+    "textReview": "pending",
+    "pronunciationReview": "pending",
+    "listeningReview": "pending",
+    "voiceQualityReview": "pending",
+    "sampleApproval": null,
+    "redistributionReview": "pending-account-terms",
+    "uses": [
+      "ScribeScreen/App: fraction-power canonical contrast entry/confirmed readback"
+    ],
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:04:18.365Z",
+      "sourceTextSha256": "10b333bc3ddbbaf2a049c153bd499aad47b6ef191a4cb36d00b2615dc3a72131",
+      "audioSha256": "1159ab1058d5319827820f478f95a7c391f9aeb5e4f5187381512cf8901738b8",
+      "reusedFrom": null
+    },
+    "validation": {
+      "seconds": 9.68,
+      "sampleRate": 44100,
+      "rms": 0.11522459544976961,
+      "decoded": true,
+      "completeHttpResponse": true
+    }
+  },
+  {
+    "id": "fraction-power-feedback",
+    "text": "ಗುರಿ x ಭಾಗಿಸು ಎರಡು ಎಂಬ ಸಂಪೂರ್ಣ ಭಿನ್ನರಾಶಿಯ ವರ್ಗ ತೆಗೆದುಕೊಳ್ಳುತ್ತದೆ. ನಿಮ್ಮ ನಮೂದು ಛೇದ ಎರಡರ ವರ್ಗ ಮಾತ್ರ ತೆಗೆದುಕೊಳ್ಳುತ್ತದೆ. ಕೆಲವು x ಮೌಲ್ಯಗಳಲ್ಲಿ ಅಭಿವ್ಯಕ್ತಿಗಳ ಮೌಲ್ಯ ಅಥವಾ ವ್ಯಾಖ್ಯಾನ ಕ್ಷೇತ್ರ ಬೇರೆ.",
+    "file": "elevenlabs/fraction-power-feedback.mp3",
+    "audioAvailability": "bundled-synthesized",
+    "textReview": "pending",
+    "pronunciationReview": "pending",
+    "listeningReview": "pending",
+    "voiceQualityReview": "pending",
+    "sampleApproval": null,
+    "redistributionReview": "pending-account-terms",
+    "uses": [
+      "FeedbackScreen: fraction-power complete canonical mismatch and mathematical result"
+    ],
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:04:28.519Z",
+      "sourceTextSha256": "bdd631e569d9a9effa8b59b25dbce8088dc895c06c50a49e57af73ff294bf683",
+      "audioSha256": "e3530fcebc326e5db2c825989f88c92e684f1489910225a3a0d6785ad29001f2",
+      "reusedFrom": null
+    },
+    "validation": {
+      "seconds": 14.24,
+      "sampleRate": 44100,
+      "rms": 0.11451999053132493,
+      "decoded": true,
+      "completeHttpResponse": true
+    }
+  },
+  {
+    "id": "denominator-power-whole",
+    "text": "ಭಿನ್ನರಾಶಿ: ಅಂಶ ಒಂದು; ಛೇದ ಮೊತ್ತ: ಘಾತ: ಆಧಾರ x; ಘಾತಾಂಕ ಎರಡು; ಘಾತ ಮುಗಿಯಿತು; ಕೂಡಿಸಿ ಒಂದು; ಮೊತ್ತ ಮುಗಿಯಿತು; ಭಿನ್ನರಾಶಿ ಮುಗಿಯಿತು",
+    "file": "elevenlabs/denominator-power-whole.mp3",
+    "audioAvailability": "bundled-synthesized",
+    "textReview": "pending",
+    "pronunciationReview": "pending",
+    "listeningReview": "pending",
+    "voiceQualityReview": "pending",
+    "sampleApproval": null,
+    "redistributionReview": "pending-account-terms",
+    "uses": [
+      "PrivateExplorer: denominator-power whole question; matching entry/confirmed readback"
+    ],
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:04:33.566Z",
+      "sourceTextSha256": "a748cbe6ba4ac9d8ce3ad3d41b534c413086a8e9c14a1369f4d61b2118733016",
+      "audioSha256": "364db529f35e8464794693f33c84871621f1d460cee7c4507c8ffaec0d9db180",
+      "reusedFrom": null
+    },
+    "validation": {
+      "seconds": 13.52,
+      "sampleRate": 44100,
+      "rms": 0.10244410178191414,
+      "decoded": true,
+      "completeHttpResponse": true
+    }
+  },
+  {
+    "id": "denominator-power-contrast",
+    "text": "ಭಿನ್ನರಾಶಿ: ಅಂಶ ಒಂದು; ಛೇದ ಘಾತ: ಆಧಾರ ಮೊತ್ತ: x; ಕೂಡಿಸಿ ಒಂದು; ಮೊತ್ತ ಮುಗಿಯಿತು; ಘಾತಾಂಕ ಎರಡು; ಘಾತ ಮುಗಿಯಿತು; ಭಿನ್ನರಾಶಿ ಮುಗಿಯಿತು",
+    "file": "elevenlabs/denominator-power-contrast.mp3",
+    "audioAvailability": "bundled-synthesized",
+    "textReview": "pending",
+    "pronunciationReview": "pending",
+    "listeningReview": "pending",
+    "voiceQualityReview": "pending",
+    "sampleApproval": null,
+    "redistributionReview": "pending-account-terms",
+    "uses": [
+      "ScribeScreen/App: denominator-power canonical contrast entry/confirmed readback"
+    ],
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:04:38.854Z",
+      "sourceTextSha256": "c242560e7862916bb85c2fcac47e268bd91de9a185bba6de75ed13494328774e",
+      "audioSha256": "d7c64fe70deb0dee3ad47622ba8f1e9dffa7b6512e7d107d169b7946ab41e654",
+      "reusedFrom": null
+    },
+    "validation": {
+      "seconds": 13.6,
+      "sampleRate": 44100,
+      "rms": 0.10050650921957997,
+      "decoded": true,
+      "completeHttpResponse": true
+    }
+  },
+  {
+    "id": "denominator-power-feedback",
+    "text": "ಗುರಿಯ ಛೇದದಲ್ಲಿ x ನ ವರ್ಗ ಮಾತ್ರ ತೆಗೆದು ಒಂದು ಕೂಡಿಸಲಾಗಿದೆ. ನಿಮ್ಮ ನಮೂದಿನ ಛೇದದಲ್ಲಿ x ಮತ್ತು ಒಂದರ ಸಂಪೂರ್ಣ ಮೊತ್ತದ ವರ್ಗ ತೆಗೆದುಕೊಳ್ಳಲಾಗಿದೆ. ಕೆಲವು x ಮೌಲ್ಯಗಳಲ್ಲಿ ಅಭಿವ್ಯಕ್ತಿಗಳ ಮೌಲ್ಯ ಅಥವಾ ವ್ಯಾಖ್ಯಾನ ಕ್ಷೇತ್ರ ಬೇರೆ.",
+    "file": "elevenlabs/denominator-power-feedback.mp3",
+    "audioAvailability": "bundled-synthesized",
+    "textReview": "pending",
+    "pronunciationReview": "pending",
+    "listeningReview": "pending",
+    "voiceQualityReview": "pending",
+    "sampleApproval": null,
+    "redistributionReview": "pending-account-terms",
+    "uses": [
+      "FeedbackScreen: denominator-power complete canonical mismatch and mathematical result"
+    ],
+    "generator": {
+      "provider": "ElevenLabs",
+      "model": "eleven_v3",
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-11-27T11:04:50.152Z",
+      "sourceTextSha256": "32a8c40da85269e94a9a53a939b91a0b4b37400519c02b0455103160a2d52f9c",
+      "audioSha256": "91a9c128034412a2eb6ab64a5c0206cf94101e4946ab9c67f3b3aa8f84118d6a",
+      "reusedFrom": null
+    },
+    "validation": {
+      "seconds": 16.08,
+      "sampleRate": 44100,
+      "rms": 0.11195427062712607,
+      "decoded": true,
+      "completeHttpResponse": true
+    }
+  }
+]
