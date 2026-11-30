@@ -1,0 +1,24 @@
+# Deploy only from a clean source export. Defense in depth for CLI uploads.
+.git
+.openai
+.env*
+.aws
+.codex
+.agents
+node_modules
+dist
+release-local
+evidence
+test-results
+playwright-report
+production-results
+dev
+output
+**/*.wav
+**/*.mp3
+**/*.mp4
+**/*.pem
+**/*.key
+**/*.p12
+**/*.pfx
+*.log

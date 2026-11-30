@@ -1,5 +1,7 @@
 # HTTPS deployment preparation
 
+For the separately requested Vercel deployment, follow [current Vercel preparation/status](VERCEL_DEPLOYMENT.md). It uses the existing Vite build and leaves the ChatGPT-hosted deployment running.
+
 **Now deployed:** https://maths-scribe-rehearsal.hardyoak.chatgpt.site/ — see [actual checks](LIVE_DEPLOYMENT.md). The preparation-only and no-public-URL statements below are historical. The deployed package excludes all held audio and retains local-voice/text fallbacks.
 
 ## Current source-only update

@@ -1,5 +1,7 @@
 # Optional Saathi adapter
 
+Vercel deployment is static: it does not run this Node/Compose service. On Vercel, `GET /api/saathi` is rewritten to static diagnostics reporting `mode: local`, `adapterConfigured: false`; it is not an adapter POST endpoint. The existing service and its optional server-only configuration remain available through Compose. Do not add adapter credentials to Vercel for this static deployment. See [Vercel deployment](../release/VERCEL_DEPLOYMENT.md).
+
 The current user-facing Ask Saathi panel always uses local guidance and does not discover/call this adapter. Configuration/status remain developer diagnostics at `/api/saathi`; no Local help heading, adapter availability message or opt-in switch is shown in the panel. The API contract/tests below remain available for development, but configuring it does not turn the current panel into live AI. Local guidance receives only the workflow stage; targets, exercise IDs, drafts and recordings are not passed to it. The panel displays Read aloud/Stop status only when requested or blocked by recording/audio mode.
 
 Core local help works without this service, credentials or a network connection. Compose runs this service internally and proxies `/api/saathi` through the same localhost origin. It has no published port and no access to targets, drafts or recordings. Help is English only.

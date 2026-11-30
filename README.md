@@ -1,5 +1,7 @@
 # Maths Scribe Rehearsal
 
+**Vercel:** configuration prepared; deployment is awaiting Vercel login. No Vercel URL is verified yet. See [Vercel deployment and verification](release/VERCEL_DEPLOYMENT.md). The existing ChatGPT-hosted app below remains the live deployment.
+
 A browser-local rehearsal for a student and a human scribe. Privately explore a mathematical expression, record a description, hand over, clarify without losing the draft, then compare the scribe's confirmed entry and retry.
 
 **Live HTTPS app:** https://maths-scribe-rehearsal.hardyoak.chatgpt.site/ — [actual hosted checks and limits](release/LIVE_DEPLOYMENT.md).

@@ -1,0 +1,51 @@
+{
+  "scope": "LOCAL Vite production preview only; Vercel login required",
+  "initialStatus": 200,
+  "refreshStatus": 200,
+  "secureContext": true,
+  "assets": [
+    {
+      "url": "http://127.0.0.1:4183/assets/index-DqEHV3E1.css",
+      "status": 200,
+      "type": "text/css"
+    },
+    {
+      "url": "http://127.0.0.1:4183/assets/index-ASvFN9qh.js",
+      "status": 200,
+      "type": "text/javascript"
+    },
+    {
+      "url": "http://127.0.0.1:4183/images/student-speaking.svg",
+      "status": 200,
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "http://127.0.0.1:4183/images/scribe-writing.svg",
+      "status": 200,
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "http://127.0.0.1:4183/assets/index-DqEHV3E1.css",
+      "status": 304
+    },
+    {
+      "url": "http://127.0.0.1:4183/assets/index-ASvFN9qh.js",
+      "status": 304
+    },
+    {
+      "url": "http://127.0.0.1:4183/images/student-speaking.svg",
+      "status": 304
+    },
+    {
+      "url": "http://127.0.0.1:4183/images/scribe-writing.svg",
+      "status": 304
+    }
+  ],
+  "errors": [],
+  "badResponses": [],
+  "privateMediaFiles": [],
+  "staticDiagnostics": {
+    "mode": "local",
+    "adapterConfigured": false
+  }
+}
