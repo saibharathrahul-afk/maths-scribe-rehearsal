@@ -1,0 +1,70 @@
+{
+  "url": "https://maths-scribe-rehearsal.vercel.app",
+  "initialStatus": 200,
+  "refreshStatus": 200,
+  "headers": {
+    "permissionsPolicy": "microphone=(self), camera=()",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "environment": {
+    "secureContext": true,
+    "microphoneAllowed": true,
+    "permission": "prompt"
+  },
+  "assets": [
+    {
+      "url": "https://maths-scribe-rehearsal.vercel.app/assets/index-DqEHV3E1.css",
+      "status": 200,
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://maths-scribe-rehearsal.vercel.app/assets/index-ASvFN9qh.js",
+      "status": 200,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "url": "https://maths-scribe-rehearsal.vercel.app/images/student-speaking.svg",
+      "status": 200,
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://maths-scribe-rehearsal.vercel.app/images/scribe-writing.svg",
+      "status": 200,
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://maths-scribe-rehearsal.vercel.app/assets/index-ASvFN9qh.js",
+      "status": 304
+    },
+    {
+      "url": "https://maths-scribe-rehearsal.vercel.app/assets/index-DqEHV3E1.css",
+      "status": 304
+    },
+    {
+      "url": "https://maths-scribe-rehearsal.vercel.app/images/student-speaking.svg",
+      "status": 304
+    },
+    {
+      "url": "https://maths-scribe-rehearsal.vercel.app/images/scribe-writing.svg",
+      "status": 304
+    }
+  ],
+  "diagnostics": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "body": {
+      "mode": "local",
+      "adapterConfigured": false
+    }
+  },
+  "browserEnforcedDenial": {
+    "permission": "denied",
+    "alertText": "Microphone access was blocked. Allow access in your browser, then try again.",
+    "tryAgain": true,
+    "emptyHandoff": 0
+  },
+  "errors": [],
+  "badResponses": [],
+  "external": [],
+  "hardware": "Not checked; denial controlled by browser CDP, no microphone captured"
+}

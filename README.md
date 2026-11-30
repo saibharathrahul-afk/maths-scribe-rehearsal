@@ -1,6 +1,6 @@
 # Maths Scribe Rehearsal
 
-**Vercel:** configuration prepared; deployment is awaiting Vercel login. No Vercel URL is verified yet. See [Vercel deployment and verification](release/VERCEL_DEPLOYMENT.md). The existing ChatGPT-hosted app below remains the live deployment.
+**Vercel production:** https://maths-scribe-rehearsal.vercel.app/ ? public HTTPS load/refresh, assets and 22 desktop/mobile browser checks verified on 30 November 2026. Hosted on Hobby/free; [deployment evidence and media-test limits](release/VERCEL_DEPLOYMENT.md). Saathi remains local guidance, not live AI. The existing ChatGPT-hosted deployment below also remains available.
 
 A browser-local rehearsal for a student and a human scribe. Privately explore a mathematical expression, record a description, hand over, clarify without losing the draft, then compare the scribe's confirmed entry and retry.
 
